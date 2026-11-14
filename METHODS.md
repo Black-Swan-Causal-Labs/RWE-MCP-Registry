@@ -1,8 +1,12 @@
 # RWE MCP Registry — Search and Indexing Methods
 
 **Protocol version:** 0.7-draft
-**Last updated:** 2026-10-12
+**Last updated:** 2026-11-14
 **Status:** Living document; revise before each search wave and record material changes.
+
+## November 14 editorial review
+
+All 12 shortlisted candidates met the Core relevance criteria after first-party documentation review. The [reviewed records](data/reviewed-additions-2026-11-14.json) preserve the scope, limitations and sources for each addition (RWE-6978 through RWE-6989). The survey and PRISMA-S records cover specific named skills. The review assessed documented capabilities and did not run the tools.
 
 ## October 12 discovery refresh
 
@@ -10,7 +14,7 @@ The [October refresh report](public-data/search-refresh-2026-10-12.md) and [stru
 
 The Official MCP Registry lane completed the live `/v0.1/servers` feed with `version=latest`, `updated_since=2026-09-07T00:00:00Z` and `limit=100`, reaching its terminal cursor after 216 pages and 21,514 update observations. This includes deletion metadata and is a delta feed, not a new full inventory. Thirty-two current Smithery vocabulary searches reached their terminal pagination. Twenty ranked indexed-directory searches covered Glama, PulseMCP, MCP.so, MCP Market, MCP Repository and LobeHub. The current Awesome Healthcare MCP Servers README was also retained as a discovery source. These non-GitHub lanes have no repository-push date restriction.
 
-Automatic metadata screens are distinct from primary documentation review. Existing canonical repositories and endpoint aliases were reconciled before new-card counts. The adjudicated publication adds 62 Core capability records, IDs RWE-6914 through RWE-6975. Seventeen candidates were excluded, five were reconciled to existing identities, and 88 remain held outside the catalogue for first-party identity, distinctness or component/implementation follow-up. Held discovery candidates are separate from the historical Borderline record. The website and workbook now contain 4,280 Core records; historical archive, Borderline and hold counts are unchanged.
+Automatic metadata screens are distinct from primary documentation review. Existing canonical repositories and endpoint aliases were reconciled before new-card counts. The adjudicated publication adds 62 Core capability records, IDs RWE-6914 through RWE-6975. Seventeen candidates were excluded, five were reconciled to existing identities, and 88 remain held outside the catalogue for first-party identity, distinctness or component/implementation follow-up. Held discovery candidates are separate from the historical Borderline record. The October 12 release brought the website and workbook to 4,280 Core records; historical archive, Borderline and hold counts are unchanged.
 
 New-card review covers repository metadata and primary documentation, with source URLs, retrieval timestamps, README blob IDs and text hashes retained. It does not inspect every implementation file or establish runtime, numerical, security, clinical or privacy validation. Older card dates are unchanged. No new GitHub code-search lane, full README-index matrix, full Docker inventory, whole-catalogue capability re-review, exhaustive coverage or two-round no-novelty result is claimed. The historical September campaign below retains its original denominators and stopping-rule boundary.
 

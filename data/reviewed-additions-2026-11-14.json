@@ -1,0 +1,571 @@
+[
+  {
+    "id": "RWE-6978",
+    "name": "Collie Agent Kit",
+    "kind": "MCP server + skill + workflow",
+    "category": "Literature & Evidence Synthesis",
+    "summary": "Connects agents to a systematic-review workbench spanning screening, extraction, risk-of-bias assessment, meta-analysis and GRADE.",
+    "tags": [
+      "Systematic review",
+      "GRADE",
+      "PRISMA"
+    ],
+    "added": "Nov 14, 2026",
+    "checked": "Nov 14, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "leandromedeirosfelix/collie-agent-kit",
+    "website": "GitHub",
+    "packages": "Collie Agent Kit",
+    "workflowFit": [
+      "Literature & Evidence Synthesis"
+    ],
+    "capabilities": [
+      "Connects agents to a systematic-review workbench spanning screening, extraction, risk-of-bias assessment, meta-analysis and GRADE."
+    ],
+    "limitation": "Requires a Collie account. Expert reviewers remain responsible for screening decisions, appraisal and analysis.",
+    "url": "https://github.com/leandromedeirosfelix/collie-agent-kit",
+    "primarySourceURLs": [
+      "https://github.com/leandromedeirosfelix/collie-agent-kit/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "primaryBlobSHA": "01f0dd43f047c0de8ddf4b8b1cb181d542cb5be8",
+    "primaryTextSHA256": "c1240c2a56cfa34d7af0602325bb5a378dd4e0a09048c415ba611cd9d51b92d5",
+    "repositoryLastPush": "2026-10-31T13:56:40Z",
+    "relevance": {
+      "id": "RWE-6978",
+      "decision": "Core",
+      "rationale": "Connects agents to a systematic-review workbench spanning screening, extraction, risk-of-bias assessment, meta-analysis and GRADE.",
+      "relevanceBasis": "Connects agents to a systematic-review workbench spanning screening, extraction, risk-of-bias assessment, meta-analysis and GRADE.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/leandromedeirosfelix/collie-agent-kit/blob/main/README.md"
+      ],
+      "reviewGroup": "november-discovery-shortlist",
+      "reviewedAt": "2026-11-14"
+    }
+  },
+  {
+    "id": "RWE-6979",
+    "name": "med-lit-mcp (junhewk)",
+    "kind": "MCP server + workflow",
+    "category": "Literature & Evidence Synthesis",
+    "summary": "Tracks medical literature searches, screening and evidence-linked export, with checks against stored source text.",
+    "tags": [
+      "Literature screening",
+      "Citation verification",
+      "Evidence synthesis"
+    ],
+    "added": "Nov 14, 2026",
+    "checked": "Nov 14, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "junhewk/med-lit-mcp",
+    "website": "GitHub",
+    "packages": "med-lit-mcp (junhewk)",
+    "workflowFit": [
+      "Literature & Evidence Synthesis"
+    ],
+    "capabilities": [
+      "Tracks medical literature searches, screening and evidence-linked export, with checks against stored source text."
+    ],
+    "limitation": "Text matching checks citation traceability. Reviewers still judge eligibility, study quality and whether evidence supports a conclusion.",
+    "url": "https://github.com/junhewk/med-lit-mcp",
+    "primarySourceURLs": [
+      "https://github.com/junhewk/med-lit-mcp/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "NOASSERTION",
+    "primaryBlobSHA": "c7a46e301aa6bd847e5b198b3b5fab16892c7767",
+    "primaryTextSHA256": "a9f098a7e771587fdb63c224b02546eb353b17efe21b7d71a9e659952be09fcb",
+    "repositoryLastPush": "2026-11-09T02:29:19Z",
+    "relevance": {
+      "id": "RWE-6979",
+      "decision": "Core",
+      "rationale": "Tracks medical literature searches, screening and evidence-linked export, with checks against stored source text.",
+      "relevanceBasis": "Tracks medical literature searches, screening and evidence-linked export, with checks against stored source text.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/junhewk/med-lit-mcp/blob/main/README.md"
+      ],
+      "reviewGroup": "november-discovery-shortlist",
+      "reviewedAt": "2026-11-14"
+    }
+  },
+  {
+    "id": "RWE-6980",
+    "name": "Evidence Skills — NHANES survey analysis",
+    "kind": "Agent skill",
+    "category": "Public Health & Epidemiology",
+    "summary": "Runs a documented NHANES association analysis, repeating model fitting and standardization in each stratified delete-one-PSU replicate.",
+    "tags": [
+      "NHANES",
+      "Survey weights",
+      "Variance estimation"
+    ],
+    "added": "Nov 14, 2026",
+    "checked": "Nov 14, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "TerraRoot3/evidence-skills",
+    "website": "GitHub",
+    "packages": "skills/run-approved-survey-association-analysis/SKILL.md",
+    "workflowFit": [
+      "Public Health & Epidemiology"
+    ],
+    "capabilities": [
+      "Runs a documented NHANES association analysis, repeating model fitting and standardization in each stratified delete-one-PSU replicate."
+    ],
+    "limitation": "Scope is the frozen NHANES example. The estimates describe associations and require valid survey-design support.",
+    "url": "https://github.com/TerraRoot3/evidence-skills",
+    "primarySourceURLs": [
+      "https://github.com/TerraRoot3/evidence-skills/blob/main/skills/run-approved-survey-association-analysis/SKILL.md",
+      "https://github.com/TerraRoot3/evidence-skills/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "LicenseRef-Evidence-Skills-Noncommercial-1.0",
+    "primaryBlobSHA": "f3f119bfa0e3766c58e55e335d8982f1235e2440",
+    "primaryTextSHA256": "23c269a77ab9b73b3dba64d4bbb839401878a862ea8de5e0471a7448f9274a60",
+    "repositoryLastPush": "2026-11-11T04:14:14Z",
+    "relevance": {
+      "id": "RWE-6980",
+      "decision": "Core",
+      "rationale": "Runs a documented NHANES association analysis, repeating model fitting and standardization in each stratified delete-one-PSU replicate.",
+      "relevanceBasis": "Runs a documented NHANES association analysis, repeating model fitting and standardization in each stratified delete-one-PSU replicate.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/TerraRoot3/evidence-skills/blob/main/skills/run-approved-survey-association-analysis/SKILL.md",
+        "https://github.com/TerraRoot3/evidence-skills/blob/main/README.md"
+      ],
+      "reviewGroup": "november-discovery-shortlist",
+      "reviewedAt": "2026-11-14"
+    }
+  },
+  {
+    "id": "RWE-6981",
+    "name": "PRISMA-S Search Strategist",
+    "kind": "Agent skill",
+    "category": "Literature & Evidence Synthesis",
+    "summary": "Maps review questions to controlled vocabulary and drafts database-specific Boolean search strategies with PRISMA-S documentation.",
+    "tags": [
+      "PRISMA-S",
+      "Boolean search",
+      "MeSH / Emtree"
+    ],
+    "added": "Nov 14, 2026",
+    "checked": "Nov 14, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "ritsushah/systematic-review-meta-analysis-skills",
+    "website": "GitHub",
+    "packages": "skills/prisma-search-strategist/SKILL.md",
+    "workflowFit": [
+      "Literature & Evidence Synthesis"
+    ],
+    "capabilities": [
+      "Maps review questions to controlled vocabulary and drafts database-specific Boolean search strategies with PRISMA-S documentation."
+    ],
+    "limitation": "Verify syntax, execute the searches in the target databases and test recall using known eligible studies where available.",
+    "url": "https://github.com/ritsushah/systematic-review-meta-analysis-skills",
+    "primarySourceURLs": [
+      "https://github.com/ritsushah/systematic-review-meta-analysis-skills/blob/main/skills/prisma-search-strategist/SKILL.md",
+      "https://github.com/ritsushah/systematic-review-meta-analysis-skills/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "primaryBlobSHA": "79b40f89e977217193645051cb7671dee3a6ea00",
+    "primaryTextSHA256": "1bd40da28982255cf75026344c24f3783a3422ceb14bc7ecdc383c84dab59176",
+    "repositoryLastPush": "2026-10-14T22:40:14Z",
+    "relevance": {
+      "id": "RWE-6981",
+      "decision": "Core",
+      "rationale": "Maps review questions to controlled vocabulary and drafts database-specific Boolean search strategies with PRISMA-S documentation.",
+      "relevanceBasis": "Maps review questions to controlled vocabulary and drafts database-specific Boolean search strategies with PRISMA-S documentation.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/ritsushah/systematic-review-meta-analysis-skills/blob/main/skills/prisma-search-strategist/SKILL.md",
+        "https://github.com/ritsushah/systematic-review-meta-analysis-skills/blob/main/README.md"
+      ],
+      "reviewGroup": "november-discovery-shortlist",
+      "reviewedAt": "2026-11-14"
+    }
+  },
+  {
+    "id": "RWE-6982",
+    "name": "Tekmeria",
+    "kind": "MCP server",
+    "category": "Literature & Evidence Synthesis",
+    "summary": "Retrieves public biomedical records and audits citations against source passages using server-issued identifiers.",
+    "tags": [
+      "Citation audit",
+      "PubMed",
+      "Evidence provenance"
+    ],
+    "added": "Nov 14, 2026",
+    "checked": "Nov 14, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "PedroMarkovicz/tekmeria",
+    "website": "GitHub",
+    "packages": "Tekmeria",
+    "workflowFit": [
+      "Literature & Evidence Synthesis"
+    ],
+    "capabilities": [
+      "Retrieves public biomedical records and audits citations against source passages using server-issued identifiers."
+    ],
+    "limitation": "Citation integrity checks do not independently establish evidence quality or validate a synthesis.",
+    "url": "https://github.com/PedroMarkovicz/tekmeria",
+    "primarySourceURLs": [
+      "https://github.com/PedroMarkovicz/tekmeria/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Apache-2.0",
+    "primaryBlobSHA": "60091fd5e4ae8f5d2789cbe73c5516be52ab9934",
+    "primaryTextSHA256": "42f14ed23543577e038029c9ecb173a654285c4b059f49cc0a925549d50c4cb1",
+    "repositoryLastPush": "2026-10-14T19:28:27Z",
+    "relevance": {
+      "id": "RWE-6982",
+      "decision": "Core",
+      "rationale": "Retrieves public biomedical records and audits citations against source passages using server-issued identifiers.",
+      "relevanceBasis": "Retrieves public biomedical records and audits citations against source passages using server-issued identifiers.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/PedroMarkovicz/tekmeria/blob/main/README.md"
+      ],
+      "reviewGroup": "november-discovery-shortlist",
+      "reviewedAt": "2026-11-14"
+    }
+  },
+  {
+    "id": "RWE-6983",
+    "name": "OctoFHIR FHIR Toolbox",
+    "kind": "MCP server + library",
+    "category": "Clinical Data & Interoperability",
+    "summary": "Validates FHIR resources against profiles, evaluates FHIRPath and produces rows from resources using SQL on FHIR ViewDefinitions.",
+    "tags": [
+      "FHIRPath",
+      "SQL on FHIR",
+      "Profile validation"
+    ],
+    "added": "Nov 14, 2026",
+    "checked": "Nov 14, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "octofhir/fhir-toolbox",
+    "website": "GitHub",
+    "packages": "OctoFHIR FHIR Toolbox",
+    "workflowFit": [
+      "Clinical Data & Interoperability"
+    ],
+    "capabilities": [
+      "Validates FHIR resources against profiles, evaluates FHIRPath and produces rows from resources using SQL on FHIR ViewDefinitions."
+    ],
+    "limitation": "Offline validation omits terminology-server checks for code bindings.",
+    "url": "https://github.com/octofhir/fhir-toolbox",
+    "primarySourceURLs": [
+      "https://github.com/octofhir/fhir-toolbox/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "NOASSERTION",
+    "primaryBlobSHA": "0c4fa33a6fda648d8b06e3295d97bc8a6c92edd6",
+    "primaryTextSHA256": "af7bb9de6f00f25847b29620205035f9d7a463813614340c97990eadbde8f0d0",
+    "repositoryLastPush": "2026-11-07T09:14:11Z",
+    "relevance": {
+      "id": "RWE-6983",
+      "decision": "Core",
+      "rationale": "Validates FHIR resources against profiles, evaluates FHIRPath and produces rows from resources using SQL on FHIR ViewDefinitions.",
+      "relevanceBasis": "Validates FHIR resources against profiles, evaluates FHIRPath and produces rows from resources using SQL on FHIR ViewDefinitions.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/octofhir/fhir-toolbox/blob/main/README.md"
+      ],
+      "reviewGroup": "november-discovery-shortlist",
+      "reviewedAt": "2026-11-14"
+    }
+  },
+  {
+    "id": "RWE-6984",
+    "name": "Terminologia",
+    "kind": "MCP server + library",
+    "category": "OMOP & terminology",
+    "summary": "Searches and resolves Brazilian health codes including TUSS and SIGTAP through an MCP interface.",
+    "tags": [
+      "Brazil",
+      "TUSS",
+      "SIGTAP"
+    ],
+    "added": "Nov 14, 2026",
+    "checked": "Nov 14, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "Voa-Health/terminologia",
+    "website": "GitHub",
+    "packages": "Terminologia",
+    "workflowFit": [
+      "OMOP & terminology"
+    ],
+    "capabilities": [
+      "Searches and resolves Brazilian health codes including TUSS and SIGTAP through an MCP interface."
+    ],
+    "limitation": "Terminology versions and jurisdiction determine applicability. Review the code set before using it in a cohort or claims definition.",
+    "url": "https://github.com/Voa-Health/terminologia",
+    "primarySourceURLs": [
+      "https://github.com/Voa-Health/terminologia/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Apache-2.0",
+    "primaryBlobSHA": "42ed42088c48f7aaf1561d3fb86be6fef5acb955",
+    "primaryTextSHA256": "33e55db1f1b2f2684762e30eefd8919fff877870906228b7f5b19cacaacf7620",
+    "repositoryLastPush": "2026-11-13T17:55:47Z",
+    "relevance": {
+      "id": "RWE-6984",
+      "decision": "Core",
+      "rationale": "Searches and resolves Brazilian health codes including TUSS and SIGTAP through an MCP interface.",
+      "relevanceBasis": "Searches and resolves Brazilian health codes including TUSS and SIGTAP through an MCP interface.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/Voa-Health/terminologia/blob/main/README.md"
+      ],
+      "reviewGroup": "november-discovery-shortlist",
+      "reviewedAt": "2026-11-14"
+    }
+  },
+  {
+    "id": "RWE-6985",
+    "name": "pv-mcp",
+    "kind": "MCP server",
+    "category": "Pharmacovigilance & safety",
+    "summary": "Retrieves public FAERS reports, counts MedDRA preferred terms and fetches sections of openFDA drug labels.",
+    "tags": [
+      "FAERS",
+      "MedDRA",
+      "openFDA"
+    ],
+    "added": "Nov 14, 2026",
+    "checked": "Nov 14, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "Jeymz0/pv-mcp",
+    "website": "GitHub",
+    "packages": "pv-mcp",
+    "workflowFit": [
+      "Pharmacovigilance & safety"
+    ],
+    "capabilities": [
+      "Retrieves public FAERS reports, counts MedDRA preferred terms and fetches sections of openFDA drug labels."
+    ],
+    "limitation": "Spontaneous reports can be incomplete or duplicated. Report counts do not establish incidence or causality.",
+    "url": "https://github.com/Jeymz0/pv-mcp",
+    "primarySourceURLs": [
+      "https://github.com/Jeymz0/pv-mcp/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Not verified",
+    "primaryBlobSHA": "feaf13c6e22fca1712b6c9d711f65b0607b533bb",
+    "primaryTextSHA256": "8897c3ccca09a43dd7f67c1b530fefe2a2e4e00ef670e17a68583c233f1f7d0d",
+    "repositoryLastPush": "2026-10-25T21:07:50Z",
+    "relevance": {
+      "id": "RWE-6985",
+      "decision": "Core",
+      "rationale": "Retrieves public FAERS reports, counts MedDRA preferred terms and fetches sections of openFDA drug labels.",
+      "relevanceBasis": "Retrieves public FAERS reports, counts MedDRA preferred terms and fetches sections of openFDA drug labels.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/Jeymz0/pv-mcp/blob/main/README.md"
+      ],
+      "reviewGroup": "november-discovery-shortlist",
+      "reviewedAt": "2026-11-14"
+    }
+  },
+  {
+    "id": "RWE-6986",
+    "name": "BioCatalystFeed",
+    "kind": "MCP server",
+    "category": "Trials & Study Design",
+    "summary": "Searches public trial registrations, compares snapshots for changes to trial design or status and links records to official sources.",
+    "tags": [
+      "ClinicalTrials.gov",
+      "Trial monitoring",
+      "Provenance"
+    ],
+    "added": "Nov 14, 2026",
+    "checked": "Nov 14, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "biocatalystfeed/biocatalystfeed",
+    "website": "GitHub",
+    "packages": "BioCatalystFeed",
+    "workflowFit": [
+      "Trials & Study Design"
+    ],
+    "capabilities": [
+      "Searches public trial registrations, compares snapshots for changes to trial design or status and links records to official sources."
+    ],
+    "limitation": "Scope covers trial and regulatory records. Registry changes reflect reported updates and do not establish clinical outcomes.",
+    "url": "https://github.com/biocatalystfeed/biocatalystfeed",
+    "primarySourceURLs": [
+      "https://github.com/biocatalystfeed/biocatalystfeed/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "NOASSERTION",
+    "primaryBlobSHA": "edb61ca1a2569d204302f434edae1fcb3ac46788",
+    "primaryTextSHA256": "fa95b89a76ab7ed697d7b92592dde0a5898c62477885be8e6652cb8964b43133",
+    "repositoryLastPush": "2026-11-11T17:56:11Z",
+    "relevance": {
+      "id": "RWE-6986",
+      "decision": "Core",
+      "rationale": "Searches public trial registrations, compares snapshots for changes to trial design or status and links records to official sources.",
+      "relevanceBasis": "Searches public trial registrations, compares snapshots for changes to trial design or status and links records to official sources.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/biocatalystfeed/biocatalystfeed/blob/main/README.md"
+      ],
+      "reviewGroup": "november-discovery-shortlist",
+      "reviewedAt": "2026-11-14"
+    }
+  },
+  {
+    "id": "RWE-6987",
+    "name": "Pharma Intel MCP",
+    "kind": "MCP server",
+    "category": "Regulatory & Product Data",
+    "summary": "Searches South Korean MFDS trial-plan authorizations alongside ClinicalTrials.gov and public drug regulatory sources.",
+    "tags": [
+      "South Korea",
+      "MFDS",
+      "ClinicalTrials.gov"
+    ],
+    "added": "Nov 14, 2026",
+    "checked": "Nov 14, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "Sejin-Koo/pharma-intel-mcp",
+    "website": "GitHub",
+    "packages": "Pharma Intel MCP",
+    "workflowFit": [
+      "Regulatory & Product Data"
+    ],
+    "capabilities": [
+      "Searches South Korean MFDS trial-plan authorizations alongside ClinicalTrials.gov and public drug regulatory sources."
+    ],
+    "limitation": "MFDS records describe authorized trial plans. Confirm registration, results and source-specific coverage separately.",
+    "url": "https://github.com/Sejin-Koo/pharma-intel-mcp",
+    "primarySourceURLs": [
+      "https://github.com/Sejin-Koo/pharma-intel-mcp/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Not verified",
+    "primaryBlobSHA": "29e16571ed442fa90a32058441cf6c1ec451ed01",
+    "primaryTextSHA256": "2d3c8f737340627434bc562d69e835a05007c67ca5117cf8bba333e714ee0932",
+    "repositoryLastPush": "2026-10-28T23:57:20Z",
+    "relevance": {
+      "id": "RWE-6987",
+      "decision": "Core",
+      "rationale": "Searches South Korean MFDS trial-plan authorizations alongside ClinicalTrials.gov and public drug regulatory sources.",
+      "relevanceBasis": "Searches South Korean MFDS trial-plan authorizations alongside ClinicalTrials.gov and public drug regulatory sources.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/Sejin-Koo/pharma-intel-mcp/blob/main/README.md"
+      ],
+      "reviewGroup": "november-discovery-shortlist",
+      "reviewedAt": "2026-11-14"
+    }
+  },
+  {
+    "id": "RWE-6988",
+    "name": "HL7 C-CDA to JSON Parser",
+    "kind": "Agent skill + library",
+    "category": "Clinical Data & Interoperability",
+    "summary": "Converts sections of HL7 C-CDA clinical documents into structured JSON for downstream clinical data processing.",
+    "tags": [
+      "HL7 C-CDA",
+      "Clinical documents",
+      "JSON extraction"
+    ],
+    "added": "Nov 14, 2026",
+    "checked": "Nov 14, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "terravic/ccda-to-json-parser",
+    "website": "GitHub",
+    "packages": "HL7 C-CDA to JSON Parser",
+    "workflowFit": [
+      "Clinical Data & Interoperability"
+    ],
+    "capabilities": [
+      "Converts sections of HL7 C-CDA clinical documents into structured JSON for downstream clinical data processing."
+    ],
+    "limitation": "Check source-document variation, section completeness and mappings before analysis.",
+    "url": "https://github.com/terravic/ccda-to-json-parser",
+    "primarySourceURLs": [
+      "https://github.com/terravic/ccda-to-json-parser/blob/main/README.md",
+      "https://github.com/terravic/ccda-to-json-parser/blob/main/SKILL.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Apache-2.0",
+    "primaryBlobSHA": "d35719b61566f9c7ba916ef0e8f693487e2da4d2",
+    "primaryTextSHA256": "012ff892d2a33fd54211f6b060150d43ddcded325804b140d318f61c10d9b07a",
+    "repositoryLastPush": "2026-11-04T13:41:52Z",
+    "relevance": {
+      "id": "RWE-6988",
+      "decision": "Core",
+      "rationale": "Converts sections of HL7 C-CDA clinical documents into structured JSON for downstream clinical data processing.",
+      "relevanceBasis": "Converts sections of HL7 C-CDA clinical documents into structured JSON for downstream clinical data processing.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/terravic/ccda-to-json-parser/blob/main/README.md",
+        "https://github.com/terravic/ccda-to-json-parser/blob/main/SKILL.md"
+      ],
+      "reviewGroup": "november-discovery-shortlist",
+      "reviewedAt": "2026-11-14"
+    }
+  },
+  {
+    "id": "RWE-6989",
+    "name": "Arca Life Sciences MCP",
+    "kind": "MCP server",
+    "category": "Regulatory & Product Data",
+    "summary": "Searches PubMed and indexed public trial, regulatory and postmarket safety records including device safety reports from MAUDE.",
+    "tags": [
+      "MAUDE",
+      "Regulatory records",
+      "ClinicalTrials.gov"
+    ],
+    "added": "Nov 14, 2026",
+    "checked": "Nov 14, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "",
+    "website": "Arca",
+    "packages": "Arca Life Sciences MCP",
+    "workflowFit": [
+      "Regulatory & Product Data"
+    ],
+    "capabilities": [
+      "Searches PubMed and indexed public trial, regulatory and postmarket safety records including device safety reports from MAUDE."
+    ],
+    "limitation": "Confirm indexed results against linked source records. Safety reports do not establish incidence or causality.",
+    "url": "https://www.arca.inc/mcp",
+    "primarySourceURLs": [
+      "https://www.arca.inc/mcp"
+    ],
+    "publicSourceVerified": true,
+    "license": "Not verified",
+    "officialRegistryName": "inc.arca/life-sciences",
+    "mcpEndpoint": "https://app.arca.inc/api/public/mcp",
+    "relevance": {
+      "id": "RWE-6989",
+      "decision": "Core",
+      "rationale": "Searches PubMed and indexed public trial, regulatory and postmarket safety records including device safety reports from MAUDE.",
+      "relevanceBasis": "Searches PubMed and indexed public trial, regulatory and postmarket safety records including device safety reports from MAUDE.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://www.arca.inc/mcp"
+      ],
+      "reviewGroup": "november-discovery-shortlist",
+      "reviewedAt": "2026-11-14"
+    }
+  }
+]
