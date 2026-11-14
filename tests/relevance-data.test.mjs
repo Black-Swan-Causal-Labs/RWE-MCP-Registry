@@ -68,3 +68,16 @@ test('requested regulatory additions preserve ownership and hybrid resource type
   assert.ok(!refreshed.some(old=>old.id===c.id||old.url===c.url));
  }
 });
+
+test('all Core cards have exactly one approved browsing category',()=>{
+ const {categories, assignments, discoveryTags}=read('data/core-classification.json');
+ const expected=[...Object.values(historical).filter(r=>r.decision==='Core').map(r=>r.id),...read('public/data/core-catalogue.json').map(c=>c.id)];
+ assert.equal(categories.length,9);
+ assert.deepEqual(Object.keys(assignments).sort(),expected.sort());
+ assert.deepEqual(new Set(Object.values(assignments)),new Set(categories));
+ assert.ok(Object.keys(discoveryTags).every(id=>Object.hasOwn(assignments,id)));
+ assert.equal(assignments['RWE-6977'],'Study Design & Analysis');
+ assert.equal(assignments['RWE-6982'],'Evidence Review & Synthesis');
+ assert.equal(assignments['RWE-6983'],'Data Preparation, Standards & Terminology');
+ assert.equal(assignments['RWE-6986'],'Clinical Trial Registries & Results');
+});

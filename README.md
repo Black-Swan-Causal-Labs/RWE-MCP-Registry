@@ -6,7 +6,7 @@ The public registry is available at [black-swan-causal-labs.github.io/RWE-MCP-Re
 
 ## Browse the catalogue
 
-The registry contains **4,294 core capability records**, including [12 additions from the November 14 editorial review](data/reviewed-additions-2026-11-14.json). Search by source, method or workflow, then combine the **Resource type** and **RWE category** filters. Resource types include MCP servers and components, skills and collections, agents and workflows, research tools and libraries, benchmarks, and other interfaces. Hybrid entries appear under each applicable type; these groups are not mutually exclusive counts of unique servers.
+The registry contains **4,294 core capability records**, including [12 additions from the November 14 editorial review](data/reviewed-additions-2026-11-14.json). Search by source, method or workflow, then combine the **Resource type** and **RWE category** filters. Resource types include MCP servers and components, skills and collections, agents and workflows, research tools and libraries, benchmarks, and other interfaces. Hybrid entries appear under each applicable type; these groups are not mutually exclusive counts of unique servers. Each Core card has one browsing category based on its documented function. HEOR and Biomedical Research are searchable tags. The [classification mapping](data/core-classification.json) records assignments by registry ID.
 
 Expand a card to see documented capabilities, workflow fit, limitations, review dates and source links. The **2,008 archived records**, **one borderline record**, and **one historical hold** remain in the workbook rather than the website catalogue.
 

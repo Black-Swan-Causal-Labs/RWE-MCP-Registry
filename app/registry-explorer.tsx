@@ -5,6 +5,7 @@ import expansionCards from "../data/approved-expansion.json";
 import expansionCards2 from "../data/approved-expansion-2.json";
 import webmcpCards from "../data/reviewed-webmcp.json";
 import reviewedExpansionCards from "../data/reviewed-expansion-2026-09-07.json";
+import coreClassification from "../data/core-classification.json";
 import relevanceSummary from "../data/relevance-summary.json";
 import historicalRelevance from "../data/historical-relevance.json";
 import relevanceCorrections from "../data/relevance-card-corrections.json";
@@ -148,6 +149,19 @@ const makeSearchableCards = (cards: CapabilityCard[]) => cards.map(card => ({
   key: card.id ?? `${card.url}::${card.name}`,
   searchText: [card.id, card.name, card.repository, card.packages, card.url, card.kind, card.category, card.summary, card.status, card.relevance?.rationale, ...card.tags, ...card.workflowFit, ...card.capabilities].join(" ").toLowerCase(),
 }));
+const categoryById: Record<string, string> = coreClassification.assignments;
+const discoveryTagsById: Record<string, string[]> = coreClassification.discoveryTags;
+const catalogueCategories = coreClassification.categories;
+
+function applyCoreClassification(card: CapabilityCard): CapabilityCard {
+  const id = card.id ?? "";
+  return {
+    ...card,
+    category: categoryById[id] ?? card.category,
+    tags: [...new Set([...card.tags, ...(discoveryTagsById[id] ?? [])])],
+  };
+}
+
 const cataloguePageSize = 60;
 function latestCheckLabel(card: CapabilityCard) {
   const availabilityCheck = latestSourceChecks[card.url]?.checkedAt;
@@ -157,7 +171,7 @@ function latestCheckLabel(card: CapabilityCard) {
 }
 
 function CardPrototype() {
-  const [allCards, setAllCards] = useState<CapabilityCard[]>(prototypeCards.filter(card => card.relevance?.decision === "Core"));
+  const [allCards, setAllCards] = useState<CapabilityCard[]>(prototypeCards.filter(card => card.relevance?.decision === "Core").map(applyCoreClassification));
   const [loadState, setLoadState] = useState<"loading" | "ready" | "error">("loading");
   const [retry, setRetry] = useState(0);
   useEffect(() => {
@@ -167,14 +181,13 @@ function CardPrototype() {
       .then(response => { if (!response.ok) throw new Error("Catalogue unavailable"); return response.json(); })
       .then((cards: CapabilityCard[]) => {
         if (!Array.isArray(cards) || cards.length !== relevanceSummary.counts.Core - prototypeCards.filter(card => card.relevance?.decision === "Core").length || cards.some(card => !card.id || card.relevance?.decision !== "Core") || new Set(cards.map(card => card.id)).size !== cards.length) throw new Error("Incomplete catalogue");
-        setAllCards([...prototypeCards.filter(card => card.relevance?.decision === "Core"), ...cards]);
+        setAllCards([...prototypeCards.filter(card => card.relevance?.decision === "Core"), ...cards].map(applyCoreClassification));
         setLoadState("ready");
       })
       .catch(() => { if (!controller.signal.aborted) setLoadState("error"); });
     return () => controller.abort();
   }, [retry]);
   const searchableCards = useMemo(() => makeSearchableCards(allCards), [allCards]);
-  const catalogueCategories = useMemo(() => [...new Set(allCards.filter(card => card.relevance?.decision === "Core").map(card => card.category))], [allCards]);
   const [expanded, setExpanded] = useState<string | null>(null);
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("All categories");
@@ -185,7 +198,7 @@ function CardPrototype() {
     return searchableCards.filter(({ card, searchText, resourceTypes: types }) => (resourceType === "All resource types" || types.includes(resourceType)) && card.relevance?.decision === "Core" && (!needle || searchText.includes(needle)) && (category === "All categories" || card.category === category));
   }, [query, category, resourceType, searchableCards]);
   return <section className="card-prototype" aria-label="Reviewed registry catalogue">
-    <div className="review-controls"><label className="search-box"><span aria-hidden="true">⌕</span><input disabled={loadState !== "ready"} value={query} onChange={e => { setQuery(e.target.value); setVisibleCount(cataloguePageSize); }} placeholder="Search ‘FAERS’, ‘PubMed’, ‘OMOP’…" aria-label="Search reviewed catalogue" /></label><label className="catalogue-select"><span>Resource type</span><select aria-label="Resource type" disabled={loadState !== "ready"} value={resourceType} onChange={e => { setResourceType(e.target.value); setVisibleCount(cataloguePageSize); }}>{["All resource types", ...resourceTypes].map(option => <option key={option}>{option}</option>)}</select></label><label className="catalogue-select"><span>RWE category</span><select disabled={loadState !== "ready"} value={category} onChange={e => { setCategory(e.target.value); setVisibleCount(cataloguePageSize); }}>{["All categories", ...catalogueCategories].map(option => <option key={option}>{option}</option>)}</select></label></div>
+    <div className="review-controls"><label className="search-box"><span aria-hidden="true">⌕</span><input disabled={loadState !== "ready"} value={query} onChange={e => { setQuery(e.target.value); setVisibleCount(cataloguePageSize); }} placeholder="Search ‘FAERS’, ‘PubMed’, ‘OMOP’…" aria-label="Search reviewed catalogue" /></label><label className="catalogue-select"><span>Resource type</span><select aria-label="Resource type" disabled={loadState !== "ready"} value={resourceType} onChange={e => { setResourceType(e.target.value); setVisibleCount(cataloguePageSize); }}>{["All resource types", ...resourceTypes].map(option => <option key={option}>{option}</option>)}</select></label><label className="catalogue-select"><span>RWE category</span><select aria-label="RWE category" disabled={loadState !== "ready"} value={category} onChange={e => { setCategory(e.target.value); setVisibleCount(cataloguePageSize); }}>{["All categories", ...catalogueCategories].map(option => <option key={option}>{option}</option>)}</select></label></div>
     {loadState === "loading" && <p role="status">Loading the catalogue…</p>}
     {loadState === "error" && <p role="alert">The additional catalogue entries could not be loaded. <button onClick={() => { setLoadState("loading"); setRetry(value => value + 1); }}>Retry</button></p>}
     <p className="catalogue-count" role="status">Showing {Math.min(visibleCount, results.length).toLocaleString()} of {results.length.toLocaleString()} matching entries</p>
