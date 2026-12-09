@@ -61,7 +61,7 @@ def build(name, title, subtitle):
     lines = source.read_text().splitlines()
     target = ROOT/'public-data'/f'{name}.pdf'
     doc = SimpleDocTemplate(str(target),pagesize=(612,792),leftMargin=48,rightMargin=48,topMargin=82,bottomMargin=60,title=title,author='Black Swan Causal Labs',subject=subtitle)
-    doc.short_title = 'Relevance audit' if name.startswith('relevance') else 'Search coverage'
+    doc.short_title = 'Discovery refresh' if name.startswith('search-refresh') else 'Relevance audit' if name.startswith('relevance') else 'Search coverage'
     story = [Paragraph(inline(title),STYLES['title']),Paragraph(inline(subtitle),STYLES['note'])]
     i=1; seen_rounds=set()
     while i<len(lines):
@@ -96,3 +96,4 @@ if __name__=='__main__':
     build('relevance-audit-2026-09-08','RWE relevance audit','September 8, 2026 | Core catalogue, discovery archive and borderline review')
     build('search-coverage-2026-09-07','Search coverage and remaining work','September 7-8, 2026 | Historical discovery campaign and documented coverage limits')
     build('search-refresh-2026-10-12','Registry discovery refresh','October 12, 2026 | New searches, scoped additions and outstanding candidate reviews')
+    build('search-refresh-2026-12-08','Registry discovery refresh','December 8, 2026 | TRIPOD additions, discovery coverage and candidate decisions')

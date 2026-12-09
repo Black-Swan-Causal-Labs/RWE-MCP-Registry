@@ -8,6 +8,12 @@
 
 All 12 shortlisted candidates met the Core relevance criteria after first-party documentation review. The [reviewed records](data/reviewed-additions-2026-11-14.json) preserve the scope, limitations and sources for each addition (RWE-6978 through RWE-6989). The survey and PRISMA-S records cover specific named skills. The review assessed documented capabilities and did not run the tools.
 
+## December 8 discovery refresh
+
+The [December refresh report](public-data/search-refresh-2026-12-08.md) and [structured audit](public-data/search-refresh-2026-12-08.json) record the search and candidate dispositions. The public baseline includes the November 14 additions. The Official MCP Registry and GitHub searches use an October 12 overlap, with duplicate repositories and endpoint aliases reconciled against the current catalogue. Ranked searches of Smithery’s public directory replace its retired API lane.
+
+TRIPOD+AI, TRIPOD-LLM and TRIPOD-SRMA were reviewed directly and tested locally for tool and skill discovery. Other additions were reviewed against first-party documentation. The audit records scope limits and unresolved candidates.
+
 ## October 12 discovery refresh
 
 The [October refresh report](public-data/search-refresh-2026-10-12.md) and [structured audit](public-data/search-refresh-2026-10-12.json) record a new discovery wave under the current relevance boundary. The prospective run plan used 32 health/method concepts paired with MCP and skill signals in GitHub names, descriptions and topics, restricted to public, non-fork repositories pushed since September 7. All 64 searches reached short/empty terminal result pages without reported incomplete results. The overlap is intentional; September creation-date restrictions are not carried into this wave.

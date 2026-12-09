@@ -57,6 +57,7 @@ test("server-renders the public methods page", async () => {
   assert.match(html, /Controlled vocabulary/);
   assert.match(html, /Published-entry correction/);
   assert.match(html, /hardcoded simulated database/);
+  assert.match(html, /search-refresh-2026-12-08\.pdf/);
   assert.match(html, /relevance-audit-2026-09-08\.pdf/);
   assert.match(html, /search-coverage-2026-09-07\.pdf/);
   assert.doesNotMatch(html, /href="[^"]+\.md"/);
