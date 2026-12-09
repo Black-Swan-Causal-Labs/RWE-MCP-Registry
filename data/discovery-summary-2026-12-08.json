@@ -1,0 +1,19 @@
+{
+  "newCoreCards": 11,
+  "tripodCards": 3,
+  "otherCoreCards": 8,
+  "coreTotal": 4305,
+  "githubQueries": 64,
+  "githubCompleted": 64,
+  "githubObservations": 833,
+  "officialPages": 574,
+  "officialUpdateRecords": 57376,
+  "indexedDirectoryQueries": 18,
+  "smitheryPublicQueries": 3,
+  "candidateDispositions": {
+    "Held": 437,
+    "Existing": 2,
+    "Excluded": 2,
+    "Included": 11
+  }
+}

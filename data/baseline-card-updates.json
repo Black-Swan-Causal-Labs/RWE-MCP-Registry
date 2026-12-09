@@ -199,5 +199,20 @@
       "runtime": "Not runtime tested",
       "checked": "Sep 8, 2026"
     }
+  },
+  {
+    "matchUrl": "https://github.com/Black-Swan-Causal-Labs/target-mcp",
+    "update": {
+      "checked": "Dec 8, 2026",
+      "status": "Static documentation and source reviewed · companion skill",
+      "primarySourceURLs": [
+        "https://github.com/Black-Swan-Causal-Labs/target-mcp/blob/88f44bc7dd4475beb015583e94b0ff17fa464611/README.md"
+      ],
+      "capabilities": [
+        "Versioned TARGET checklist for 39 reporting leaves",
+        "Evidence-linked assessment and checklist rendering",
+        "Includes a repository-distributed Claude Code fan-out skill that is activated separately from the MCP server."
+      ]
+    }
   }
 ]

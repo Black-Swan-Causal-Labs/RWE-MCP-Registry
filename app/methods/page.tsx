@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { methodGroups } from "../../data/methods";
 import relevanceSummary from "../../data/relevance-summary.json";
 import refreshSummary from "../../data/discovery-summary-2026-10-12.json";
+import decemberRefresh from "../../data/discovery-summary-2026-12-08.json";
 
 export const metadata: Metadata = {
   title: "Search Methods | RWE MCP Registry",
@@ -18,16 +19,24 @@ export default function MethodsPage() {
     </header>
 
     <section className="methods-hero">
-      <div className="eyebrow"><span>Methods appendix</span><span>October discovery refresh</span></div>
+      <div className="eyebrow"><span>Methods appendix</span><span>December discovery refresh</span></div>
       <h1>How we search<br /><i>the landscape.</i></h1>
-      <div className="methods-intro"><p>A living search protocol and a record of completed discovery and review work for real-world evidence tooling.</p><p>Updated November 14, 2026 · {relevanceSummary.counts.Core.toLocaleString()} core cards · Static source review with documented coverage limits.</p></div>
+      <div className="methods-intro"><p>A living search protocol and a record of completed discovery and review work for real-world evidence tooling.</p><p>Updated December 8, 2026 · {relevanceSummary.counts.Core.toLocaleString()} core cards · Documented search coverage and review methods.</p></div>
     </section>
 
+    <section className="decision-rules" id="december-refresh">
+      <div><span className="kicker">December 8 discovery refresh</span><h2>TRIPOD and new<br />registry entries.</h2></div>
+      <div>
+        <p>The December refresh added {decemberRefresh.newCoreCards} Core capability cards, including TRIPOD+AI, TRIPOD-LLM and TRIPOD-SRMA. All three TRIPOD packages exposed their orchestration skills in a local MCP Skills extension check. The existing TARGET card documents the separate setup for its companion skill.</p>
+        <p>Discovery covered the Official MCP Registry update feed, {decemberRefresh.githubCompleted} completed GitHub searches, {decemberRefresh.indexedDirectoryQueries} ranked directory searches and the curated healthcare list. After Smithery retired its API, this refresh used {decemberRefresh.smitheryPublicQueries} ranked searches of its public directory.</p>
+        <p><a href={`${basePath}/public-data/search-refresh-2026-12-08.pdf`} download>Download the December refresh report (PDF) ↓</a> · <a href={`${basePath}/public-data/search-refresh-2026-12-08.json`}>Queries and candidate decisions (JSON) ↗</a></p>
+      </div>
+    </section>
     <section className="decision-rules" id="october-refresh">
       <div><span className="kicker">October 12 discovery refresh</span><h2>Fresh searches.<br />Scoped additions.</h2></div>
       <div><p>The October 12 discovery wave added {refreshSummary.newCoreCards} documentation-reviewed capability records. Two requested regulatory entries, RegIntel-MCP and Reg4RWE, were added after primary-documentation review on October 27. The November 14 editorial review added 12 shortlisted capabilities after reviewing primary documentation. The current catalogue contains {relevanceSummary.counts.Core.toLocaleString()} core records across servers, skills, components and workflows.</p>
       <p>Completed discovery includes {refreshSummary.githubQueries} GitHub repository searches, {refreshSummary.smitheryQueries} Smithery queries, {refreshSummary.indexedDirectoryQueries} indexed-directory searches, and {refreshSummary.officialPages} pages from the Official MCP Registry update feed. The feed returned {refreshSummary.officialUpdateRecords.toLocaleString()} latest-version update observations since September 7; this is not a count of new RWE tools or a fresh full baseline harvest.</p>
-      <p>{refreshSummary.candidateDispositions.Held} candidate identities remain held for first-party identity, distinctness or component follow-up. They are outside the catalogue and separate from the historical Borderline record. The wave does not claim exhaustive coverage or a new two-round stopping result. Historical card review dates remain unchanged; new records state documentation-only review and no independent runtime testing.</p>
+      <p>{refreshSummary.candidateDispositions.Held} candidate identities remain held for first-party identity, distinctness or component follow-up. They are outside the catalogue and separate from the historical Borderline record. The wave does not claim exhaustive coverage or a new two-round stopping result. October additions received documentation-only review. Historical cards retain their original review dates.</p>
       <p><a href={`${basePath}/public-data/search-refresh-2026-10-12.pdf`} download>Download the October refresh report (PDF) ↓</a> · <a href={`${basePath}/public-data/search-refresh-2026-10-12.json`}>Queries and candidate decisions (JSON) ↗</a></p></div>
     </section>
 

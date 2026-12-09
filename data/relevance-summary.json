@@ -1,17 +1,17 @@
 {
-  "asOf": "2026-11-14",
-  "totalReviewed": 6303,
+  "asOf": "2026-12-08",
+  "totalReviewed": 6314,
   "historicalHold": 1,
   "counts": {
-    "Core": 4294,
+    "Core": 4305,
     "Archive": 2008,
     "Borderline": 1
   },
   "evidenceLevels": {
     "published-card": 6195,
-    "fresh-primary": 100,
+    "fresh-primary": 111,
     "retained-primary": 8
   },
-  "basis": "September 8 individual relevance audit plus October 12 new-card documentation review. Historical review/check dates are unchanged. No exhaustive inventory, renewed whole-catalogue source audit or runtime validation is claimed. October 27: two requested regulatory entries added after primary-documentation review. November 14: 12 shortlisted capabilities added after scoped primary-documentation review.",
+  "basis": "September 8 individual relevance audit plus October 12 new-card documentation review. Historical review/check dates are unchanged. No exhaustive inventory, renewed whole-catalogue source audit or runtime validation is claimed. October 27: two requested regulatory entries added after primary-documentation review. November 14: 12 shortlisted capabilities added after scoped primary-documentation review. December 8: bounded discovery, primary-documentation review and local MCP interface checks for the three TRIPOD packages.",
   "historicalRelevanceAsOf": "2026-09-08"
 }

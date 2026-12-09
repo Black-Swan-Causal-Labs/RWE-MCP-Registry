@@ -1,0 +1,547 @@
+[
+  {
+    "id": "RWE-6990",
+    "name": "TRIPOD+AI MCP",
+    "kind": "MCP server + skill",
+    "category": "Literature & Evidence Synthesis",
+    "summary": "Assess reporting completeness for clinical prediction model development and evaluation studies with the TRIPOD+AI checklist.",
+    "tags": [
+      "Documentation reviewed",
+      "TRIPOD",
+      "Reporting guidelines",
+      "MCP Skills extension"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Primary documentation and local MCP interface reviewed",
+    "runtime": "Local stdio smoke test · tools and skill discovery/read",
+    "repository": "Black-Swan-Causal-Labs/tripod-ai-mcp",
+    "website": "GitHub + PyPI",
+    "packages": "tripod-ai-mcp 0.3.0 (PyPI)",
+    "workflowFit": [
+      "Evidence Review & Synthesis"
+    ],
+    "capabilities": [
+      "Assess reporting completeness for clinical prediction model development and evaluation studies with the TRIPOD+AI checklist.",
+      "64 scoreable reporting leaves, including the abstract checklist.",
+      "Resolves evidence quotes to manuscript spans and renders provenance-stamped checklist outputs.",
+      "Serves its fan-out skill via the MCP Skills extension with protocol 2026-07-28, with a readable resource on the older protocol tested."
+    ],
+    "limitation": "Assesses reporting completeness. Publisher benchmark: 9 papers in one clinical area and one model family. Reported agreement with the reference review was about 68% for fully reported items. The registry smoke test covered tool and skill access only.",
+    "url": "https://github.com/Black-Swan-Causal-Labs/tripod-ai-mcp",
+    "primarySourceURLs": [
+      "https://github.com/Black-Swan-Causal-Labs/tripod-ai-mcp/blob/main/README.md",
+      "https://github.com/Black-Swan-Causal-Labs/tripod-ai-mcp/blob/248039320469f5874edf2646df3b9f9f66ce3e0e/docs/DECISIONS.md",
+      "https://github.com/Black-Swan-Causal-Labs/tripod-ai-mcp/blob/248039320469f5874edf2646df3b9f9f66ce3e0e/tripod_ai_mcp/server.py",
+      "https://pypi.org/project/tripod-ai-mcp/0.3.0/"
+    ],
+    "primaryBlobSHA": "bc825f78ab42858787ea5fd0d1d07a12ea1ba457",
+    "primaryRetrievedAt": "2026-12-09T05:15:34.995688+00:00",
+    "primaryTextSHA256": "65eef865d0b876a4f4ef1804b9148e167e3004d149377bd4d41bc92845bc8c88",
+    "license": "Apache-2.0",
+    "repositoryLastPush": "2026-12-07T23:04:44Z",
+    "publicSourceVerified": true,
+    "publicSourceVerifiedAt": "2026-12-09T05:15:34.995688+00:00",
+    "favorite": true,
+    "relevance": {
+      "id": "RWE-6990",
+      "decision": "Core",
+      "rationale": "Assess reporting completeness for clinical prediction model development and evaluation studies with the TRIPOD+AI checklist.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/Black-Swan-Causal-Labs/tripod-ai-mcp/blob/main/README.md",
+        "https://github.com/Black-Swan-Causal-Labs/tripod-ai-mcp/blob/248039320469f5874edf2646df3b9f9f66ce3e0e/docs/DECISIONS.md",
+        "https://github.com/Black-Swan-Causal-Labs/tripod-ai-mcp/blob/248039320469f5874edf2646df3b9f9f66ce3e0e/tripod_ai_mcp/server.py",
+        "https://pypi.org/project/tripod-ai-mcp/0.3.0/"
+      ],
+      "reviewGroup": "december-discovery-refresh",
+      "reviewedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "RWE-6991",
+    "name": "TRIPOD-LLM MCP",
+    "kind": "MCP server + skill",
+    "category": "Literature & Evidence Synthesis",
+    "summary": "Assess reporting completeness for health studies that develop or evaluate large language models with the TRIPOD-LLM checklist.",
+    "tags": [
+      "Documentation reviewed",
+      "TRIPOD",
+      "Reporting guidelines",
+      "MCP Skills extension"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Primary documentation and local MCP interface reviewed",
+    "runtime": "Local stdio smoke test · tools and skill discovery/read",
+    "repository": "Black-Swan-Causal-Labs/tripod-llm-mcp",
+    "website": "GitHub + PyPI",
+    "packages": "tripod-llm-mcp 0.1.0 (PyPI)",
+    "workflowFit": [
+      "Evidence Review & Synthesis"
+    ],
+    "capabilities": [
+      "Assess reporting completeness for health studies that develop or evaluate large language models with the TRIPOD-LLM checklist.",
+      "60 scoreable reporting leaves, including the abstract checklist.",
+      "Resolves evidence quotes to manuscript spans and renders provenance-stamped checklist outputs.",
+      "Serves its fan-out skill via the MCP Skills extension with protocol 2026-07-28, with a readable resource on the older protocol tested."
+    ],
+    "limitation": "Assesses reporting completeness. Publisher preview benchmark: one paper, compared with the guideline authors’ completed checklist. Agreement was 42/49 (86%) with partial reporting counted and 26/49 (53%) with full reporting required. The registry smoke test covered tool and skill access only.",
+    "url": "https://github.com/Black-Swan-Causal-Labs/tripod-llm-mcp",
+    "primarySourceURLs": [
+      "https://github.com/Black-Swan-Causal-Labs/tripod-llm-mcp/blob/main/README.md",
+      "https://github.com/Black-Swan-Causal-Labs/tripod-llm-mcp/blob/c105cd4f51046fa6d3bb1932ca34bdb42b3ebeb8/docs/DECISIONS.md",
+      "https://github.com/Black-Swan-Causal-Labs/tripod-llm-mcp/blob/c105cd4f51046fa6d3bb1932ca34bdb42b3ebeb8/tripod_llm_mcp/server.py",
+      "https://pypi.org/project/tripod-llm-mcp/0.1.0/"
+    ],
+    "primaryBlobSHA": "777f66b29ea8f6c3a0dc6798a5efc67c6a6e3293",
+    "primaryRetrievedAt": "2026-12-09T05:15:35.091936+00:00",
+    "primaryTextSHA256": "20172c3539c8764f6982d00fa375c36d848064c718e82cd982b8bc744de675ce",
+    "license": "Apache-2.0",
+    "repositoryLastPush": "2026-12-07T23:04:07Z",
+    "publicSourceVerified": true,
+    "publicSourceVerifiedAt": "2026-12-09T05:15:35.091936+00:00",
+    "favorite": true,
+    "relevance": {
+      "id": "RWE-6991",
+      "decision": "Core",
+      "rationale": "Assess reporting completeness for health studies that develop or evaluate large language models with the TRIPOD-LLM checklist.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/Black-Swan-Causal-Labs/tripod-llm-mcp/blob/main/README.md",
+        "https://github.com/Black-Swan-Causal-Labs/tripod-llm-mcp/blob/c105cd4f51046fa6d3bb1932ca34bdb42b3ebeb8/docs/DECISIONS.md",
+        "https://github.com/Black-Swan-Causal-Labs/tripod-llm-mcp/blob/c105cd4f51046fa6d3bb1932ca34bdb42b3ebeb8/tripod_llm_mcp/server.py",
+        "https://pypi.org/project/tripod-llm-mcp/0.1.0/"
+      ],
+      "reviewGroup": "december-discovery-refresh",
+      "reviewedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "RWE-6992",
+    "name": "TRIPOD-SRMA MCP",
+    "kind": "MCP server + skill",
+    "category": "Literature & Evidence Synthesis",
+    "summary": "Assess reporting completeness for systematic reviews and meta-analyses of prediction model studies with the TRIPOD-SRMA checklist.",
+    "tags": [
+      "Documentation reviewed",
+      "TRIPOD",
+      "Reporting guidelines",
+      "MCP Skills extension"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Primary documentation and local MCP interface reviewed",
+    "runtime": "Local stdio smoke test · tools and skill discovery/read",
+    "repository": "Black-Swan-Causal-Labs/tripod-srma-mcp",
+    "website": "GitHub + PyPI",
+    "packages": "tripod-srma-mcp 0.1.0 (PyPI)",
+    "workflowFit": [
+      "Evidence Review & Synthesis"
+    ],
+    "capabilities": [
+      "Assess reporting completeness for systematic reviews and meta-analyses of prediction model studies with the TRIPOD-SRMA checklist.",
+      "45 scoreable reporting leaves, including the abstract checklist.",
+      "Resolves evidence quotes to manuscript spans and renders provenance-stamped checklist outputs.",
+      "Serves its fan-out skill via the MCP Skills extension with protocol 2026-07-28, with a readable resource on the older protocol tested."
+    ],
+    "limitation": "Assesses reporting completeness. Publisher preview benchmark: two reviews, compared with the guideline authors’ completed checklists. Agreement was 63/67 (94%) with partial reporting counted and 44/67 (66%) with full reporting required. The registry smoke test covered tool and skill access only.",
+    "url": "https://github.com/Black-Swan-Causal-Labs/tripod-srma-mcp",
+    "primarySourceURLs": [
+      "https://github.com/Black-Swan-Causal-Labs/tripod-srma-mcp/blob/main/README.md",
+      "https://github.com/Black-Swan-Causal-Labs/tripod-srma-mcp/blob/ed872f9d7b400648a7da54bdf6d5fc52fea58317/docs/DECISIONS.md",
+      "https://github.com/Black-Swan-Causal-Labs/tripod-srma-mcp/blob/ed872f9d7b400648a7da54bdf6d5fc52fea58317/tripod_srma_mcp/server.py",
+      "https://pypi.org/project/tripod-srma-mcp/0.1.0/"
+    ],
+    "primaryBlobSHA": "c258ae59d5eb5b5c3f0abeb0c967ed45fb7b3e7b",
+    "primaryRetrievedAt": "2026-12-09T05:15:32.017896+00:00",
+    "primaryTextSHA256": "02384db4843ac3bccb91d4438c15459737e8184c6e2668cb2db189f0ef55d9c8",
+    "license": "Apache-2.0",
+    "repositoryLastPush": "2026-12-07T23:04:11Z",
+    "publicSourceVerified": true,
+    "publicSourceVerifiedAt": "2026-12-09T05:15:32.017896+00:00",
+    "favorite": true,
+    "relevance": {
+      "id": "RWE-6992",
+      "decision": "Core",
+      "rationale": "Assess reporting completeness for systematic reviews and meta-analyses of prediction model studies with the TRIPOD-SRMA checklist.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/Black-Swan-Causal-Labs/tripod-srma-mcp/blob/main/README.md",
+        "https://github.com/Black-Swan-Causal-Labs/tripod-srma-mcp/blob/ed872f9d7b400648a7da54bdf6d5fc52fea58317/docs/DECISIONS.md",
+        "https://github.com/Black-Swan-Causal-Labs/tripod-srma-mcp/blob/ed872f9d7b400648a7da54bdf6d5fc52fea58317/tripod_srma_mcp/server.py",
+        "https://pypi.org/project/tripod-srma-mcp/0.1.0/"
+      ],
+      "reviewGroup": "december-discovery-refresh",
+      "reviewedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "RWE-6993",
+    "name": "ReviewSeed MCP App",
+    "kind": "MCP server + app",
+    "category": "Literature & Evidence Synthesis",
+    "summary": "Build and test evidence-review search queries using PubMed, ClinicalTrials.gov, ERIC and controlled vocabulary.",
+    "tags": [
+      "Documentation reviewed"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "SMABoundless/reviewseed-mcp-app",
+    "website": "GitHub",
+    "packages": "ReviewSeed MCP App",
+    "workflowFit": [
+      "Evidence Review & Synthesis"
+    ],
+    "capabilities": [
+      "Build and test evidence-review search queries using PubMed, ClinicalTrials.gov, ERIC and controlled vocabulary."
+    ],
+    "limitation": "Search development and query export only. Review search coverage and syntax for the target database.",
+    "url": "https://github.com/SMABoundless/reviewseed-mcp-app",
+    "primarySourceURLs": [
+      "https://github.com/SMABoundless/reviewseed-mcp-app/blob/main/README.md"
+    ],
+    "primaryBlobSHA": "eccc9e61354859e1fa855b1dbb00730374a3886d",
+    "primaryRetrievedAt": "2026-12-09T05:15:40.937458+00:00",
+    "primaryTextSHA256": "9e497a6396b89dbea7e8eefc466a0058bb3a907f82d50303334b57c5694ae771",
+    "license": "Apache-2.0",
+    "repositoryLastPush": "2026-12-07T14:14:30Z",
+    "publicSourceVerified": true,
+    "publicSourceVerifiedAt": "2026-12-09T05:15:40.937458+00:00",
+    "relevance": {
+      "id": "RWE-6993",
+      "decision": "Core",
+      "rationale": "Build and test evidence-review search queries using PubMed, ClinicalTrials.gov, ERIC and controlled vocabulary.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/SMABoundless/reviewseed-mcp-app/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-refresh",
+      "reviewedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "RWE-6994",
+    "name": "Forever Healthy Evidence MCP",
+    "kind": "MCP server",
+    "category": "Literature & Evidence Synthesis",
+    "summary": "Search medical literature and public trial and drug-label sources, with citation graph and local evidence-library tools.",
+    "tags": [
+      "Documentation reviewed"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "forever-healthy/evidence-mcp",
+    "website": "GitHub",
+    "packages": "evidence-mcp",
+    "workflowFit": [
+      "Evidence Review & Synthesis"
+    ],
+    "capabilities": [
+      "Search medical literature and public trial and drug-label sources, with citation graph and local evidence-library tools."
+    ],
+    "limitation": "Scoped to documented PubMed, ClinicalTrials.gov, DailyMed and OpenAlex operations. Confirm links, coverage and interpretations against primary records.",
+    "url": "https://github.com/forever-healthy/evidence-mcp",
+    "primarySourceURLs": [
+      "https://github.com/forever-healthy/evidence-mcp/blob/main/README.md"
+    ],
+    "primaryBlobSHA": "181a6e7731e3fb8d5078df21cceb5e45e585e6b1",
+    "primaryRetrievedAt": "2026-12-09T05:15:51.926970+00:00",
+    "primaryTextSHA256": "dfaf7f26e1c10b8ac3343f86bf3816d72851e19b275315087effa7cfb4cce587",
+    "license": "MIT",
+    "repositoryLastPush": "2026-11-29T23:07:53Z",
+    "publicSourceVerified": true,
+    "publicSourceVerifiedAt": "2026-12-09T05:15:51.926970+00:00",
+    "relevance": {
+      "id": "RWE-6994",
+      "decision": "Core",
+      "rationale": "Search medical literature and public trial and drug-label sources, with citation graph and local evidence-library tools.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/forever-healthy/evidence-mcp/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-refresh",
+      "reviewedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "RWE-6995",
+    "name": "PubVerify MCP",
+    "kind": "MCP server",
+    "category": "Literature & Evidence Synthesis",
+    "summary": "Verify biomedical citations and retraction indicators in batches and check corresponding-author evidence against PMC, OpenAlex and publisher metadata.",
+    "tags": [
+      "Documentation reviewed"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "drstrangerujn/pubverify-mcp",
+    "website": "GitHub",
+    "packages": "pubverify-mcp",
+    "workflowFit": [
+      "Evidence Review & Synthesis"
+    ],
+    "capabilities": [
+      "Verify biomedical citations and retraction indicators in batches and check corresponding-author evidence against PMC, OpenAlex and publisher metadata."
+    ],
+    "limitation": "Author identification depends on available metadata. Review flagged discrepancies and avoid interpreting a missing flag as proof that an article remains current.",
+    "url": "https://github.com/drstrangerujn/pubverify-mcp",
+    "primarySourceURLs": [
+      "https://github.com/drstrangerujn/pubverify-mcp/blob/main/README.md"
+    ],
+    "primaryBlobSHA": "d6d7d862705b271c078f6ca5fba6a4651d9267f9",
+    "primaryRetrievedAt": "2026-12-09T05:15:49.443742+00:00",
+    "primaryTextSHA256": "621cfe56bfb27527dd2c51c94df96a2b50ed53638111d85d96f183086ba48e32",
+    "license": "MIT",
+    "repositoryLastPush": "2026-11-25T02:36:07Z",
+    "publicSourceVerified": true,
+    "publicSourceVerifiedAt": "2026-12-09T05:15:49.443742+00:00",
+    "relevance": {
+      "id": "RWE-6995",
+      "decision": "Core",
+      "rationale": "Verify biomedical citations and retraction indicators in batches and check corresponding-author evidence against PMC, OpenAlex and publisher metadata.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/drstrangerujn/pubverify-mcp/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-refresh",
+      "reviewedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "RWE-6996",
+    "name": "Clinical Trials Sponsor Pipeline MCP",
+    "kind": "MCP server",
+    "category": "Trials & Study Design",
+    "summary": "Search ClinicalTrials.gov by sponsor, condition or intervention and return structured trial rows for sponsor landscape review.",
+    "tags": [
+      "Documentation reviewed"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "mambalabsdev/mcp-clinical-trials-sponsor-pipeline",
+    "website": "GitHub",
+    "packages": "@mambalabsdev/mcp-clinical-trials-sponsor-pipeline",
+    "workflowFit": [
+      "Clinical Trial Registries & Results"
+    ],
+    "capabilities": [
+      "Search ClinicalTrials.gov by sponsor, condition or intervention and return structured trial rows for sponsor landscape review."
+    ],
+    "limitation": "Uses the Apify actor and its access terms. Verify sponsor name variants, collaborator attribution and indexing lag against ClinicalTrials.gov.",
+    "url": "https://github.com/mambalabsdev/mcp-clinical-trials-sponsor-pipeline",
+    "primarySourceURLs": [
+      "https://github.com/mambalabsdev/mcp-clinical-trials-sponsor-pipeline/blob/main/README.md"
+    ],
+    "primaryBlobSHA": "f373520d3c0d3bda7fc6dd0528d389695f0d26f8",
+    "primaryRetrievedAt": "2026-12-09T05:15:37.253762+00:00",
+    "primaryTextSHA256": "e5abf690dd40cd41692845989628be7d205bd60aeb02f700edcb7fb08d067cbc",
+    "license": "MIT",
+    "repositoryLastPush": "2026-12-08T20:12:28Z",
+    "publicSourceVerified": true,
+    "publicSourceVerifiedAt": "2026-12-09T05:15:37.253762+00:00",
+    "relevance": {
+      "id": "RWE-6996",
+      "decision": "Core",
+      "rationale": "Search ClinicalTrials.gov by sponsor, condition or intervention and return structured trial rows for sponsor landscape review.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/mambalabsdev/mcp-clinical-trials-sponsor-pipeline/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-refresh",
+      "reviewedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "RWE-6997",
+    "name": "Pipeworx IRCT",
+    "kind": "MCP gateway component",
+    "category": "Trials & Study Design",
+    "summary": "Search the Iranian Registry of Clinical Trials and retrieve individual IRCT registrations.",
+    "tags": [
+      "Documentation reviewed"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "pipeworx-io/mcp-ir-irct",
+    "website": "GitHub",
+    "packages": "ir-irct",
+    "workflowFit": [
+      "Clinical Trial Registries & Results"
+    ],
+    "capabilities": [
+      "Search the Iranian Registry of Clinical Trials and retrieve individual IRCT registrations."
+    ],
+    "limitation": "Scoped to the IRCT pack. Search status filtering is unavailable and displayed fields depend on source-language coverage.",
+    "url": "https://github.com/pipeworx-io/mcp-ir-irct",
+    "primarySourceURLs": [
+      "https://github.com/pipeworx-io/mcp-ir-irct/blob/main/README.md"
+    ],
+    "primaryBlobSHA": "80793a56bcfffede105fbb21e0fb3d12c3f247d7",
+    "primaryRetrievedAt": "2026-12-09T05:16:06.207337+00:00",
+    "primaryTextSHA256": "c5ef42ea43ddd6a9a309a986744290530ed4d651aced009bbef2209bd428cd4c",
+    "license": "MIT",
+    "repositoryLastPush": "2026-11-17T20:18:16Z",
+    "publicSourceVerified": true,
+    "publicSourceVerifiedAt": "2026-12-09T05:16:06.207337+00:00",
+    "relevance": {
+      "id": "RWE-6997",
+      "decision": "Core",
+      "rationale": "Search the Iranian Registry of Clinical Trials and retrieve individual IRCT registrations.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/pipeworx-io/mcp-ir-irct/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-refresh",
+      "reviewedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "RWE-6998",
+    "name": "Pipeworx Japan Registry of Clinical Trials (jRCT)",
+    "kind": "MCP gateway component",
+    "category": "Trials & Study Design",
+    "summary": "Search the Japan Registry of Clinical Trials in Japanese or English and retrieve trial records by jRCT identifier.",
+    "tags": [
+      "Documentation reviewed"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "pipeworx-io/mcp-jp-jrct",
+    "website": "GitHub",
+    "packages": "jp-jrct",
+    "workflowFit": [
+      "Clinical Trial Registries & Results"
+    ],
+    "capabilities": [
+      "Search the Japan Registry of Clinical Trials in Japanese or English and retrieve trial records by jRCT identifier."
+    ],
+    "limitation": "Scoped to the jRCT pack. The underlying registry restricts repeated automated access. Use targeted lookups.",
+    "url": "https://github.com/pipeworx-io/mcp-jp-jrct",
+    "primarySourceURLs": [
+      "https://github.com/pipeworx-io/mcp-jp-jrct/blob/main/README.md"
+    ],
+    "primaryBlobSHA": "02c49bd2561e7d3c7db88cd3bdabdb4553867a8e",
+    "primaryRetrievedAt": "2026-12-09T05:16:06.340865+00:00",
+    "primaryTextSHA256": "41fd4be7aeff0b82d1f88e1bee4a0416561ab9b7a124815c19d4de731cab8cac",
+    "license": "MIT",
+    "repositoryLastPush": "2026-11-18T01:14:20Z",
+    "publicSourceVerified": true,
+    "publicSourceVerifiedAt": "2026-12-09T05:16:06.340865+00:00",
+    "relevance": {
+      "id": "RWE-6998",
+      "decision": "Core",
+      "rationale": "Search the Japan Registry of Clinical Trials in Japanese or English and retrieve trial records by jRCT identifier.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/pipeworx-io/mcp-jp-jrct/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-refresh",
+      "reviewedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "RWE-6999",
+    "name": "Pipeworx UMIN Clinical Trials Registry",
+    "kind": "MCP gateway component",
+    "category": "Trials & Study Design",
+    "summary": "Search the English-language UMIN Clinical Trials Registry and retrieve registrations by UMIN identifier.",
+    "tags": [
+      "Documentation reviewed"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "pipeworx-io/mcp-jp-umin-ctr",
+    "website": "GitHub",
+    "packages": "jp-umin-ctr",
+    "workflowFit": [
+      "Clinical Trial Registries & Results"
+    ],
+    "capabilities": [
+      "Search the English-language UMIN Clinical Trials Registry and retrieve registrations by UMIN identifier."
+    ],
+    "limitation": "Scoped to the UMIN-CTR pack. Japanese-only records and queries are outside this adapter’s documented coverage.",
+    "url": "https://github.com/pipeworx-io/mcp-jp-umin-ctr",
+    "primarySourceURLs": [
+      "https://github.com/pipeworx-io/mcp-jp-umin-ctr/blob/main/README.md"
+    ],
+    "primaryBlobSHA": "e7a2d01330d951ecc4cd78d6d53fa882f7e1af9c",
+    "primaryRetrievedAt": "2026-12-09T05:16:06.401302+00:00",
+    "primaryTextSHA256": "305a9adc36e46793ae7526ac620e3db75fc70d6f47b0aba00fab91cfa769ec2d",
+    "license": "MIT",
+    "repositoryLastPush": "2026-11-18T20:19:53Z",
+    "publicSourceVerified": true,
+    "publicSourceVerifiedAt": "2026-12-09T05:16:06.401302+00:00",
+    "relevance": {
+      "id": "RWE-6999",
+      "decision": "Core",
+      "rationale": "Search the English-language UMIN Clinical Trials Registry and retrieve registrations by UMIN identifier.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/pipeworx-io/mcp-jp-umin-ctr/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-refresh",
+      "reviewedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "RWE-7000",
+    "name": "Pipeworx Korea Clinical Research Information Service",
+    "kind": "MCP gateway component",
+    "category": "Trials & Study Design",
+    "summary": "Search Korea’s Clinical Research Information Service and retrieve clinical trial registrations by KCT identifier.",
+    "tags": [
+      "Documentation reviewed"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "pipeworx-io/mcp-kr-cris",
+    "website": "GitHub",
+    "packages": "kr-cris",
+    "workflowFit": [
+      "Clinical Trial Registries & Results"
+    ],
+    "capabilities": [
+      "Search Korea’s Clinical Research Information Service and retrieve clinical trial registrations by KCT identifier."
+    ],
+    "limitation": "Scoped to the CRIS pack. Source records can be incomplete, and availability is dependent on the upstream registry.",
+    "url": "https://github.com/pipeworx-io/mcp-kr-cris",
+    "primarySourceURLs": [
+      "https://github.com/pipeworx-io/mcp-kr-cris/blob/main/README.md"
+    ],
+    "primaryBlobSHA": "bf6823f2f605022f93d2823e23122b54a58dab8c",
+    "primaryRetrievedAt": "2026-12-09T05:16:06.958916+00:00",
+    "primaryTextSHA256": "4bba4d824db0c969223930b6e1603144954fe797a2b77a790ee5bf9b365b02f7",
+    "license": "MIT",
+    "repositoryLastPush": "2026-11-18T20:21:35Z",
+    "publicSourceVerified": true,
+    "publicSourceVerifiedAt": "2026-12-09T05:16:06.958916+00:00",
+    "relevance": {
+      "id": "RWE-7000",
+      "decision": "Core",
+      "rationale": "Search Korea’s Clinical Research Information Service and retrieve clinical trial registrations by KCT identifier.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/pipeworx-io/mcp-kr-cris/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-refresh",
+      "reviewedAt": "2026-12-08"
+    }
+  }
+]
