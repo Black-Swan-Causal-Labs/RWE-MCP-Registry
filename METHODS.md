@@ -8,6 +8,10 @@
 
 All 12 shortlisted candidates met the Core relevance criteria after first-party documentation review. The [reviewed records](data/reviewed-additions-2026-11-14.json) preserve the scope, limitations and sources for each addition (RWE-6978 through RWE-6989). The survey and PRISMA-S records cover specific named skills. The review assessed documented capabilities and did not run the tools.
 
+## December 8 editorial follow-up
+
+The [editorial follow-up audit](public-data/review-follow-up-2026-12-08.json) records decisions for the 438 candidates in the review workbook. It added 87 from that queue, excluded 216, reconciled 20 to recorded capabilities and held 115 for evidence or component questions. The follow-up also added eight previously shortlisted capabilities after checking the published catalogue for overlap. In total, 95 Core records were added to the 4,305-card first December release. The public catalogue and workbook contain 4,400 Core records. New cards received scoped primary-documentation review.
+
 ## December 8 discovery refresh
 
 The [December refresh report](public-data/search-refresh-2026-12-08.md) and [structured audit](public-data/search-refresh-2026-12-08.json) record the search and candidate dispositions. The public baseline includes the November 14 additions. The Official MCP Registry and GitHub searches use an October 12 overlap, with duplicate repositories and endpoint aliases reconciled against the current catalogue. Ranked searches of Smithery’s public directory replace its retired API lane.

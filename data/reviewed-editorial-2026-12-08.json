@@ -1,0 +1,4214 @@
+[
+  {
+    "id": "RWE-7001",
+    "name": "FDA Clearance and Recall Monitor MCP",
+    "kind": "MCP server",
+    "category": "Drug & Device Safety",
+    "summary": "Surfaces openFDA device clearances and approvals and device, drug and food recall records.",
+    "tags": [
+      "openFDA",
+      "Recalls",
+      "510(k)",
+      "PMA"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "mambalabsdev/mcp-fda-clearance-recall-monitor",
+    "website": "GitHub",
+    "packages": "mcp-fda-clearance-recall-monitor",
+    "workflowFit": [
+      "Drug & Device Safety"
+    ],
+    "capabilities": [
+      "Queries 510(k), PMA and recall datasets.",
+      "Filters records by product or company and event date."
+    ],
+    "limitation": "Live calls require an Apify API token. Check source records before using them for safety or regulatory decisions.",
+    "url": "https://github.com/mambalabsdev/mcp-fda-clearance-recall-monitor",
+    "primarySourceURLs": [
+      "https://github.com/mambalabsdev/mcp-fda-clearance-recall-monitor/blob/main/README.md"
+    ],
+    "primaryBlobSHA": "ba0be55b09471983731adc9c9b1ac8b49ebc2756",
+    "primaryTextSHA256": "30d9b6fa58f005077b9baca6cafdeb719af4278e6981ab7a9d0cd9dd49afc0b4",
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7001",
+      "decision": "Core",
+      "rationale": "Surfaces openFDA device clearances and approvals and device, drug and food recall records.",
+      "relevanceBasis": "Surfaces openFDA device clearances and approvals and device, drug and food recall records. Scope: Live calls require an Apify API token. Check source records before using them for safety or regulatory decisions.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/mambalabsdev/mcp-fda-clearance-recall-monitor/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-shortlist",
+      "reviewedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "RWE-7002",
+    "name": "DATASUS SIH/SUS MCP",
+    "kind": "MCP server",
+    "category": "Public Health & Surveillance",
+    "summary": "Queries aggregate Brazilian public hospital admissions, trends and rates from an SIH/SUS data mirror.",
+    "tags": [
+      "Brazil",
+      "Hospital admissions",
+      "DATASUS",
+      "ICSAP"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "SidneyBissoli/sih-br-mcp",
+    "website": "GitHub",
+    "packages": "sih-br-mcp",
+    "workflowFit": [
+      "Public Health & Surveillance"
+    ],
+    "capabilities": [
+      "Groups admissions by diagnosis, age, time and geography.",
+      "Documents ICSAP indicators and crude or age-standardized admission rates."
+    ],
+    "limitation": "Unofficial aggregate mirror. Verify data vintage, population denominators and important counts against DATASUS.",
+    "url": "https://github.com/SidneyBissoli/sih-br-mcp",
+    "primarySourceURLs": [
+      "https://github.com/SidneyBissoli/sih-br-mcp/blob/master/README.md"
+    ],
+    "primaryBlobSHA": "a11a182fb4cf00fe8394d030f0f38fe4dc844d91",
+    "primaryTextSHA256": "89eae32c5f3a290a7b6d0a1692c1df003a2967d97b63a0ad7ecd8d6ccfa42b96",
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7002",
+      "decision": "Core",
+      "rationale": "Queries aggregate Brazilian public hospital admissions, trends and rates from an SIH/SUS data mirror.",
+      "relevanceBasis": "Queries aggregate Brazilian public hospital admissions, trends and rates from an SIH/SUS data mirror. Scope: Unofficial aggregate mirror. Verify data vintage, population denominators and important counts against DATASUS.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/SidneyBissoli/sih-br-mcp/blob/master/README.md"
+      ],
+      "reviewGroup": "december-discovery-shortlist",
+      "reviewedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "RWE-7003",
+    "name": "ANS SMT FHIR Terminology MCP",
+    "kind": "MCP server",
+    "category": "Data Preparation, Standards & Terminology",
+    "summary": "Searches the French national health terminology service and uses FHIR terminology operations for codes and value sets.",
+    "tags": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "ansforge/interop-outil-serveur-mcp-api-fhir-smt",
+    "website": "GitHub",
+    "packages": "ANS SMT FHIR Terminology MCP",
+    "workflowFit": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "capabilities": [
+      "Searches the French national health terminology service and uses FHIR terminology operations for codes and value sets."
+    ],
+    "limitation": "Validate the mapping and standard version on representative inputs before production use.",
+    "url": "https://github.com/ansforge/interop-outil-serveur-mcp-api-fhir-smt",
+    "primarySourceURLs": [
+      "https://github.com/ansforge/interop-outil-serveur-mcp-api-fhir-smt/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Not verified",
+    "relevance": {
+      "id": "RWE-7003",
+      "decision": "Core",
+      "rationale": "Searches the French national health terminology service and uses FHIR terminology operations for codes and value sets.",
+      "relevanceBasis": "Searches the French national health terminology service and uses FHIR terminology operations for codes and value sets. Scope: Validate the mapping and standard version on representative inputs before production use.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/ansforge/interop-outil-serveur-mcp-api-fhir-smt/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "8115d08b8849fee0cbc5365d62582af0aebf79b5",
+    "primaryTextSHA256": "4a0585c0e9a9d570e6ead6ef4e12ee593db3b06ab584bbb17e5b5ea62f1c43d1"
+  },
+  {
+    "id": "RWE-7004",
+    "name": "Healthcare Feed Triage",
+    "kind": "MCP server + desktop extension",
+    "category": "Data Preparation, Standards & Terminology",
+    "summary": "Checks healthcare feed freshness and schema quality and assembles a triage report.",
+    "tags": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "apratsunrthd/refhealth-feed-triage",
+    "website": "GitHub",
+    "packages": "Healthcare Feed Triage",
+    "workflowFit": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "capabilities": [
+      "Checks healthcare feed freshness and schema quality and assembles a triage report."
+    ],
+    "limitation": "Validate the mapping and standard version on representative inputs before production use.",
+    "url": "https://github.com/apratsunrthd/refhealth-feed-triage",
+    "primarySourceURLs": [
+      "https://github.com/apratsunrthd/refhealth-feed-triage/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7004",
+      "decision": "Core",
+      "rationale": "Checks healthcare feed freshness and schema quality and assembles a triage report.",
+      "relevanceBasis": "Checks healthcare feed freshness and schema quality and assembles a triage report. Scope: Validate the mapping and standard version on representative inputs before production use.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/apratsunrthd/refhealth-feed-triage/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "58cf97606ba520fdd38e8ffc5626f5ad0740da27",
+    "primaryTextSHA256": "cdf6b1785df71b47d1121276a4223d96e352e712bbe84fc4fc65f17eda5cfbbd"
+  },
+  {
+    "id": "RWE-7005",
+    "name": "FHIR Journey MCP",
+    "kind": "MCP server",
+    "category": "Clinical & Patient-Generated Data",
+    "summary": "Retrieves patient timelines and care-transition context from a configured FHIR R4 service.",
+    "tags": [
+      "Clinical & Patient-Generated Data"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "Ath404/fhir-journey-mcp",
+    "website": "GitHub",
+    "packages": "FHIR Journey MCP",
+    "workflowFit": [
+      "Clinical & Patient-Generated Data"
+    ],
+    "capabilities": [
+      "Retrieves patient timelines and care-transition context from a configured FHIR R4 service."
+    ],
+    "limitation": "Coverage depends on the connected data source and permissions. Check completeness and permitted use separately.",
+    "url": "https://github.com/Ath404/fhir-journey-mcp",
+    "primarySourceURLs": [
+      "https://github.com/Ath404/fhir-journey-mcp/blob/master/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7005",
+      "decision": "Core",
+      "rationale": "Retrieves patient timelines and care-transition context from a configured FHIR R4 service.",
+      "relevanceBasis": "Retrieves patient timelines and care-transition context from a configured FHIR R4 service. Scope: Coverage depends on the connected data source and permissions. Check completeness and permitted use separately.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/Ath404/fhir-journey-mcp/blob/master/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "332a8a8c7746377c848511cc16ef8f9952f2d803",
+    "primaryTextSHA256": "77f8bd0a165ce9628eb16eb6d0e157c824b2ccc7fedda6278725138d011a801b"
+  },
+  {
+    "id": "RWE-7006",
+    "name": "SDTM Insight Studio",
+    "kind": "Research tool",
+    "category": "Data Preparation, Standards & Terminology",
+    "summary": "Reviews CDISC SDTM mapping choices and associated risks using source documentation and a local mapping workflow.",
+    "tags": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "binyancode/cdisc-library-mcp-server",
+    "website": "GitHub",
+    "packages": "SDTM Insight Studio",
+    "workflowFit": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "capabilities": [
+      "Reviews CDISC SDTM mapping choices and associated risks using source documentation and a local mapping workflow."
+    ],
+    "limitation": "The mapping review uses synthetic input templates. The demonstration does not generate production SDTM datasets.",
+    "url": "https://github.com/binyancode/cdisc-library-mcp-server",
+    "primarySourceURLs": [
+      "https://github.com/binyancode/cdisc-library-mcp-server/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Not verified",
+    "relevance": {
+      "id": "RWE-7006",
+      "decision": "Core",
+      "rationale": "Reviews CDISC SDTM mapping choices and associated risks using source documentation and a local mapping workflow.",
+      "relevanceBasis": "Reviews CDISC SDTM mapping choices and associated risks using source documentation and a local mapping workflow. Scope: The mapping review uses synthetic input templates. The demonstration does not generate production SDTM datasets.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/binyancode/cdisc-library-mcp-server/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "53d86d5c0a5992ead7e5640e23f19349d9fff289",
+    "primaryTextSHA256": "37d648b5bb5817a12d6177e0ce42d8f947d83078d27a9a11fb07860ac09d3304"
+  },
+  {
+    "id": "RWE-7007",
+    "name": "Biomarker SDTM Skill",
+    "kind": "Agent skill",
+    "category": "Data Preparation, Standards & Terminology",
+    "summary": "Maps biomarker assay documentation and laboratory inputs to CDISC SDTM and records provenance in BioCompute Objects.",
+    "tags": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "clinical-biomarkers/biomarker-sdtm",
+    "website": "GitHub",
+    "packages": "Biomarker SDTM Skill",
+    "workflowFit": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "capabilities": [
+      "Maps biomarker assay documentation and laboratory inputs to CDISC SDTM and records provenance in BioCompute Objects."
+    ],
+    "limitation": "Validate the mapping and standard version on representative inputs before production use.",
+    "url": "https://github.com/clinical-biomarkers/biomarker-sdtm",
+    "primarySourceURLs": [
+      "https://github.com/clinical-biomarkers/biomarker-sdtm/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7007",
+      "decision": "Core",
+      "rationale": "Maps biomarker assay documentation and laboratory inputs to CDISC SDTM and records provenance in BioCompute Objects.",
+      "relevanceBasis": "Maps biomarker assay documentation and laboratory inputs to CDISC SDTM and records provenance in BioCompute Objects. Scope: Validate the mapping and standard version on representative inputs before production use.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/clinical-biomarkers/biomarker-sdtm/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "fd28344f95310b2777140b6e6cd00d90beb7b0a3",
+    "primaryTextSHA256": "c774052c80a6bdeae27da72a0a30f164cb76b651a076bb8fcc5b9c7e9b24f56c"
+  },
+  {
+    "id": "RWE-7008",
+    "name": "Anpheros FHIR MCP",
+    "kind": "MCP server",
+    "category": "Clinical & Patient-Generated Data",
+    "summary": "Provides consent-scoped FHIR R4 retrieval through a healthcare API and a synthetic sandbox.",
+    "tags": [
+      "Clinical & Patient-Generated Data"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "anpheros/mcp-server",
+    "website": "GitHub",
+    "packages": "Anpheros FHIR MCP",
+    "workflowFit": [
+      "Clinical & Patient-Generated Data"
+    ],
+    "capabilities": [
+      "Provides consent-scoped FHIR R4 retrieval through a healthcare API and a synthetic sandbox."
+    ],
+    "limitation": "Coverage depends on the connected data source and permissions. Check completeness and permitted use separately.",
+    "url": "https://github.com/anpheros/mcp-server",
+    "primarySourceURLs": [
+      "https://github.com/anpheros/mcp-server/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Apache-2.0",
+    "relevance": {
+      "id": "RWE-7008",
+      "decision": "Core",
+      "rationale": "Provides consent-scoped FHIR R4 retrieval through a healthcare API and a synthetic sandbox.",
+      "relevanceBasis": "Provides consent-scoped FHIR R4 retrieval through a healthcare API and a synthetic sandbox. Scope: Coverage depends on the connected data source and permissions. Check completeness and permitted use separately.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/anpheros/mcp-server/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "e7a6fb1451deb3ae5726fbcf50ad49a91579afc0",
+    "primaryTextSHA256": "bae041c11186dae81f360c1f9fef72bd748ceec7ae600ef6f898b25e68ed1c23"
+  },
+  {
+    "id": "RWE-7009",
+    "name": "Cosyte Healthcare Data Skills",
+    "kind": "Skill collection",
+    "category": "Data Preparation, Standards & Terminology",
+    "summary": "Guides agents in using Cosyte libraries for healthcare data parsing, terminology and interoperability.",
+    "tags": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "cosyte/agent-skills",
+    "website": "GitHub",
+    "packages": "Cosyte Healthcare Data Skills",
+    "workflowFit": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "capabilities": [
+      "Guides agents in using Cosyte libraries for healthcare data parsing, terminology and interoperability."
+    ],
+    "limitation": "Validate the mapping and standard version on representative inputs before production use.",
+    "url": "https://github.com/cosyte/agent-skills",
+    "primarySourceURLs": [
+      "https://github.com/cosyte/agent-skills/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7009",
+      "decision": "Core",
+      "rationale": "Guides agents in using Cosyte libraries for healthcare data parsing, terminology and interoperability.",
+      "relevanceBasis": "Guides agents in using Cosyte libraries for healthcare data parsing, terminology and interoperability. Scope: Validate the mapping and standard version on representative inputs before production use.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/cosyte/agent-skills/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "973ea315cea0b0187f51dde297903a51b2c70c72",
+    "primaryTextSHA256": "0b4f965c57786a616a718f34a1c8f091104474fdd1e31616d5b5cff92922f5be"
+  },
+  {
+    "id": "RWE-7010",
+    "name": "CQF Skills",
+    "kind": "Skill collection",
+    "category": "Data Preparation, Standards & Terminology",
+    "summary": "Documents CQL authoring and FHIR Clinical Reasoning and implementation-guide workflows.",
+    "tags": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "cqframework/cqf-skills",
+    "website": "GitHub",
+    "packages": "CQF Skills",
+    "workflowFit": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "capabilities": [
+      "Documents CQL authoring and FHIR Clinical Reasoning and implementation-guide workflows."
+    ],
+    "limitation": "Validate the mapping and standard version on representative inputs before production use.",
+    "url": "https://github.com/cqframework/cqf-skills",
+    "primarySourceURLs": [
+      "https://github.com/cqframework/cqf-skills/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "CC0-1.0",
+    "relevance": {
+      "id": "RWE-7010",
+      "decision": "Core",
+      "rationale": "Documents CQL authoring and FHIR Clinical Reasoning and implementation-guide workflows.",
+      "relevanceBasis": "Documents CQL authoring and FHIR Clinical Reasoning and implementation-guide workflows. Scope: Validate the mapping and standard version on representative inputs before production use.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/cqframework/cqf-skills/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "ef3807247db7e5e9811e338f5f19df06204d4ea9",
+    "primaryTextSHA256": "18e76e93851bd0d3738c841f5ee7a99cffc55b2ff3c607799035bb02396f4fbc"
+  },
+  {
+    "id": "RWE-7011",
+    "name": "FHIR Inspector MCP",
+    "kind": "MCP server",
+    "category": "Data Preparation, Standards & Terminology",
+    "summary": "Inspects and validates FHIR resources and bundles for interoperability and data preparation.",
+    "tags": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "CytoCync/fhir-inspector-mcp",
+    "website": "GitHub",
+    "packages": "FHIR Inspector MCP",
+    "workflowFit": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "capabilities": [
+      "Inspects and validates FHIR resources and bundles for interoperability and data preparation."
+    ],
+    "limitation": "Validate the mapping and standard version on representative inputs before production use.",
+    "url": "https://github.com/CytoCync/fhir-inspector-mcp",
+    "primarySourceURLs": [
+      "https://github.com/CytoCync/fhir-inspector-mcp/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7011",
+      "decision": "Core",
+      "rationale": "Inspects and validates FHIR resources and bundles for interoperability and data preparation.",
+      "relevanceBasis": "Inspects and validates FHIR resources and bundles for interoperability and data preparation. Scope: Validate the mapping and standard version on representative inputs before production use.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/CytoCync/fhir-inspector-mcp/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "c3c9777d0286ed488264bca7f57bbde88e8589c4",
+    "primaryTextSHA256": "8398752f573bc90632a03f6d9bc53f0e44055d3fc3ba26705804ef43118b1e03"
+  },
+  {
+    "id": "RWE-7012",
+    "name": "HL7 v2 Interface Skill",
+    "kind": "Agent skill",
+    "category": "Data Preparation, Standards & Terminology",
+    "summary": "Provides reusable guidance and examples for importing, exporting and testing HL7 v2 healthcare messages.",
+    "tags": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "dareinelt/hl7-v2-interface-skill",
+    "website": "GitHub",
+    "packages": "HL7 v2 Interface Skill",
+    "workflowFit": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "capabilities": [
+      "Provides reusable guidance and examples for importing, exporting and testing HL7 v2 healthcare messages."
+    ],
+    "limitation": "Validate the mapping and standard version on representative inputs before production use.",
+    "url": "https://github.com/dareinelt/hl7-v2-interface-skill",
+    "primarySourceURLs": [
+      "https://github.com/dareinelt/hl7-v2-interface-skill/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7012",
+      "decision": "Core",
+      "rationale": "Provides reusable guidance and examples for importing, exporting and testing HL7 v2 healthcare messages.",
+      "relevanceBasis": "Provides reusable guidance and examples for importing, exporting and testing HL7 v2 healthcare messages. Scope: Validate the mapping and standard version on representative inputs before production use.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/dareinelt/hl7-v2-interface-skill/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "37b609f7aca40c5150dfd9df345a0ff16715fe7a",
+    "primaryTextSHA256": "f844bdc61c2dcb5c4b389e7abedd6c7303c6ba91411dcc2b09f5de651c32e1dc"
+  },
+  {
+    "id": "RWE-7013",
+    "name": "FHIRBridge Context",
+    "kind": "MCP server + CLI",
+    "category": "Data Preparation, Standards & Terminology",
+    "summary": "Normalizes FHIR R4 exports and includes de-identification and encounter-context preparation features.",
+    "tags": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "Digital-Healthcare-OpenSource/fhirbridge-context",
+    "website": "GitHub",
+    "packages": "FHIRBridge Context",
+    "workflowFit": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "capabilities": [
+      "Normalizes FHIR R4 exports and includes de-identification and encounter-context preparation features."
+    ],
+    "limitation": "Validate the mapping and standard version on representative inputs before production use.",
+    "url": "https://github.com/Digital-Healthcare-OpenSource/fhirbridge-context",
+    "primarySourceURLs": [
+      "https://github.com/Digital-Healthcare-OpenSource/fhirbridge-context/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7013",
+      "decision": "Core",
+      "rationale": "Normalizes FHIR R4 exports and includes de-identification and encounter-context preparation features.",
+      "relevanceBasis": "Normalizes FHIR R4 exports and includes de-identification and encounter-context preparation features. Scope: Validate the mapping and standard version on representative inputs before production use.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/Digital-Healthcare-OpenSource/fhirbridge-context/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "9c48d01638a347af306639d8b977653a0d448889",
+    "primaryTextSHA256": "3a7fede23266cfec95d775c01298e157daf248d34fb40b899a24a260271ebab3"
+  },
+  {
+    "id": "RWE-7014",
+    "name": "MyChart FHIR MCP",
+    "kind": "MCP server + CLI",
+    "category": "Clinical & Patient-Generated Data",
+    "summary": "Uses SMART on FHIR authorization to retrieve a user's available Epic MyChart records.",
+    "tags": [
+      "Clinical & Patient-Generated Data"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "elderibeiro/mychart-fhir-mcp",
+    "website": "GitHub",
+    "packages": "MyChart FHIR MCP",
+    "workflowFit": [
+      "Clinical & Patient-Generated Data"
+    ],
+    "capabilities": [
+      "Uses SMART on FHIR authorization to retrieve a user's available Epic MyChart records."
+    ],
+    "limitation": "Coverage depends on the connected data source and permissions. Check completeness and permitted use separately.",
+    "url": "https://github.com/elderibeiro/mychart-fhir-mcp",
+    "primarySourceURLs": [
+      "https://github.com/elderibeiro/mychart-fhir-mcp/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Apache-2.0",
+    "relevance": {
+      "id": "RWE-7014",
+      "decision": "Core",
+      "rationale": "Uses SMART on FHIR authorization to retrieve a user's available Epic MyChart records.",
+      "relevanceBasis": "Uses SMART on FHIR authorization to retrieve a user's available Epic MyChart records. Scope: Coverage depends on the connected data source and permissions. Check completeness and permitted use separately.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/elderibeiro/mychart-fhir-mcp/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "db882ff95217a2fd82e8b7060af67dafd8cb97f5",
+    "primaryTextSHA256": "236013d409717e4be27fb60d4c04bffda56d37940cee16125113b56f0457a7bb"
+  },
+  {
+    "id": "RWE-7015",
+    "name": "Facundo Mogica FHIR MCP",
+    "kind": "MCP server",
+    "category": "Clinical & Patient-Generated Data",
+    "summary": "Queries patients, observations and medication records from a FHIR R4 service.",
+    "tags": [
+      "Clinical & Patient-Generated Data"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "facundomogica/fhir-mcp",
+    "website": "GitHub",
+    "packages": "Facundo Mogica FHIR MCP",
+    "workflowFit": [
+      "Clinical & Patient-Generated Data"
+    ],
+    "capabilities": [
+      "Queries patients, observations and medication records from a FHIR R4 service."
+    ],
+    "limitation": "Coverage depends on the connected data source and permissions. Check completeness and permitted use separately.",
+    "url": "https://github.com/facundomogica/fhir-mcp",
+    "primarySourceURLs": [
+      "https://github.com/facundomogica/fhir-mcp/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7015",
+      "decision": "Core",
+      "rationale": "Queries patients, observations and medication records from a FHIR R4 service.",
+      "relevanceBasis": "Queries patients, observations and medication records from a FHIR R4 service. Scope: Coverage depends on the connected data source and permissions. Check completeness and permitted use separately.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/facundomogica/fhir-mcp/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "1047e6a0ddf890d422355a2da374bc8d46bd1cc7",
+    "primaryTextSHA256": "7cff201329789d81497645b2c9a93017bda467820e27d8f988988700982ec719"
+  },
+  {
+    "id": "RWE-7016",
+    "name": "ADAM AI",
+    "kind": "Agent workflow",
+    "category": "Data Preparation, Standards & Terminology",
+    "summary": "Generates and reviews CDISC ADaM code through a staged pipeline with model-assisted quality checks.",
+    "tags": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "grprakasam/adam-ai",
+    "website": "GitHub",
+    "packages": "ADAM AI",
+    "workflowFit": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "capabilities": [
+      "Generates and reviews CDISC ADaM code through a staged pipeline with model-assisted quality checks."
+    ],
+    "limitation": "Validate the mapping and standard version on representative inputs before production use.",
+    "url": "https://github.com/grprakasam/adam-ai",
+    "primarySourceURLs": [
+      "https://github.com/grprakasam/adam-ai/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Not verified",
+    "relevance": {
+      "id": "RWE-7016",
+      "decision": "Core",
+      "rationale": "Generates and reviews CDISC ADaM code through a staged pipeline with model-assisted quality checks.",
+      "relevanceBasis": "Generates and reviews CDISC ADaM code through a staged pipeline with model-assisted quality checks. Scope: Validate the mapping and standard version on representative inputs before production use.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/grprakasam/adam-ai/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "68cab0dc30529699a06d9d023bb8113233ef4b18",
+    "primaryTextSHA256": "769c6c184c921a2d16c62de723f93630105f1120e3348f283d09c1a5e3f2b88a"
+  },
+  {
+    "id": "RWE-7017",
+    "name": "AVA HL7 Explorer",
+    "kind": "Research tool + MCP server",
+    "category": "Data Preparation, Standards & Terminology",
+    "summary": "Parses and inspects HL7 v2 and FHIR R4, including message validation and de-identification utilities.",
+    "tags": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "Harlock123/AVAHL7Explorer",
+    "website": "GitHub",
+    "packages": "AVA HL7 Explorer",
+    "workflowFit": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "capabilities": [
+      "Parses and inspects HL7 v2 and FHIR R4, including message validation and de-identification utilities."
+    ],
+    "limitation": "Validate the mapping and standard version on representative inputs before production use.",
+    "url": "https://github.com/Harlock123/AVAHL7Explorer",
+    "primarySourceURLs": [
+      "https://github.com/Harlock123/AVAHL7Explorer/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7017",
+      "decision": "Core",
+      "rationale": "Parses and inspects HL7 v2 and FHIR R4, including message validation and de-identification utilities.",
+      "relevanceBasis": "Parses and inspects HL7 v2 and FHIR R4, including message validation and de-identification utilities. Scope: Validate the mapping and standard version on representative inputs before production use.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/Harlock123/AVAHL7Explorer/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "3431abf9a9f1cca6d2dbf014d24a4bf857035a62",
+    "primaryTextSHA256": "71eca818006fd6bf36e618606c16157eaf05acc751953d187b84722c8f311400"
+  },
+  {
+    "id": "RWE-7018",
+    "name": "NBrain Clinical Laboratory LOINC",
+    "kind": "MCP server + SDK",
+    "category": "Data Preparation, Standards & Terminology",
+    "summary": "Supports LOINC-linked clinical laboratory units and FHIR R4 representation.",
+    "tags": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "NBrain-Studio/nbrain-clinical-lab-loinc",
+    "website": "GitHub",
+    "packages": "NBrain Clinical Laboratory LOINC",
+    "workflowFit": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "capabilities": [
+      "Supports LOINC-linked clinical laboratory units and FHIR R4 representation."
+    ],
+    "limitation": "Validate the mapping and standard version on representative inputs before production use.",
+    "url": "https://github.com/NBrain-Studio/nbrain-clinical-lab-loinc",
+    "primarySourceURLs": [
+      "https://github.com/NBrain-Studio/nbrain-clinical-lab-loinc/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7018",
+      "decision": "Core",
+      "rationale": "Supports LOINC-linked clinical laboratory units and FHIR R4 representation.",
+      "relevanceBasis": "Supports LOINC-linked clinical laboratory units and FHIR R4 representation. Scope: Validate the mapping and standard version on representative inputs before production use.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/NBrain-Studio/nbrain-clinical-lab-loinc/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "5057f4934f19117ef905712bbf8c2ad07c26f11d",
+    "primaryTextSHA256": "d1daebb14d54d9e1556582aaa260f78261d466884019d65ed9e1a0382ae19e69"
+  },
+  {
+    "id": "RWE-7019",
+    "name": "NBrain DICOM SR and IHE AIR",
+    "kind": "MCP server + SDK",
+    "category": "Data Preparation, Standards & Terminology",
+    "summary": "Translates a specified radiology structured-report profile between DICOM and FHIR R4.",
+    "tags": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "NBrain-Studio/nbrain-dicom-sr-ihe-air",
+    "website": "GitHub",
+    "packages": "NBrain DICOM SR and IHE AIR",
+    "workflowFit": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "capabilities": [
+      "Translates a specified radiology structured-report profile between DICOM and FHIR R4."
+    ],
+    "limitation": "Validate the mapping and standard version on representative inputs before production use.",
+    "url": "https://github.com/NBrain-Studio/nbrain-dicom-sr-ihe-air",
+    "primarySourceURLs": [
+      "https://github.com/NBrain-Studio/nbrain-dicom-sr-ihe-air/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7019",
+      "decision": "Core",
+      "rationale": "Translates a specified radiology structured-report profile between DICOM and FHIR R4.",
+      "relevanceBasis": "Translates a specified radiology structured-report profile between DICOM and FHIR R4. Scope: Validate the mapping and standard version on representative inputs before production use.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/NBrain-Studio/nbrain-dicom-sr-ihe-air/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "fbcbed7776c7f6d0e764bd2ed723380734ff6dfe",
+    "primaryTextSHA256": "bc295595c5f498879329b034d64ebae67991abc25eabb269a4fada989315c370"
+  },
+  {
+    "id": "RWE-7020",
+    "name": "NBrain Egypt UHIS FHIR",
+    "kind": "MCP server + SDK",
+    "category": "Data Preparation, Standards & Terminology",
+    "summary": "Supports Egyptian health insurance FHIR R4 claims validation.",
+    "tags": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "NBrain-Studio/nbrain-egypt-uhis-fhir",
+    "website": "GitHub",
+    "packages": "NBrain Egypt UHIS FHIR",
+    "workflowFit": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "capabilities": [
+      "Supports Egyptian health insurance FHIR R4 claims validation."
+    ],
+    "limitation": "Validate the mapping and standard version on representative inputs before production use.",
+    "url": "https://github.com/NBrain-Studio/nbrain-egypt-uhis-fhir",
+    "primarySourceURLs": [
+      "https://github.com/NBrain-Studio/nbrain-egypt-uhis-fhir/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7020",
+      "decision": "Core",
+      "rationale": "Supports Egyptian health insurance FHIR R4 claims validation.",
+      "relevanceBasis": "Supports Egyptian health insurance FHIR R4 claims validation. Scope: Validate the mapping and standard version on representative inputs before production use.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/NBrain-Studio/nbrain-egypt-uhis-fhir/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "9a0e312a7892dad52e8569a1388408ea35a15478",
+    "primaryTextSHA256": "63319e2f6961540bb8dd8bf05984b4657fd7294a79b640492d3ba5798373c2da"
+  },
+  {
+    "id": "RWE-7021",
+    "name": "NBrain Saudi NPHIES FHIR",
+    "kind": "MCP server + SDK",
+    "category": "Data Preparation, Standards & Terminology",
+    "summary": "Provides Saudi NPHIES validation for FHIR R4 claims and clinical resources.",
+    "tags": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "NBrain-Studio/nbrain-saudi-nphies-fhir",
+    "website": "GitHub",
+    "packages": "NBrain Saudi NPHIES FHIR",
+    "workflowFit": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "capabilities": [
+      "Provides Saudi NPHIES validation for FHIR R4 claims and clinical resources."
+    ],
+    "limitation": "Validate the mapping and standard version on representative inputs before production use.",
+    "url": "https://github.com/NBrain-Studio/nbrain-saudi-nphies-fhir",
+    "primarySourceURLs": [
+      "https://github.com/NBrain-Studio/nbrain-saudi-nphies-fhir/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7021",
+      "decision": "Core",
+      "rationale": "Provides Saudi NPHIES validation for FHIR R4 claims and clinical resources.",
+      "relevanceBasis": "Provides Saudi NPHIES validation for FHIR R4 claims and clinical resources. Scope: Validate the mapping and standard version on representative inputs before production use.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/NBrain-Studio/nbrain-saudi-nphies-fhir/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "83fa6bc06f65affe56c9cb90abc5321f3eb5b23b",
+    "primaryTextSHA256": "b014ccdc99f7d253246a44cb948ae5b4f305cdf2afb7865425413dfc01195b5e"
+  },
+  {
+    "id": "RWE-7022",
+    "name": "HL7v2 FHIR MCP",
+    "kind": "MCP server + agent",
+    "category": "Data Preparation, Standards & Terminology",
+    "summary": "Parses HL7 v2 messages and maps supported segments to FHIR R4, with a workflow for reviewing conversion failures.",
+    "tags": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "kovacsl/hl7v2-fhir-mcp",
+    "website": "GitHub",
+    "packages": "HL7v2 FHIR MCP",
+    "workflowFit": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "capabilities": [
+      "Parses HL7 v2 messages and maps supported segments to FHIR R4, with a workflow for reviewing conversion failures."
+    ],
+    "limitation": "Validate the mapping and standard version on representative inputs before production use.",
+    "url": "https://github.com/kovacsl/hl7v2-fhir-mcp",
+    "primarySourceURLs": [
+      "https://github.com/kovacsl/hl7v2-fhir-mcp/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7022",
+      "decision": "Core",
+      "rationale": "Parses HL7 v2 messages and maps supported segments to FHIR R4, with a workflow for reviewing conversion failures.",
+      "relevanceBasis": "Parses HL7 v2 messages and maps supported segments to FHIR R4, with a workflow for reviewing conversion failures. Scope: Validate the mapping and standard version on representative inputs before production use.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/kovacsl/hl7v2-fhir-mcp/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "9e0993583e4afe6701925a02d4d68f2b3b403ae2",
+    "primaryTextSHA256": "c0af3ebaf613c8ceb4c751c89154a9f0404a59258fa9c5f7f5e8e34384abdc6c"
+  },
+  {
+    "id": "RWE-7023",
+    "name": "OHDSI Pure-R OMOP Showcase",
+    "kind": "Research workflow",
+    "category": "Data Preparation, Standards & Terminology",
+    "summary": "Demonstrates profiling, terminology mapping, ETL and data quality checks on a synthetic OMOP CDM dataset.",
+    "tags": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "lauyeehow1986-hub/ohdsi-r-omop-showcase",
+    "website": "GitHub",
+    "packages": "OHDSI Pure-R OMOP Showcase",
+    "workflowFit": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "capabilities": [
+      "Demonstrates profiling, terminology mapping, ETL and data quality checks on a synthetic OMOP CDM dataset."
+    ],
+    "limitation": "A worked example using synthetic data. Data quality results and performance do not transfer automatically to other inputs.",
+    "url": "https://github.com/lauyeehow1986-hub/ohdsi-r-omop-showcase",
+    "primarySourceURLs": [
+      "https://github.com/lauyeehow1986-hub/ohdsi-r-omop-showcase/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7023",
+      "decision": "Core",
+      "rationale": "Demonstrates profiling, terminology mapping, ETL and data quality checks on a synthetic OMOP CDM dataset.",
+      "relevanceBasis": "Demonstrates profiling, terminology mapping, ETL and data quality checks on a synthetic OMOP CDM dataset. Scope: A worked example using synthetic data. Data quality results and performance do not transfer automatically to other inputs.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/lauyeehow1986-hub/ohdsi-r-omop-showcase/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "fb72d2390fa75bb990c2a581f38d05194a42f1f1",
+    "primaryTextSHA256": "e0d2f4e48501f57593c3ffbc2cf20165f563d339cdb20a3b0c1d5e9efc782b54"
+  },
+  {
+    "id": "RWE-7024",
+    "name": "NBrain UAE HIE Toolkit",
+    "kind": "MCP server + SDK",
+    "category": "Data Preparation, Standards & Terminology",
+    "summary": "Validates selected UAE health information exchange messages and FHIR resources across named regional standards.",
+    "tags": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "NBrain-Studio/nbrain-uae-hie-fhir",
+    "website": "GitHub",
+    "packages": "NBrain UAE HIE Toolkit",
+    "workflowFit": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "capabilities": [
+      "Validates selected UAE health information exchange messages and FHIR resources across named regional standards."
+    ],
+    "limitation": "Validate the mapping and standard version on representative inputs before production use.",
+    "url": "https://github.com/NBrain-Studio/nbrain-uae-hie-fhir",
+    "primarySourceURLs": [
+      "https://github.com/NBrain-Studio/nbrain-uae-hie-fhir/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "NOASSERTION",
+    "relevance": {
+      "id": "RWE-7024",
+      "decision": "Core",
+      "rationale": "Validates selected UAE health information exchange messages and FHIR resources across named regional standards.",
+      "relevanceBasis": "Validates selected UAE health information exchange messages and FHIR resources across named regional standards. Scope: Validate the mapping and standard version on representative inputs before production use.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/NBrain-Studio/nbrain-uae-hie-fhir/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "667dbf628ef291845b034df24bf07e04ec3c83f8",
+    "primaryTextSHA256": "e6af383cf0e3917f57c332a640726236f3fc05741f0fa120edcd4dc441d7998b"
+  },
+  {
+    "id": "RWE-7025",
+    "name": "fhirctl",
+    "kind": "CLI research tool",
+    "category": "Data Preparation, Standards & Terminology",
+    "summary": "Exports, imports, compares, validates and masks FHIR resources across supported backends.",
+    "tags": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "Nirmitee-tech/fhirctl",
+    "website": "GitHub",
+    "packages": "fhirctl",
+    "workflowFit": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "capabilities": [
+      "Exports, imports, compares, validates and masks FHIR resources across supported backends."
+    ],
+    "limitation": "Validate the mapping and standard version on representative inputs before production use.",
+    "url": "https://github.com/Nirmitee-tech/fhirctl",
+    "primarySourceURLs": [
+      "https://github.com/Nirmitee-tech/fhirctl/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Apache-2.0",
+    "relevance": {
+      "id": "RWE-7025",
+      "decision": "Core",
+      "rationale": "Exports, imports, compares, validates and masks FHIR resources across supported backends.",
+      "relevanceBasis": "Exports, imports, compares, validates and masks FHIR resources across supported backends. Scope: Validate the mapping and standard version on representative inputs before production use.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/Nirmitee-tech/fhirctl/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "e50190c60a5a744e4735eed0c883b36c348d80a8",
+    "primaryTextSHA256": "364dcdaee6f83280dbede8d02c36b97a8dc61f8deab96d43ea08b36005a7d257"
+  },
+  {
+    "id": "RWE-7026",
+    "name": "PhiGuard",
+    "kind": "MCP server + CLI",
+    "category": "Data Preparation, Standards & Terminology",
+    "summary": "Provides de-identification tooling for FHIR and HL7 source data.",
+    "tags": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "tranhoangtu-it/phiguard",
+    "website": "GitHub",
+    "packages": "PhiGuard",
+    "workflowFit": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "capabilities": [
+      "Provides de-identification tooling for FHIR and HL7 source data."
+    ],
+    "limitation": "Validate the mapping and standard version on representative inputs before production use.",
+    "url": "https://github.com/tranhoangtu-it/phiguard",
+    "primarySourceURLs": [
+      "https://github.com/tranhoangtu-it/phiguard/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7026",
+      "decision": "Core",
+      "rationale": "Provides de-identification tooling for FHIR and HL7 source data.",
+      "relevanceBasis": "Provides de-identification tooling for FHIR and HL7 source data. Scope: Validate the mapping and standard version on representative inputs before production use.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/tranhoangtu-it/phiguard/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "ef9488482489f5c032bb5ccee5333462adeeb0a7",
+    "primaryTextSHA256": "4f8976df03bda2176b089f627a923a928b41fadbd24eae541637b43d2fb91440"
+  },
+  {
+    "id": "RWE-7027",
+    "name": "Voa RNDS Toolkit",
+    "kind": "MCP server + CLI",
+    "category": "Data Preparation, Standards & Terminology",
+    "summary": "Provides FHIR validation and terminology and identifier helpers for Brazil’s national health data network.",
+    "tags": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "Voa-Health/rnds",
+    "website": "GitHub",
+    "packages": "Voa RNDS Toolkit",
+    "workflowFit": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "capabilities": [
+      "Provides FHIR validation and terminology and identifier helpers for Brazil’s national health data network."
+    ],
+    "limitation": "Validate the mapping and standard version on representative inputs before production use.",
+    "url": "https://github.com/Voa-Health/rnds",
+    "primarySourceURLs": [
+      "https://github.com/Voa-Health/rnds/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Apache-2.0",
+    "relevance": {
+      "id": "RWE-7027",
+      "decision": "Core",
+      "rationale": "Provides FHIR validation and terminology and identifier helpers for Brazil’s national health data network.",
+      "relevanceBasis": "Provides FHIR validation and terminology and identifier helpers for Brazil’s national health data network. Scope: Validate the mapping and standard version on representative inputs before production use.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/Voa-Health/rnds/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "cd1ab059275f31802a7d47117d0234949a3f384a",
+    "primaryTextSHA256": "f5dcfd112860686b47b74885e8b8b46eb0d65992bb4ce084301906b3a6c65dc6"
+  },
+  {
+    "id": "RWE-7028",
+    "name": "YellowParrot ABDM DevKit",
+    "kind": "Research tool",
+    "category": "Data Preparation, Standards & Terminology",
+    "summary": "Provides a synthetic practice environment and developer tooling for India’s ABDM health data exchange.",
+    "tags": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "yellowparrottech/abdm-devkit",
+    "website": "GitHub",
+    "packages": "YellowParrot ABDM DevKit",
+    "workflowFit": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "capabilities": [
+      "Provides a synthetic practice environment and developer tooling for India’s ABDM health data exchange."
+    ],
+    "limitation": "Validate the mapping and standard version on representative inputs before production use.",
+    "url": "https://github.com/yellowparrottech/abdm-devkit",
+    "primarySourceURLs": [
+      "https://github.com/yellowparrottech/abdm-devkit/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Apache-2.0",
+    "relevance": {
+      "id": "RWE-7028",
+      "decision": "Core",
+      "rationale": "Provides a synthetic practice environment and developer tooling for India’s ABDM health data exchange.",
+      "relevanceBasis": "Provides a synthetic practice environment and developer tooling for India’s ABDM health data exchange. Scope: Validate the mapping and standard version on representative inputs before production use.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/yellowparrottech/abdm-devkit/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "cea8e22fb93f4a1a6847059ca92535330b80669c",
+    "primaryTextSHA256": "f89f312f1c16e4402de8b7979e0c5e370c1bde84f146c8098eef2ff1faa85b45"
+  },
+  {
+    "id": "RWE-7029",
+    "name": "MedRecall Graph",
+    "kind": "MCP server + workflow",
+    "category": "Drug & Device Safety",
+    "summary": "Retrieves openFDA recall records for U.S. medical devices and drugs and supports downstream recall review.",
+    "tags": [
+      "Drug & Device Safety"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "316731786-svg/codegeist-2026-medrecall-graph",
+    "website": "GitHub",
+    "packages": "MedRecall Graph",
+    "workflowFit": [
+      "Drug & Device Safety"
+    ],
+    "capabilities": [
+      "Retrieves openFDA recall records for U.S. medical devices and drugs and supports downstream recall review."
+    ],
+    "limitation": "Verify underlying FDA records. Spontaneous or enforcement records do not establish incidence or causality.",
+    "url": "https://github.com/316731786-svg/codegeist-2026-medrecall-graph",
+    "primarySourceURLs": [
+      "https://github.com/316731786-svg/codegeist-2026-medrecall-graph/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Not verified",
+    "relevance": {
+      "id": "RWE-7029",
+      "decision": "Core",
+      "rationale": "Retrieves openFDA recall records for U.S. medical devices and drugs and supports downstream recall review.",
+      "relevanceBasis": "Retrieves openFDA recall records for U.S. medical devices and drugs and supports downstream recall review. Scope: Verify underlying FDA records. Spontaneous or enforcement records do not establish incidence or causality.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/316731786-svg/codegeist-2026-medrecall-graph/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "278c4b9ab731e636a698c916f6388ecc4c01af8a",
+    "primaryTextSHA256": "f2d66b0fc2302d7d9752f0ddab4ff7c54df83bb1f9a38d9da3c6787720a11c5d"
+  },
+  {
+    "id": "RWE-7030",
+    "name": "US Sleep Regulatory Skill",
+    "kind": "Agent skill",
+    "category": "Regulatory & Product Information",
+    "summary": "Guides U.S. regulatory research for sleep technologies using FDA pathways and references.",
+    "tags": [
+      "Regulatory & Product Information"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "allbegray/us-sleep-regulatory",
+    "website": "GitHub",
+    "packages": "US Sleep Regulatory Skill",
+    "workflowFit": [
+      "Regulatory & Product Information"
+    ],
+    "capabilities": [
+      "Guides U.S. regulatory research for sleep technologies using FDA pathways and references."
+    ],
+    "limitation": "Confirm scope, currency and regulatory status against the issuing agency or source record.",
+    "url": "https://github.com/allbegray/us-sleep-regulatory",
+    "primarySourceURLs": [
+      "https://github.com/allbegray/us-sleep-regulatory/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "NOASSERTION",
+    "relevance": {
+      "id": "RWE-7030",
+      "decision": "Core",
+      "rationale": "Guides U.S. regulatory research for sleep technologies using FDA pathways and references.",
+      "relevanceBasis": "Guides U.S. regulatory research for sleep technologies using FDA pathways and references. Scope: Confirm scope, currency and regulatory status against the issuing agency or source record.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/allbegray/us-sleep-regulatory/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "3f9d75fa7ea03006629a424a706edf1b315b1c56",
+    "primaryTextSHA256": "8bb0daf72be1ebdf4114b9b054c4c47dbd3fba0f187cd577d1793be220dd7608"
+  },
+  {
+    "id": "RWE-7031",
+    "name": "Biotech Intelligence Radar",
+    "kind": "MCP server",
+    "category": "Clinical Trial Registries & Results",
+    "summary": "Queries ClinicalTrials.gov and Drugs@FDA through a documented Apify MCP interface.",
+    "tags": [
+      "Clinical Trial Registries & Results"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "allengoldon/clinical-trials-biotech-radar-mcp",
+    "website": "GitHub",
+    "packages": "Biotech Intelligence Radar",
+    "workflowFit": [
+      "Clinical Trial Registries & Results"
+    ],
+    "capabilities": [
+      "Queries ClinicalTrials.gov and Drugs@FDA through a documented Apify MCP interface."
+    ],
+    "limitation": "Verify recruitment, results and eligibility in the source registry. Test matching criteria and data coverage for the intended use.",
+    "url": "https://github.com/allengoldon/clinical-trials-biotech-radar-mcp",
+    "primarySourceURLs": [
+      "https://github.com/allengoldon/clinical-trials-biotech-radar-mcp/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Not verified",
+    "relevance": {
+      "id": "RWE-7031",
+      "decision": "Core",
+      "rationale": "Queries ClinicalTrials.gov and Drugs@FDA through a documented Apify MCP interface.",
+      "relevanceBasis": "Queries ClinicalTrials.gov and Drugs@FDA through a documented Apify MCP interface. Scope: Verify recruitment, results and eligibility in the source registry. Test matching criteria and data coverage for the intended use.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/allengoldon/clinical-trials-biotech-radar-mcp/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "7fac59a391125173faa061f41d820262f9164206",
+    "primaryTextSHA256": "e5da98de85997a0c1177d594b70703ca662de961f7595fed22f711cb7444360a"
+  },
+  {
+    "id": "RWE-7032",
+    "name": "OpenFDA Regulatory Radar",
+    "kind": "MCP server",
+    "category": "Drug & Device Safety",
+    "summary": "Retrieves FDA device recalls, 510(k) clearances and drug enforcement records through Apify.",
+    "tags": [
+      "Drug & Device Safety"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "allengoldon/openfda-regulatory-radar-mcp",
+    "website": "GitHub",
+    "packages": "OpenFDA Regulatory Radar",
+    "workflowFit": [
+      "Drug & Device Safety"
+    ],
+    "capabilities": [
+      "Retrieves FDA device recalls, 510(k) clearances and drug enforcement records through Apify."
+    ],
+    "limitation": "Verify underlying FDA records. Spontaneous or enforcement records do not establish incidence or causality.",
+    "url": "https://github.com/allengoldon/openfda-regulatory-radar-mcp",
+    "primarySourceURLs": [
+      "https://github.com/allengoldon/openfda-regulatory-radar-mcp/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Not verified",
+    "relevance": {
+      "id": "RWE-7032",
+      "decision": "Core",
+      "rationale": "Retrieves FDA device recalls, 510(k) clearances and drug enforcement records through Apify.",
+      "relevanceBasis": "Retrieves FDA device recalls, 510(k) clearances and drug enforcement records through Apify. Scope: Verify underlying FDA records. Spontaneous or enforcement records do not establish incidence or causality.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/allengoldon/openfda-regulatory-radar-mcp/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "d2c2a87dd96b747e5e90b64486c8e0d191dd32cc",
+    "primaryTextSHA256": "cc509063f7b2cb520841239b9eb2d0f82b4abe77773e223f00198ffe034c3f4f"
+  },
+  {
+    "id": "RWE-7033",
+    "name": "FDA Drug Shortage and Label Lookup",
+    "kind": "MCP server",
+    "category": "Regulatory & Product Information",
+    "summary": "Retrieves openFDA drug shortage and structured product label records.",
+    "tags": [
+      "Regulatory & Product Information"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "connorbrodsky26-maker/fda-drug-shortage-and-label-lookup",
+    "website": "GitHub",
+    "packages": "FDA Drug Shortage and Label Lookup",
+    "workflowFit": [
+      "Regulatory & Product Information"
+    ],
+    "capabilities": [
+      "Retrieves openFDA drug shortage and structured product label records."
+    ],
+    "limitation": "Confirm scope, currency and regulatory status against the issuing agency or source record.",
+    "url": "https://github.com/connorbrodsky26-maker/fda-drug-shortage-and-label-lookup",
+    "primarySourceURLs": [
+      "https://github.com/connorbrodsky26-maker/fda-drug-shortage-and-label-lookup/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Not verified",
+    "relevance": {
+      "id": "RWE-7033",
+      "decision": "Core",
+      "rationale": "Retrieves openFDA drug shortage and structured product label records.",
+      "relevanceBasis": "Retrieves openFDA drug shortage and structured product label records. Scope: Confirm scope, currency and regulatory status against the issuing agency or source record.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/connorbrodsky26-maker/fda-drug-shortage-and-label-lookup/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "25e41ad326cb1fd645fd3d9bb87c87b31db39d24",
+    "primaryTextSHA256": "60979c2629fe6add4b48fd92909a6d6227ddbfc86f28629352163178e457f8f2"
+  },
+  {
+    "id": "RWE-7034",
+    "name": "Faizan Reza Pharma MCP",
+    "kind": "MCP server",
+    "category": "Drug & Device Safety",
+    "summary": "Combines openFDA labels, adverse event and recall retrieval with ClinicalTrials.gov lookup.",
+    "tags": [
+      "Drug & Device Safety"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "faizanreza-cs/Pharma-MCP",
+    "website": "GitHub",
+    "packages": "Faizan Reza Pharma MCP",
+    "workflowFit": [
+      "Drug & Device Safety"
+    ],
+    "capabilities": [
+      "Combines openFDA labels, adverse event and recall retrieval with ClinicalTrials.gov lookup."
+    ],
+    "limitation": "Verify underlying FDA records. Spontaneous or enforcement records do not establish incidence or causality.",
+    "url": "https://github.com/faizanreza-cs/Pharma-MCP",
+    "primarySourceURLs": [
+      "https://github.com/faizanreza-cs/Pharma-MCP/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7034",
+      "decision": "Core",
+      "rationale": "Combines openFDA labels, adverse event and recall retrieval with ClinicalTrials.gov lookup.",
+      "relevanceBasis": "Combines openFDA labels, adverse event and recall retrieval with ClinicalTrials.gov lookup. Scope: Verify underlying FDA records. Spontaneous or enforcement records do not establish incidence or causality.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/faizanreza-cs/Pharma-MCP/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "dcc2131f08faed52490638c9168635b3421bc573",
+    "primaryTextSHA256": "4653fd94874d3db2a1765165a6c55f15cf766bc7d8aff6498a84dd1a87e81864"
+  },
+  {
+    "id": "RWE-7035",
+    "name": "FDA Records MCP",
+    "kind": "MCP server",
+    "category": "Regulatory & Product Information",
+    "summary": "Resolves drug and device identifiers against openFDA labels, applications and device records.",
+    "tags": [
+      "Regulatory & Product Information"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "CloudCorpRecords/fdarecords",
+    "website": "GitHub",
+    "packages": "FDA Records MCP",
+    "workflowFit": [
+      "Regulatory & Product Information"
+    ],
+    "capabilities": [
+      "Resolves drug and device identifiers against openFDA labels, applications and device records."
+    ],
+    "limitation": "Confirm scope, currency and regulatory status against the issuing agency or source record.",
+    "url": "https://github.com/CloudCorpRecords/fdarecords",
+    "primarySourceURLs": [
+      "https://github.com/CloudCorpRecords/fdarecords/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7035",
+      "decision": "Core",
+      "rationale": "Resolves drug and device identifiers against openFDA labels, applications and device records.",
+      "relevanceBasis": "Resolves drug and device identifiers against openFDA labels, applications and device records. Scope: Confirm scope, currency and regulatory status against the issuing agency or source record.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/CloudCorpRecords/fdarecords/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "633d7e20888c496a9392b970ead232d72109e210",
+    "primaryTextSHA256": "5ea9bdeb956fa0e2d8e9cf39a404500f41904a734ffb5bfa785364e03e3cb35d"
+  },
+  {
+    "id": "RWE-7036",
+    "name": "Pharma FDA and Clinical Trials MCP",
+    "kind": "MCP server",
+    "category": "Drug & Device Safety",
+    "summary": "Retrieves FAERS and regulatory records alongside ClinicalTrials.gov studies and PubMed references.",
+    "tags": [
+      "Drug & Device Safety"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "willowswt/pharma-fda-clinical-trials-mcp",
+    "website": "GitHub",
+    "packages": "Pharma FDA and Clinical Trials MCP",
+    "workflowFit": [
+      "Drug & Device Safety"
+    ],
+    "capabilities": [
+      "Retrieves FAERS and regulatory records alongside ClinicalTrials.gov studies and PubMed references."
+    ],
+    "limitation": "Verify underlying FDA records. Spontaneous or enforcement records do not establish incidence or causality.",
+    "url": "https://github.com/willowswt/pharma-fda-clinical-trials-mcp",
+    "primarySourceURLs": [
+      "https://github.com/willowswt/pharma-fda-clinical-trials-mcp/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7036",
+      "decision": "Core",
+      "rationale": "Retrieves FAERS and regulatory records alongside ClinicalTrials.gov studies and PubMed references.",
+      "relevanceBasis": "Retrieves FAERS and regulatory records alongside ClinicalTrials.gov studies and PubMed references. Scope: Verify underlying FDA records. Spontaneous or enforcement records do not establish incidence or causality.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/willowswt/pharma-fda-clinical-trials-mcp/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "2e894aede753cb4d14ea4f7083b84672d44341fe",
+    "primaryTextSHA256": "61faed00e30a255856515829ac70dc49dc5db75ee515069511db3b4822b91fc4"
+  },
+  {
+    "id": "RWE-7037",
+    "name": "Kiru OpenFDA MCP",
+    "kind": "MCP server",
+    "category": "Drug & Device Safety",
+    "summary": "Searches openFDA drug labeling and FAERS adverse event reports.",
+    "tags": [
+      "Drug & Device Safety"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "kiru-12/openfda-mcp",
+    "website": "GitHub",
+    "packages": "Kiru OpenFDA MCP",
+    "workflowFit": [
+      "Drug & Device Safety"
+    ],
+    "capabilities": [
+      "Searches openFDA drug labeling and FAERS adverse event reports."
+    ],
+    "limitation": "Verify underlying FDA records. Spontaneous or enforcement records do not establish incidence or causality.",
+    "url": "https://github.com/kiru-12/openfda-mcp",
+    "primarySourceURLs": [
+      "https://github.com/kiru-12/openfda-mcp/blob/master/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Not verified",
+    "relevance": {
+      "id": "RWE-7037",
+      "decision": "Core",
+      "rationale": "Searches openFDA drug labeling and FAERS adverse event reports.",
+      "relevanceBasis": "Searches openFDA drug labeling and FAERS adverse event reports. Scope: Verify underlying FDA records. Spontaneous or enforcement records do not establish incidence or causality.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/kiru-12/openfda-mcp/blob/master/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "6a5205774459ca98c812325c693242b19f53d0d5",
+    "primaryTextSHA256": "e375c00037dd4d109de4365faf96ee30aa296e0aa8876b5b17627644b58fc642"
+  },
+  {
+    "id": "RWE-7038",
+    "name": "Biomed MCP",
+    "kind": "MCP server",
+    "category": "Literature Search & References",
+    "summary": "Provides linkable records from PubMed, Europe PMC and ClinicalTrials.gov.",
+    "tags": [
+      "Literature Search & References"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "tuigoku1212/biomed-mcp",
+    "website": "GitHub",
+    "packages": "Biomed MCP",
+    "workflowFit": [
+      "Literature Search & References"
+    ],
+    "capabilities": [
+      "Provides linkable records from PubMed, Europe PMC and ClinicalTrials.gov."
+    ],
+    "limitation": "Check source coverage, retrieval dates and citations when using results in reproducible research.",
+    "url": "https://github.com/tuigoku1212/biomed-mcp",
+    "primarySourceURLs": [
+      "https://github.com/tuigoku1212/biomed-mcp/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7038",
+      "decision": "Core",
+      "rationale": "Provides linkable records from PubMed, Europe PMC and ClinicalTrials.gov.",
+      "relevanceBasis": "Provides linkable records from PubMed, Europe PMC and ClinicalTrials.gov. Scope: Check source coverage, retrieval dates and citations when using results in reproducible research.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/tuigoku1212/biomed-mcp/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "a8484ba486673d0e789099c8677c7a41c09af1a4",
+    "primaryTextSHA256": "8d8cbc1bb80d24030ea41340000938880f66596bbebb2d5af9c85a2e1e14b487"
+  },
+  {
+    "id": "RWE-7039",
+    "name": "Systematic Search and Evidence Distillation",
+    "kind": "Agent skill",
+    "category": "Evidence Review & Synthesis",
+    "summary": "Guides a staged systematic literature search and evidence extraction workflow for clinical research.",
+    "tags": [
+      "Evidence Review & Synthesis"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "east18047-zmjjkk/sys-search",
+    "website": "GitHub",
+    "packages": "Systematic Search and Evidence Distillation",
+    "workflowFit": [
+      "Evidence Review & Synthesis"
+    ],
+    "capabilities": [
+      "Guides a staged systematic literature search and evidence extraction workflow for clinical research."
+    ],
+    "limitation": "Reviewers must verify eligibility decisions, extracted evidence and any synthesis against the protocol.",
+    "url": "https://github.com/east18047-zmjjkk/sys-search",
+    "primarySourceURLs": [
+      "https://github.com/east18047-zmjjkk/sys-search/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Not verified",
+    "relevance": {
+      "id": "RWE-7039",
+      "decision": "Core",
+      "rationale": "Guides a staged systematic literature search and evidence extraction workflow for clinical research.",
+      "relevanceBasis": "Guides a staged systematic literature search and evidence extraction workflow for clinical research. Scope: Reviewers must verify eligibility decisions, extracted evidence and any synthesis against the protocol.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/east18047-zmjjkk/sys-search/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "bf211ac148fa505f1d20174b639ef9e6fa96fcae",
+    "primaryTextSHA256": "0a321075d8e3c783ae04d3ebae107ab158b095fcfeae78e8c10e54c68ba6cbf6"
+  },
+  {
+    "id": "RWE-7040",
+    "name": "ReviewPyper Skill",
+    "kind": "Agent skill",
+    "category": "Evidence Review & Synthesis",
+    "summary": "Structures systematic-review work around the six stages described by ReviewPyper.",
+    "tags": [
+      "Evidence Review & Synthesis"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "nielspac177/reviewpyper-skill",
+    "website": "GitHub",
+    "packages": "ReviewPyper Skill",
+    "workflowFit": [
+      "Evidence Review & Synthesis"
+    ],
+    "capabilities": [
+      "Structures systematic-review work around the six stages described by ReviewPyper."
+    ],
+    "limitation": "Reviewers must verify eligibility decisions, extracted evidence and any synthesis against the protocol.",
+    "url": "https://github.com/nielspac177/reviewpyper-skill",
+    "primarySourceURLs": [
+      "https://github.com/nielspac177/reviewpyper-skill/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7040",
+      "decision": "Core",
+      "rationale": "Structures systematic-review work around the six stages described by ReviewPyper.",
+      "relevanceBasis": "Structures systematic-review work around the six stages described by ReviewPyper. Scope: Reviewers must verify eligibility decisions, extracted evidence and any synthesis against the protocol.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/nielspac177/reviewpyper-skill/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "d25cdc1affd377cdc3b0325016de5f2a84415c33",
+    "primaryTextSHA256": "0d34dd0a85eb65f9f979ea39766949a6b6b3aa27a7a20cd639585b3e3c4da072"
+  },
+  {
+    "id": "RWE-7041",
+    "name": "Ye1 Meta-Analysis",
+    "kind": "Agent skill",
+    "category": "Evidence Review & Synthesis",
+    "summary": "Guides systematic review and meta-analysis workflows from literature to synthesis outputs.",
+    "tags": [
+      "Evidence Review & Synthesis"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "Nzjye1/ye1-meta-analysis",
+    "website": "GitHub",
+    "packages": "Ye1 Meta-Analysis",
+    "workflowFit": [
+      "Evidence Review & Synthesis"
+    ],
+    "capabilities": [
+      "Guides systematic review and meta-analysis workflows from literature to synthesis outputs."
+    ],
+    "limitation": "Reviewers must verify eligibility decisions, extracted evidence and any synthesis against the protocol.",
+    "url": "https://github.com/Nzjye1/ye1-meta-analysis",
+    "primarySourceURLs": [
+      "https://github.com/Nzjye1/ye1-meta-analysis/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "NOASSERTION",
+    "relevance": {
+      "id": "RWE-7041",
+      "decision": "Core",
+      "rationale": "Guides systematic review and meta-analysis workflows from literature to synthesis outputs.",
+      "relevanceBasis": "Guides systematic review and meta-analysis workflows from literature to synthesis outputs. Scope: Reviewers must verify eligibility decisions, extracted evidence and any synthesis against the protocol.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/Nzjye1/ye1-meta-analysis/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "b9458ead2e1765a22ef602e105ffce8eded7a172",
+    "primaryTextSHA256": "87c8427712c6d4802d968a93eb20cb9ed6ca6bb83fa8ec8915f63eb52a29b120"
+  },
+  {
+    "id": "RWE-7042",
+    "name": "Blind Screen",
+    "kind": "Agent skill",
+    "category": "Evidence Review & Synthesis",
+    "summary": "Keeps human and model screening decisions separate until review and compares their decisions.",
+    "tags": [
+      "Evidence Review & Synthesis"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "rawmatterx/blind-screen",
+    "website": "GitHub",
+    "packages": "Blind Screen",
+    "workflowFit": [
+      "Evidence Review & Synthesis"
+    ],
+    "capabilities": [
+      "Keeps human and model screening decisions separate until review and compares their decisions."
+    ],
+    "limitation": "Reviewer independence depends on maintaining separate screening decisions until unblinding.",
+    "url": "https://github.com/rawmatterx/blind-screen",
+    "primarySourceURLs": [
+      "https://github.com/rawmatterx/blind-screen/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Not verified",
+    "relevance": {
+      "id": "RWE-7042",
+      "decision": "Core",
+      "rationale": "Keeps human and model screening decisions separate until review and compares their decisions.",
+      "relevanceBasis": "Keeps human and model screening decisions separate until review and compares their decisions. Scope: Reviewer independence depends on maintaining separate screening decisions until unblinding.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/rawmatterx/blind-screen/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "0df164ed7c9056c87eae7b4f769d21b15f346604",
+    "primaryTextSHA256": "59f2ab49659671187b7eea3127d2ca7cc004a7838e36ac98bc9faaf4167e4cf0"
+  },
+  {
+    "id": "RWE-7043",
+    "name": "Second-Coder Codex",
+    "kind": "Agent skill",
+    "category": "Evidence Review & Synthesis",
+    "summary": "Stages researcher-guided extraction and adjudication for meta-analysis.",
+    "tags": [
+      "Evidence Review & Synthesis"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "scz244643848-svg/second-coder-codex",
+    "website": "GitHub",
+    "packages": "Second-Coder Codex",
+    "workflowFit": [
+      "Evidence Review & Synthesis"
+    ],
+    "capabilities": [
+      "Stages researcher-guided extraction and adjudication for meta-analysis."
+    ],
+    "limitation": "Reviewers must verify eligibility decisions, extracted evidence and any synthesis against the protocol.",
+    "url": "https://github.com/scz244643848-svg/second-coder-codex",
+    "primarySourceURLs": [
+      "https://github.com/scz244643848-svg/second-coder-codex/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7043",
+      "decision": "Core",
+      "rationale": "Stages researcher-guided extraction and adjudication for meta-analysis.",
+      "relevanceBasis": "Stages researcher-guided extraction and adjudication for meta-analysis. Scope: Reviewers must verify eligibility decisions, extracted evidence and any synthesis against the protocol.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/scz244643848-svg/second-coder-codex/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "5e4aa6a6762de6e023e868ef07f8b176503d7dd2",
+    "primaryTextSHA256": "6d7bbf58827d6750c3067c6db49ccdc212e018f75f7bc2df9ce3b2312e990d9c"
+  },
+  {
+    "id": "RWE-7044",
+    "name": "Clinical AI Systematic Review Skills",
+    "kind": "Skill collection",
+    "category": "Evidence Review & Synthesis",
+    "summary": "Supports systematic-review screening and claim verification with quotations.",
+    "tags": [
+      "Evidence Review & Synthesis"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "stefanogarzon/clinical-ai-skills",
+    "website": "GitHub",
+    "packages": "Clinical AI Systematic Review Skills",
+    "workflowFit": [
+      "Evidence Review & Synthesis"
+    ],
+    "capabilities": [
+      "Supports systematic-review screening and claim verification with quotations."
+    ],
+    "limitation": "Reviewers must verify eligibility decisions, extracted evidence and any synthesis against the protocol.",
+    "url": "https://github.com/stefanogarzon/clinical-ai-skills",
+    "primarySourceURLs": [
+      "https://github.com/stefanogarzon/clinical-ai-skills/blob/master/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7044",
+      "decision": "Core",
+      "rationale": "Supports systematic-review screening and claim verification with quotations.",
+      "relevanceBasis": "Supports systematic-review screening and claim verification with quotations. Scope: Reviewers must verify eligibility decisions, extracted evidence and any synthesis against the protocol.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/stefanogarzon/clinical-ai-skills/blob/master/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "cee0efe844a1df3226dcd4b1caca6ca62d810482",
+    "primaryTextSHA256": "f029c74f86b9577275854118f80d09274322157ee7ddf2a7173bd494e569d475"
+  },
+  {
+    "id": "RWE-7045",
+    "name": "DocNexus NexusIQ MCP",
+    "kind": "MCP server",
+    "category": "Clinical & Patient-Generated Data",
+    "summary": "Provides documented natural-language retrieval and tabular summaries over available U.S. healthcare claims data.",
+    "tags": [
+      "Clinical & Patient-Generated Data"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "docnexusai/docnexus-nexusiq-mcp-server",
+    "website": "GitHub",
+    "packages": "DocNexus NexusIQ MCP",
+    "workflowFit": [
+      "Clinical & Patient-Generated Data"
+    ],
+    "capabilities": [
+      "Provides documented natural-language retrieval and tabular summaries over available U.S. healthcare claims data."
+    ],
+    "limitation": "Data access, linkages, population coverage and export terms depend on the publisher. Inspect denominators before interpreting results.",
+    "url": "https://github.com/docnexusai/docnexus-nexusiq-mcp-server",
+    "primarySourceURLs": [
+      "https://github.com/docnexusai/docnexus-nexusiq-mcp-server/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Not verified",
+    "relevance": {
+      "id": "RWE-7045",
+      "decision": "Core",
+      "rationale": "Provides documented natural-language retrieval and tabular summaries over available U.S. healthcare claims data.",
+      "relevanceBasis": "Provides documented natural-language retrieval and tabular summaries over available U.S. healthcare claims data. Scope: Data access, linkages, population coverage and export terms depend on the publisher. Inspect denominators before interpreting results.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/docnexusai/docnexus-nexusiq-mcp-server/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "65cd444fa6d4dcca8c5809a17a292caebe20ff9d",
+    "primaryTextSHA256": "b29b30dca5dd54b60d0245c2b01ac296444891a9947c079343e4d1655507b7ab"
+  },
+  {
+    "id": "RWE-7046",
+    "name": "MedExtract Biomarker Evidence",
+    "kind": "MCP server + CLI",
+    "category": "Literature Search & References",
+    "summary": "Retrieves biomarker literature from PubMed and Europe PMC and traces results to source passages.",
+    "tags": [
+      "Literature Search & References"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "AdrianPerez3/medextract-biomarker-evidence",
+    "website": "GitHub",
+    "packages": "MedExtract Biomarker Evidence",
+    "workflowFit": [
+      "Literature Search & References"
+    ],
+    "capabilities": [
+      "Retrieves biomarker literature from PubMed and Europe PMC and traces results to source passages."
+    ],
+    "limitation": "Check source coverage, retrieval dates and citations when using results in reproducible research.",
+    "url": "https://github.com/AdrianPerez3/medextract-biomarker-evidence",
+    "primarySourceURLs": [
+      "https://github.com/AdrianPerez3/medextract-biomarker-evidence/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7046",
+      "decision": "Core",
+      "rationale": "Retrieves biomarker literature from PubMed and Europe PMC and traces results to source passages.",
+      "relevanceBasis": "Retrieves biomarker literature from PubMed and Europe PMC and traces results to source passages. Scope: Check source coverage, retrieval dates and citations when using results in reproducible research.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/AdrianPerez3/medextract-biomarker-evidence/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "cad0d73d672dd3f684e37b46e6251e70c033d761",
+    "primaryTextSHA256": "b5e5556eb6c22bdb4a0357897791865a1b01da5f6ca0f0486eb5f9799716f058"
+  },
+  {
+    "id": "RWE-7047",
+    "name": "Auctus SR-MA Ideation",
+    "kind": "Agent plugin",
+    "category": "Evidence Review & Synthesis",
+    "summary": "Supports systematic-review question development and scoping with PubMed and bibliographic exports.",
+    "tags": [
+      "Evidence Review & Synthesis"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "auctusstore-arch/auctus-sr-ma-ideation",
+    "website": "GitHub",
+    "packages": "Auctus SR-MA Ideation",
+    "workflowFit": [
+      "Evidence Review & Synthesis"
+    ],
+    "capabilities": [
+      "Supports systematic-review question development and scoping with PubMed and bibliographic exports."
+    ],
+    "limitation": "Reviewers must verify eligibility decisions, extracted evidence and any synthesis against the protocol.",
+    "url": "https://github.com/auctusstore-arch/auctus-sr-ma-ideation",
+    "primarySourceURLs": [
+      "https://github.com/auctusstore-arch/auctus-sr-ma-ideation/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Not verified",
+    "relevance": {
+      "id": "RWE-7047",
+      "decision": "Core",
+      "rationale": "Supports systematic-review question development and scoping with PubMed and bibliographic exports.",
+      "relevanceBasis": "Supports systematic-review question development and scoping with PubMed and bibliographic exports. Scope: Reviewers must verify eligibility decisions, extracted evidence and any synthesis against the protocol.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/auctusstore-arch/auctus-sr-ma-ideation/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "4f6e96625cb0e96a6c777ca56cd019268f8427f7",
+    "primaryTextSHA256": "352e1ec632f8135054ec94958114c90761ee50c72b51167f728c0b5b249c07e6"
+  },
+  {
+    "id": "RWE-7048",
+    "name": "Chdr666 PubMed Skill",
+    "kind": "Agent skill",
+    "category": "Literature Search & References",
+    "summary": "Retrieves PubMed records and abstracts for citation checking.",
+    "tags": [
+      "Literature Search & References"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "Chdr666/pubmed-skill",
+    "website": "GitHub",
+    "packages": "Chdr666 PubMed Skill",
+    "workflowFit": [
+      "Literature Search & References"
+    ],
+    "capabilities": [
+      "Retrieves PubMed records and abstracts for citation checking."
+    ],
+    "limitation": "Check source coverage, retrieval dates and citations when using results in reproducible research.",
+    "url": "https://github.com/Chdr666/pubmed-skill",
+    "primarySourceURLs": [
+      "https://github.com/Chdr666/pubmed-skill/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7048",
+      "decision": "Core",
+      "rationale": "Retrieves PubMed records and abstracts for citation checking.",
+      "relevanceBasis": "Retrieves PubMed records and abstracts for citation checking. Scope: Check source coverage, retrieval dates and citations when using results in reproducible research.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/Chdr666/pubmed-skill/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "93babcd734ea3c23deada63c1e48b6d493dafad6",
+    "primaryTextSHA256": "06e1b20d050922f5a84b0f857b043b6287596defb6081911e6fab27bee82a863"
+  },
+  {
+    "id": "RWE-7049",
+    "name": "DJMIMA PubMed MCP",
+    "kind": "MCP server + CLI",
+    "category": "Literature Search & References",
+    "summary": "Searches PubMed and retrieves PubMed Central material through a documented server and command-line interface.",
+    "tags": [
+      "Literature Search & References"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "DJMIMA/PubMed_MCP",
+    "website": "GitHub",
+    "packages": "DJMIMA PubMed MCP",
+    "workflowFit": [
+      "Literature Search & References"
+    ],
+    "capabilities": [
+      "Searches PubMed and retrieves PubMed Central material through a documented server and command-line interface."
+    ],
+    "limitation": "Check source coverage, retrieval dates and citations when using results in reproducible research.",
+    "url": "https://github.com/DJMIMA/PubMed_MCP",
+    "primarySourceURLs": [
+      "https://github.com/DJMIMA/PubMed_MCP/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7049",
+      "decision": "Core",
+      "rationale": "Searches PubMed and retrieves PubMed Central material through a documented server and command-line interface.",
+      "relevanceBasis": "Searches PubMed and retrieves PubMed Central material through a documented server and command-line interface. Scope: Check source coverage, retrieval dates and citations when using results in reproducible research.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/DJMIMA/PubMed_MCP/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "8ec1795bdff8a517ad08d306e5cec161f2dbeb6c",
+    "primaryTextSHA256": "332f35bbadf87b2aaa75986e67e25986ced0f36c13b8083f95c7d909b7e9cbaa"
+  },
+  {
+    "id": "RWE-7050",
+    "name": "Aetia",
+    "kind": "Research tool + MCP server",
+    "category": "Study Design & Analysis",
+    "summary": "Provides a causal-modeling workspace for graphical identification, adjustment planning and effect estimation.",
+    "tags": [
+      "Causal DAGs",
+      "Adjustment sets",
+      "Sensitivity analysis"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "SlightlyHappy/Aetia",
+    "website": "GitHub",
+    "packages": "aetia",
+    "workflowFit": [
+      "Study Design & Analysis"
+    ],
+    "capabilities": [
+      "Analyzes user-specified graphs for identification and adjustment.",
+      "Documents double machine learning, overlap diagnostics and omitted-variable sensitivity analysis."
+    ],
+    "limitation": "Identification depends on the graph and assumptions. Method implementation and numerical results were not independently evaluated.",
+    "url": "https://github.com/SlightlyHappy/Aetia",
+    "primarySourceURLs": [
+      "https://github.com/SlightlyHappy/Aetia/blob/main/README.md"
+    ],
+    "primaryBlobSHA": "c8c4efdc2c4c485bc424bfa864c2698454fb69bf",
+    "primaryTextSHA256": "bdb4b1f5adf72dcd25308600b3ac3a4a0058a99b0b9b4b7b3531d614cb2344ab",
+    "publicSourceVerified": true,
+    "license": "AGPL-3.0",
+    "relevance": {
+      "id": "RWE-7050",
+      "decision": "Core",
+      "rationale": "Provides a causal-modeling workspace for graphical identification, adjustment planning and effect estimation.",
+      "relevanceBasis": "Provides a causal-modeling workspace for graphical identification, adjustment planning and effect estimation. Scope: Identification depends on the graph and assumptions. Method implementation and numerical results were not independently evaluated.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/SlightlyHappy/Aetia/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-shortlist",
+      "reviewedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "RWE-7051",
+    "name": "Pop Scholar Search",
+    "kind": "Agent skill + CLI",
+    "category": "Literature Search & References",
+    "summary": "Searches scholarly data sources including Crossref and OpenAlex through a reusable skill and CLI.",
+    "tags": [
+      "Literature Search & References"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "firgiawann/pop-scholar-search",
+    "website": "GitHub",
+    "packages": "Pop Scholar Search",
+    "workflowFit": [
+      "Literature Search & References"
+    ],
+    "capabilities": [
+      "Searches scholarly data sources including Crossref and OpenAlex through a reusable skill and CLI."
+    ],
+    "limitation": "Check source coverage, retrieval dates and citations when using results in reproducible research.",
+    "url": "https://github.com/firgiawann/pop-scholar-search",
+    "primarySourceURLs": [
+      "https://github.com/firgiawann/pop-scholar-search/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7051",
+      "decision": "Core",
+      "rationale": "Searches scholarly data sources including Crossref and OpenAlex through a reusable skill and CLI.",
+      "relevanceBasis": "Searches scholarly data sources including Crossref and OpenAlex through a reusable skill and CLI. Scope: Check source coverage, retrieval dates and citations when using results in reproducible research.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/firgiawann/pop-scholar-search/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "775ff3ca9365281a0b7047cc48dadaa09ee51cb8",
+    "primaryTextSHA256": "52aaebcd8bf9a503737f006d0463221c6bd3cadc91ec778ee1f024f18d3eda64"
+  },
+  {
+    "id": "RWE-7052",
+    "name": "Nerve-Lit",
+    "kind": "MCP server + workflow",
+    "category": "Literature Search & References",
+    "summary": "Harvests peripheral nerve surgery literature and indexes available full text for local search.",
+    "tags": [
+      "Literature Search & References"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "Fruitcocktailbe/nerve-lit",
+    "website": "GitHub",
+    "packages": "Nerve-Lit",
+    "workflowFit": [
+      "Literature Search & References"
+    ],
+    "capabilities": [
+      "Harvests peripheral nerve surgery literature and indexes available full text for local search."
+    ],
+    "limitation": "Check source coverage, retrieval dates and citations when using results in reproducible research.",
+    "url": "https://github.com/Fruitcocktailbe/nerve-lit",
+    "primarySourceURLs": [
+      "https://github.com/Fruitcocktailbe/nerve-lit/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7052",
+      "decision": "Core",
+      "rationale": "Harvests peripheral nerve surgery literature and indexes available full text for local search.",
+      "relevanceBasis": "Harvests peripheral nerve surgery literature and indexes available full text for local search. Scope: Check source coverage, retrieval dates and citations when using results in reproducible research.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/Fruitcocktailbe/nerve-lit/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "26a82e709694258caf7b186fb741525cc50550c9",
+    "primaryTextSHA256": "4953bc8a0416f6350bbed76bb4b6992e2ef01a96e188eae4073ddeff0099ebcc"
+  },
+  {
+    "id": "RWE-7053",
+    "name": "Med Research MCP",
+    "kind": "MCP server",
+    "category": "Literature Search & References",
+    "summary": "Searches PubMed and Europe PMC and provides study-design search filters.",
+    "tags": [
+      "Literature Search & References"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "emilkrebs/med-research-mcp",
+    "website": "GitHub",
+    "packages": "Med Research MCP",
+    "workflowFit": [
+      "Literature Search & References"
+    ],
+    "capabilities": [
+      "Searches PubMed and Europe PMC and provides study-design search filters."
+    ],
+    "limitation": "Check source coverage, retrieval dates and citations when using results in reproducible research.",
+    "url": "https://github.com/emilkrebs/med-research-mcp",
+    "primarySourceURLs": [
+      "https://github.com/emilkrebs/med-research-mcp/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7053",
+      "decision": "Core",
+      "rationale": "Searches PubMed and Europe PMC and provides study-design search filters.",
+      "relevanceBasis": "Searches PubMed and Europe PMC and provides study-design search filters. Scope: Check source coverage, retrieval dates and citations when using results in reproducible research.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/emilkrebs/med-research-mcp/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "a9f9971ef26e8ca6dc131ead62eeb4f193789b61",
+    "primaryTextSHA256": "f0b8a984e3b07e1e36cea774c7fa2b0837deae3de0ae9157e8583c41cdb6db95"
+  },
+  {
+    "id": "RWE-7054",
+    "name": "QuoteCheck",
+    "kind": "MCP server + CLI",
+    "category": "Literature Search & References",
+    "summary": "Checks the presence of a reported quotation against a retrieved source identified by a URL, DOI or PMID.",
+    "tags": [
+      "Literature Search & References"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "feenmile/quotecheck",
+    "website": "GitHub",
+    "packages": "QuoteCheck",
+    "workflowFit": [
+      "Literature Search & References"
+    ],
+    "capabilities": [
+      "Checks the presence of a reported quotation against a retrieved source identified by a URL, DOI or PMID."
+    ],
+    "limitation": "Check source coverage, retrieval dates and citations when using results in reproducible research.",
+    "url": "https://github.com/feenmile/quotecheck",
+    "primarySourceURLs": [
+      "https://github.com/feenmile/quotecheck/blob/master/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7054",
+      "decision": "Core",
+      "rationale": "Checks the presence of a reported quotation against a retrieved source identified by a URL, DOI or PMID.",
+      "relevanceBasis": "Checks the presence of a reported quotation against a retrieved source identified by a URL, DOI or PMID. Scope: Check source coverage, retrieval dates and citations when using results in reproducible research.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/feenmile/quotecheck/blob/master/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "a1e0011ab45c561f5c6a187ebb6dfe74883da19b",
+    "primaryTextSHA256": "cf6cfc23ed9a54ea57fc6270969cf3886a516d2135e75363408c04b4b50543fe"
+  },
+  {
+    "id": "RWE-7055",
+    "name": "RBAi Scholar",
+    "kind": "MCP server",
+    "category": "Literature Search & References",
+    "summary": "Supports exact and semantic search over indexed biomedical abstracts.",
+    "tags": [
+      "Literature Search & References"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "Insightwithhari/rbai-scholar",
+    "website": "GitHub",
+    "packages": "RBAi Scholar",
+    "workflowFit": [
+      "Literature Search & References"
+    ],
+    "capabilities": [
+      "Supports exact and semantic search over indexed biomedical abstracts."
+    ],
+    "limitation": "Check source coverage, retrieval dates and citations when using results in reproducible research.",
+    "url": "https://github.com/Insightwithhari/rbai-scholar",
+    "primarySourceURLs": [
+      "https://github.com/Insightwithhari/rbai-scholar/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7055",
+      "decision": "Core",
+      "rationale": "Supports exact and semantic search over indexed biomedical abstracts.",
+      "relevanceBasis": "Supports exact and semantic search over indexed biomedical abstracts. Scope: Check source coverage, retrieval dates and citations when using results in reproducible research.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/Insightwithhari/rbai-scholar/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "ec4333cff8c8a39d1160fc2c57f5fbda99605d55",
+    "primaryTextSHA256": "f42dc08bb74d9c1a7e4c7c4c46d5752e8726cfbac14ba59768b808dd8d5df112"
+  },
+  {
+    "id": "RWE-7056",
+    "name": "Paper Triage",
+    "kind": "MCP server + workflow",
+    "category": "Evidence Review & Synthesis",
+    "summary": "Searches multiple literature indexes and provides a workflow to triage retrieved records.",
+    "tags": [
+      "Evidence Review & Synthesis"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "jykr/paper_triage",
+    "website": "GitHub",
+    "packages": "Paper Triage",
+    "workflowFit": [
+      "Evidence Review & Synthesis"
+    ],
+    "capabilities": [
+      "Searches multiple literature indexes and provides a workflow to triage retrieved records."
+    ],
+    "limitation": "Reviewers must verify eligibility decisions, extracted evidence and any synthesis against the protocol.",
+    "url": "https://github.com/jykr/paper_triage",
+    "primarySourceURLs": [
+      "https://github.com/jykr/paper_triage/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Not verified",
+    "relevance": {
+      "id": "RWE-7056",
+      "decision": "Core",
+      "rationale": "Searches multiple literature indexes and provides a workflow to triage retrieved records.",
+      "relevanceBasis": "Searches multiple literature indexes and provides a workflow to triage retrieved records. Scope: Reviewers must verify eligibility decisions, extracted evidence and any synthesis against the protocol.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/jykr/paper_triage/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "6a4f334c2609a35e9b273176b7b4f6f2df0639fe",
+    "primaryTextSHA256": "92dcdf68bb954d2ccfa52daf7437e441ce051e73cfdba28248d2f9b0aeb436f6"
+  },
+  {
+    "id": "RWE-7057",
+    "name": "PubMed Stream",
+    "kind": "MCP server",
+    "category": "Literature Search & References",
+    "summary": "Runs PubMed searches and retrieves available PubMed Central full text.",
+    "tags": [
+      "Literature Search & References"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "melhzy/pubmed-stream",
+    "website": "GitHub",
+    "packages": "PubMed Stream",
+    "workflowFit": [
+      "Literature Search & References"
+    ],
+    "capabilities": [
+      "Runs PubMed searches and retrieves available PubMed Central full text."
+    ],
+    "limitation": "Check source coverage, retrieval dates and citations when using results in reproducible research.",
+    "url": "https://github.com/melhzy/pubmed-stream",
+    "primarySourceURLs": [
+      "https://github.com/melhzy/pubmed-stream/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "NOASSERTION",
+    "relevance": {
+      "id": "RWE-7057",
+      "decision": "Core",
+      "rationale": "Runs PubMed searches and retrieves available PubMed Central full text.",
+      "relevanceBasis": "Runs PubMed searches and retrieves available PubMed Central full text. Scope: Check source coverage, retrieval dates and citations when using results in reproducible research.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/melhzy/pubmed-stream/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "0850a800391aebef7c34aab9c457a6056704affb",
+    "primaryTextSHA256": "cd547a06905a5e4c99ec98ea47395969c71d7eb8449230535ac34530dd151cb7"
+  },
+  {
+    "id": "RWE-7058",
+    "name": "PubMed Scraper MCP",
+    "kind": "MCP server",
+    "category": "Literature Search & References",
+    "summary": "Searches PubMed and retrieves structured article records.",
+    "tags": [
+      "Literature Search & References"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "memeanalyst/pubmed-scraper-mcp",
+    "website": "GitHub",
+    "packages": "PubMed Scraper MCP",
+    "workflowFit": [
+      "Literature Search & References"
+    ],
+    "capabilities": [
+      "Searches PubMed and retrieves structured article records."
+    ],
+    "limitation": "Check source coverage, retrieval dates and citations when using results in reproducible research.",
+    "url": "https://github.com/memeanalyst/pubmed-scraper-mcp",
+    "primarySourceURLs": [
+      "https://github.com/memeanalyst/pubmed-scraper-mcp/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Not verified",
+    "relevance": {
+      "id": "RWE-7058",
+      "decision": "Core",
+      "rationale": "Searches PubMed and retrieves structured article records.",
+      "relevanceBasis": "Searches PubMed and retrieves structured article records. Scope: Check source coverage, retrieval dates and citations when using results in reproducible research.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/memeanalyst/pubmed-scraper-mcp/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "f3a97666e2f9ea29a5a8fb85871203a669e3776d",
+    "primaryTextSHA256": "8e34e8e4bd2b19af64d1ee8543eafb3f548537abb367d8cd2c9c085be2a62079"
+  },
+  {
+    "id": "RWE-7059",
+    "name": "Panda Research Tools",
+    "kind": "MCP server",
+    "category": "Literature Search & References",
+    "summary": "Supports scoped scholarly citation checking and biomedical literature retrieval.",
+    "tags": [
+      "Literature Search & References"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "pandadad0214/panda-research-tools",
+    "website": "GitHub",
+    "packages": "Panda Research Tools",
+    "workflowFit": [
+      "Literature Search & References"
+    ],
+    "capabilities": [
+      "Supports scoped scholarly citation checking and biomedical literature retrieval."
+    ],
+    "limitation": "Check source coverage, retrieval dates and citations when using results in reproducible research.",
+    "url": "https://github.com/pandadad0214/panda-research-tools",
+    "primarySourceURLs": [
+      "https://github.com/pandadad0214/panda-research-tools/blob/master/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7059",
+      "decision": "Core",
+      "rationale": "Supports scoped scholarly citation checking and biomedical literature retrieval.",
+      "relevanceBasis": "Supports scoped scholarly citation checking and biomedical literature retrieval. Scope: Check source coverage, retrieval dates and citations when using results in reproducible research.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/pandadad0214/panda-research-tools/blob/master/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "4e9317cec523dd905465adffe38a45677249a544",
+    "primaryTextSHA256": "84acbf896ae2df10bcedc1264bc8bbabd7d85372e25d3b9e2d48d5d1fb949304"
+  },
+  {
+    "id": "RWE-7060",
+    "name": "Codex Refs",
+    "kind": "Agent skill",
+    "category": "Literature Search & References",
+    "summary": "Uses PubMed identifiers and bibliographic lookup to locate and verify references.",
+    "tags": [
+      "Literature Search & References"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "matsuikentaro1/codex-refs",
+    "website": "GitHub",
+    "packages": "Codex Refs",
+    "workflowFit": [
+      "Literature Search & References"
+    ],
+    "capabilities": [
+      "Uses PubMed identifiers and bibliographic lookup to locate and verify references."
+    ],
+    "limitation": "Check source coverage, retrieval dates and citations when using results in reproducible research.",
+    "url": "https://github.com/matsuikentaro1/codex-refs",
+    "primarySourceURLs": [
+      "https://github.com/matsuikentaro1/codex-refs/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7060",
+      "decision": "Core",
+      "rationale": "Uses PubMed identifiers and bibliographic lookup to locate and verify references.",
+      "relevanceBasis": "Uses PubMed identifiers and bibliographic lookup to locate and verify references. Scope: Check source coverage, retrieval dates and citations when using results in reproducible research.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/matsuikentaro1/codex-refs/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "f7780ad71733848824ffa65cb0b4e8c31037786d",
+    "primaryTextSHA256": "1fb970dc3c9399d70bbd2d001ff49d5d9e967d815b369866a5c2ae9d25d72d01"
+  },
+  {
+    "id": "RWE-7061",
+    "name": "PyNCBI",
+    "kind": "MCP server + CLI",
+    "category": "Literature Search & References",
+    "summary": "Connects to NCBI data sources including PubMed through a Python API, CLI and MCP interface.",
+    "tags": [
+      "Literature Search & References"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "MuteJester/PyNCBI",
+    "website": "GitHub",
+    "packages": "PyNCBI",
+    "workflowFit": [
+      "Literature Search & References"
+    ],
+    "capabilities": [
+      "Connects to NCBI data sources including PubMed through a Python API, CLI and MCP interface."
+    ],
+    "limitation": "Check source coverage, retrieval dates and citations when using results in reproducible research.",
+    "url": "https://github.com/MuteJester/PyNCBI",
+    "primarySourceURLs": [
+      "https://github.com/MuteJester/PyNCBI/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7061",
+      "decision": "Core",
+      "rationale": "Connects to NCBI data sources including PubMed through a Python API, CLI and MCP interface.",
+      "relevanceBasis": "Connects to NCBI data sources including PubMed through a Python API, CLI and MCP interface. Scope: Check source coverage, retrieval dates and citations when using results in reproducible research.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/MuteJester/PyNCBI/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "6f96b011528d9b6a1281662ce56b1c0970394dd9",
+    "primaryTextSHA256": "fa29e0677c7349f1aef8d5342f7e94a41917ee237cbaa080dd27497a52252ee9"
+  },
+  {
+    "id": "RWE-7062",
+    "name": "AMR Research Agent",
+    "kind": "Research workflow",
+    "category": "Literature Search & References",
+    "summary": "Retrieves antimicrobial-resistance literature from an indexed PubMed corpus with cited passages.",
+    "tags": [
+      "Literature Search & References"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "pabloestepaa/amr-research-agent",
+    "website": "GitHub",
+    "packages": "AMR Research Agent",
+    "workflowFit": [
+      "Literature Search & References"
+    ],
+    "capabilities": [
+      "Retrieves antimicrobial-resistance literature from an indexed PubMed corpus with cited passages."
+    ],
+    "limitation": "Check source coverage, retrieval dates and citations when using results in reproducible research.",
+    "url": "https://github.com/pabloestepaa/amr-research-agent",
+    "primarySourceURLs": [
+      "https://github.com/pabloestepaa/amr-research-agent/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7062",
+      "decision": "Core",
+      "rationale": "Retrieves antimicrobial-resistance literature from an indexed PubMed corpus with cited passages.",
+      "relevanceBasis": "Retrieves antimicrobial-resistance literature from an indexed PubMed corpus with cited passages. Scope: Check source coverage, retrieval dates and citations when using results in reproducible research.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/pabloestepaa/amr-research-agent/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "67f235677eb4ea2f34c83cd6ab6e118d119998fc",
+    "primaryTextSHA256": "51292080947935c6259a2dcc0d0c6318efca4c22846b08c69196baef7d3aae2e"
+  },
+  {
+    "id": "RWE-7063",
+    "name": "Paper Radar MCP",
+    "kind": "MCP server",
+    "category": "Literature Search & References",
+    "summary": "Searches and deduplicates records from PubMed and preprint sources.",
+    "tags": [
+      "Literature Search & References"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "partrita/paper-radar-mcp",
+    "website": "GitHub",
+    "packages": "Paper Radar MCP",
+    "workflowFit": [
+      "Literature Search & References"
+    ],
+    "capabilities": [
+      "Searches and deduplicates records from PubMed and preprint sources."
+    ],
+    "limitation": "Check source coverage, retrieval dates and citations when using results in reproducible research.",
+    "url": "https://github.com/partrita/paper-radar-mcp",
+    "primarySourceURLs": [
+      "https://github.com/partrita/paper-radar-mcp/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7063",
+      "decision": "Core",
+      "rationale": "Searches and deduplicates records from PubMed and preprint sources.",
+      "relevanceBasis": "Searches and deduplicates records from PubMed and preprint sources. Scope: Check source coverage, retrieval dates and citations when using results in reproducible research.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/partrita/paper-radar-mcp/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "2760152ff0746d3c886ade3fdb6b50181951f180",
+    "primaryTextSHA256": "33ae9a529e5f054503e1088d8cdf75d0a3f56eb9604e6b480a0d45a2a5a9684c"
+  },
+  {
+    "id": "RWE-7064",
+    "name": "AcadSearch",
+    "kind": "MCP server + agent skill",
+    "category": "Literature Search & References",
+    "summary": "Provides multi-source literature search and identifier lookup for scholarly records.",
+    "tags": [
+      "Literature Search & References"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "raktim-mondol/academic-search",
+    "website": "GitHub",
+    "packages": "AcadSearch",
+    "workflowFit": [
+      "Literature Search & References"
+    ],
+    "capabilities": [
+      "Provides multi-source literature search and identifier lookup for scholarly records."
+    ],
+    "limitation": "Check source coverage, retrieval dates and citations when using results in reproducible research.",
+    "url": "https://github.com/raktim-mondol/academic-search",
+    "primarySourceURLs": [
+      "https://github.com/raktim-mondol/academic-search/blob/master/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Not verified",
+    "relevance": {
+      "id": "RWE-7064",
+      "decision": "Core",
+      "rationale": "Provides multi-source literature search and identifier lookup for scholarly records.",
+      "relevanceBasis": "Provides multi-source literature search and identifier lookup for scholarly records. Scope: Check source coverage, retrieval dates and citations when using results in reproducible research.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/raktim-mondol/academic-search/blob/master/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "ea72281bdafbf9a0ebb97e426bd7e511568a9c43",
+    "primaryTextSHA256": "880011e3c5fe5d6597ca0ba21754eb69d87178e571b9390cfb25d88083db724a"
+  },
+  {
+    "id": "RWE-7065",
+    "name": "NEJM Discovery MCP",
+    "kind": "MCP server",
+    "category": "Literature Search & References",
+    "summary": "Retrieves indexed NEJM and NEJM Evidence records through public discovery sources.",
+    "tags": [
+      "Literature Search & References"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "ResulKarahasanMD/nejm-mcp",
+    "website": "GitHub",
+    "packages": "NEJM Discovery MCP",
+    "workflowFit": [
+      "Literature Search & References"
+    ],
+    "capabilities": [
+      "Retrieves indexed NEJM and NEJM Evidence records through public discovery sources."
+    ],
+    "limitation": "Check source coverage, retrieval dates and citations when using results in reproducible research.",
+    "url": "https://github.com/ResulKarahasanMD/nejm-mcp",
+    "primarySourceURLs": [
+      "https://github.com/ResulKarahasanMD/nejm-mcp/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7065",
+      "decision": "Core",
+      "rationale": "Retrieves indexed NEJM and NEJM Evidence records through public discovery sources.",
+      "relevanceBasis": "Retrieves indexed NEJM and NEJM Evidence records through public discovery sources. Scope: Check source coverage, retrieval dates and citations when using results in reproducible research.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/ResulKarahasanMD/nejm-mcp/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "ac21966e31fc0f4fd88ba3a7c72f361a36ec755c",
+    "primaryTextSHA256": "127b0bdeddbc5284543af455c7827b55519d109e56f1712dafbb07be9bad7248"
+  },
+  {
+    "id": "RWE-7066",
+    "name": "Sejin Scholar MCP",
+    "kind": "MCP server",
+    "category": "Literature Search & References",
+    "summary": "Searches PubMed, Europe PMC and other searchable literature indexes.",
+    "tags": [
+      "Literature Search & References"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "Sejin-Koo/scholar-mcp",
+    "website": "GitHub",
+    "packages": "Sejin Scholar MCP",
+    "workflowFit": [
+      "Literature Search & References"
+    ],
+    "capabilities": [
+      "Searches PubMed, Europe PMC and other searchable literature indexes."
+    ],
+    "limitation": "Check source coverage, retrieval dates and citations when using results in reproducible research.",
+    "url": "https://github.com/Sejin-Koo/scholar-mcp",
+    "primarySourceURLs": [
+      "https://github.com/Sejin-Koo/scholar-mcp/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Not verified",
+    "relevance": {
+      "id": "RWE-7066",
+      "decision": "Core",
+      "rationale": "Searches PubMed, Europe PMC and other searchable literature indexes.",
+      "relevanceBasis": "Searches PubMed, Europe PMC and other searchable literature indexes. Scope: Check source coverage, retrieval dates and citations when using results in reproducible research.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/Sejin-Koo/scholar-mcp/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "aad486689ea8ff461ceb5e9543a66d4732f5468a",
+    "primaryTextSHA256": "32890f4ff5cbee9d938e5f512dfdce8d0846a0a4cc81da8adbee87c6ae68adea"
+  },
+  {
+    "id": "RWE-7067",
+    "name": "Verify References",
+    "kind": "Agent skill",
+    "category": "Literature Search & References",
+    "summary": "Checks bibliographies for mis-cited or unverified references against external sources.",
+    "tags": [
+      "Literature Search & References"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "seun-john/verify-references",
+    "website": "GitHub",
+    "packages": "Verify References",
+    "workflowFit": [
+      "Literature Search & References"
+    ],
+    "capabilities": [
+      "Checks bibliographies for mis-cited or unverified references against external sources."
+    ],
+    "limitation": "Check source coverage, retrieval dates and citations when using results in reproducible research.",
+    "url": "https://github.com/seun-john/verify-references",
+    "primarySourceURLs": [
+      "https://github.com/seun-john/verify-references/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7067",
+      "decision": "Core",
+      "rationale": "Checks bibliographies for mis-cited or unverified references against external sources.",
+      "relevanceBasis": "Checks bibliographies for mis-cited or unverified references against external sources. Scope: Check source coverage, retrieval dates and citations when using results in reproducible research.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/seun-john/verify-references/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "8768be4d468a6b025d147891fc583a68368be5f5",
+    "primaryTextSHA256": "a48ea2ed40b02e942127d303cbf12eae92a0be02b9643c2e3bebb8dd8a406bce"
+  },
+  {
+    "id": "RWE-7068",
+    "name": "Literature Review KB Skill",
+    "kind": "Agent skill",
+    "category": "Evidence Review & Synthesis",
+    "summary": "Organizes literature searching and evidence notes into a reusable review knowledge base.",
+    "tags": [
+      "Evidence Review & Synthesis"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "wal615/lit-review-kb",
+    "website": "GitHub",
+    "packages": "Literature Review KB Skill",
+    "workflowFit": [
+      "Evidence Review & Synthesis"
+    ],
+    "capabilities": [
+      "Organizes literature searching and evidence notes into a reusable review knowledge base."
+    ],
+    "limitation": "Reviewers must verify eligibility decisions, extracted evidence and any synthesis against the protocol.",
+    "url": "https://github.com/wal615/lit-review-kb",
+    "primarySourceURLs": [
+      "https://github.com/wal615/lit-review-kb/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Not verified",
+    "relevance": {
+      "id": "RWE-7068",
+      "decision": "Core",
+      "rationale": "Organizes literature searching and evidence notes into a reusable review knowledge base.",
+      "relevanceBasis": "Organizes literature searching and evidence notes into a reusable review knowledge base. Scope: Reviewers must verify eligibility decisions, extracted evidence and any synthesis against the protocol.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/wal615/lit-review-kb/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "81414417fd3f323a488a6173f5e15a3905a7c251",
+    "primaryTextSHA256": "ed1188768ddc9cf5a6daf7537bf914892bc9e1860ea125a9205c51156684f155"
+  },
+  {
+    "id": "RWE-7069",
+    "name": "Academic Literature Skills",
+    "kind": "Skill collection",
+    "category": "Literature Search & References",
+    "summary": "Supports multi-source academic search and structured literature review through named skills.",
+    "tags": [
+      "Literature Search & References"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "yjhd91/academic-literature-skills",
+    "website": "GitHub",
+    "packages": "Academic Literature Skills",
+    "workflowFit": [
+      "Literature Search & References"
+    ],
+    "capabilities": [
+      "Supports multi-source academic search and structured literature review through named skills."
+    ],
+    "limitation": "Check source coverage, retrieval dates and citations when using results in reproducible research.",
+    "url": "https://github.com/yjhd91/academic-literature-skills",
+    "primarySourceURLs": [
+      "https://github.com/yjhd91/academic-literature-skills/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7069",
+      "decision": "Core",
+      "rationale": "Supports multi-source academic search and structured literature review through named skills.",
+      "relevanceBasis": "Supports multi-source academic search and structured literature review through named skills. Scope: Check source coverage, retrieval dates and citations when using results in reproducible research.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/yjhd91/academic-literature-skills/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "d0c2971cb56eb2c13dbe71d742c160e44682a5ee",
+    "primaryTextSHA256": "3d4a00a435b5564490cb8e5187e627c2658769c44ddbe1defdf05ef5026e342c"
+  },
+  {
+    "id": "RWE-7070",
+    "name": "Malaysia KKM Open Data MCP",
+    "kind": "MCP server",
+    "category": "Public Health & Surveillance",
+    "summary": "Retrieves Malaysia Ministry of Health open datasets including blood donation and other health indicators.",
+    "tags": [
+      "Public Health & Surveillance"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "azuriru3/kkm-data-mcp",
+    "website": "GitHub",
+    "packages": "Malaysia KKM Open Data MCP",
+    "workflowFit": [
+      "Public Health & Surveillance"
+    ],
+    "capabilities": [
+      "Retrieves Malaysia Ministry of Health open datasets including blood donation and other health indicators."
+    ],
+    "limitation": "Verify geography, time periods, denominators and reporting definitions against the source dataset.",
+    "url": "https://github.com/azuriru3/kkm-data-mcp",
+    "primarySourceURLs": [
+      "https://github.com/azuriru3/kkm-data-mcp/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7070",
+      "decision": "Core",
+      "rationale": "Retrieves Malaysia Ministry of Health open datasets including blood donation and other health indicators.",
+      "relevanceBasis": "Retrieves Malaysia Ministry of Health open datasets including blood donation and other health indicators. Scope: Verify geography, time periods, denominators and reporting definitions against the source dataset.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/azuriru3/kkm-data-mcp/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "f9711ec93116efe4577684d62a891d914bbc9d55",
+    "primaryTextSHA256": "4a4dae84f2060664134f46377cb35fc52a3edca36df34e3e725e19ca697e5975"
+  },
+  {
+    "id": "RWE-7071",
+    "name": "SINAN MCP",
+    "kind": "MCP server",
+    "category": "Public Health & Surveillance",
+    "summary": "Documents access paths for Brazilian notifiable-disease surveillance and includes a synthetic demonstration workflow.",
+    "tags": [
+      "Public Health & Surveillance"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "miscrapha-DELTA-IA/SINAN-MCP",
+    "website": "GitHub",
+    "packages": "SINAN MCP",
+    "workflowFit": [
+      "Public Health & Surveillance"
+    ],
+    "capabilities": [
+      "Documents access paths for Brazilian notifiable-disease surveillance and includes a synthetic demonstration workflow."
+    ],
+    "limitation": "The public demonstration is synthetic. Any epidemiologic analysis requires authorized source data and study-specific checks.",
+    "url": "https://github.com/miscrapha-DELTA-IA/SINAN-MCP",
+    "primarySourceURLs": [
+      "https://github.com/miscrapha-DELTA-IA/SINAN-MCP/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7071",
+      "decision": "Core",
+      "rationale": "Documents access paths for Brazilian notifiable-disease surveillance and includes a synthetic demonstration workflow.",
+      "relevanceBasis": "Documents access paths for Brazilian notifiable-disease surveillance and includes a synthetic demonstration workflow. Scope: The public demonstration is synthetic. Any epidemiologic analysis requires authorized source data and study-specific checks.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/miscrapha-DELTA-IA/SINAN-MCP/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "607bd90aa2f0942ae8cecce943a0b6508792dfcd",
+    "primaryTextSHA256": "35a07f92da0ad0793ed8e9a3495f599f5fea73cb762d1ae95d17de52ac34fcc9"
+  },
+  {
+    "id": "RWE-7072",
+    "name": "California HCAI Facilities MCP",
+    "kind": "MCP server",
+    "category": "Regulatory & Product Information",
+    "summary": "Retrieves California healthcare facility directory and licensing history data.",
+    "tags": [
+      "Regulatory & Product Information"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "pipeworx-io/mcp-ca-hcai-facilities",
+    "website": "GitHub",
+    "packages": "California HCAI Facilities MCP",
+    "workflowFit": [
+      "Regulatory & Product Information"
+    ],
+    "capabilities": [
+      "Retrieves California healthcare facility directory and licensing history data."
+    ],
+    "limitation": "Confirm scope, currency and regulatory status against the issuing agency or source record.",
+    "url": "https://github.com/pipeworx-io/mcp-ca-hcai-facilities",
+    "primarySourceURLs": [
+      "https://github.com/pipeworx-io/mcp-ca-hcai-facilities/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7072",
+      "decision": "Core",
+      "rationale": "Retrieves California healthcare facility directory and licensing history data.",
+      "relevanceBasis": "Retrieves California healthcare facility directory and licensing history data. Scope: Confirm scope, currency and regulatory status against the issuing agency or source record.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/pipeworx-io/mcp-ca-hcai-facilities/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "392694114135a9a8396c26c987f18106b9f05250",
+    "primaryTextSHA256": "9d8de7f7a9c4f2f46f091872f11c7feb9fee8f0b319525f4b6bace92121cfc0d"
+  },
+  {
+    "id": "RWE-7073",
+    "name": "CHEERS Checklist Skill by Carlos Piant",
+    "kind": "Agent skill",
+    "category": "Evidence Review & Synthesis",
+    "summary": "Audits whether a health economic evaluation reports the items of the CHEERS checklist.",
+    "tags": [
+      "Evidence Review & Synthesis"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "CarlosPiant/AI-assisted-tools",
+    "website": "GitHub",
+    "packages": "CHEERS Checklist Skill by Carlos Piant",
+    "workflowFit": [
+      "Evidence Review & Synthesis"
+    ],
+    "capabilities": [
+      "Audits whether a health economic evaluation reports the items of the CHEERS checklist."
+    ],
+    "limitation": "Reporting completeness requires reviewer confirmation and does not establish validity of the economic model.",
+    "url": "https://github.com/CarlosPiant/AI-assisted-tools",
+    "primarySourceURLs": [
+      "https://github.com/CarlosPiant/AI-assisted-tools/blob/main/README.md",
+      "https://github.com/CarlosPiant/AI-assisted-tools/tree/main/plugins/cheers-checklist"
+    ],
+    "publicSourceVerified": true,
+    "license": "NOASSERTION",
+    "relevance": {
+      "id": "RWE-7073",
+      "decision": "Core",
+      "rationale": "Audits whether a health economic evaluation reports the items of the CHEERS checklist.",
+      "relevanceBasis": "Audits whether a health economic evaluation reports the items of the CHEERS checklist. Scope: Reporting completeness requires reviewer confirmation and does not establish validity of the economic model.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/CarlosPiant/AI-assisted-tools/blob/main/README.md",
+        "https://github.com/CarlosPiant/AI-assisted-tools/tree/main/plugins/cheers-checklist"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "6b50c3b0f48fa5aad4b906c45005a7ddb374d7c0",
+    "primaryTextSHA256": "16fe983cbd2d66a82d3ee84d8a8522c8624f441c8d03f771b9f4d4fc866df8fc"
+  },
+  {
+    "id": "RWE-7074",
+    "name": "Econometric Skills",
+    "kind": "Agent skill",
+    "category": "Study Design & Analysis",
+    "summary": "Guides regression diagnostics and econometric study design, including causal inference.",
+    "tags": [
+      "Study Design & Analysis"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "FabianCornejo/econometric-skills",
+    "website": "GitHub",
+    "packages": "Econometric Skills",
+    "workflowFit": [
+      "Study Design & Analysis"
+    ],
+    "capabilities": [
+      "Guides regression diagnostics and econometric study design, including causal inference."
+    ],
+    "limitation": "Check method assumptions and compare calculations with an appropriate reference implementation.",
+    "url": "https://github.com/FabianCornejo/econometric-skills",
+    "primarySourceURLs": [
+      "https://github.com/FabianCornejo/econometric-skills/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7074",
+      "decision": "Core",
+      "rationale": "Guides regression diagnostics and econometric study design, including causal inference.",
+      "relevanceBasis": "Guides regression diagnostics and econometric study design, including causal inference. Scope: Check method assumptions and compare calculations with an appropriate reference implementation.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/FabianCornejo/econometric-skills/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "1315af3bb2c5c413a4da9dd23d59a06a6c8c30a6",
+    "primaryTextSHA256": "16baf9be4c29855647bfea46236f1b020307024ea1d64cc59de3a817cefa99be"
+  },
+  {
+    "id": "RWE-7075",
+    "name": "CurveBook",
+    "kind": "Research tool",
+    "category": "Study Design & Analysis",
+    "summary": "Provides statistical analysis for study data, including curve fitting, ANOVA and survival methods.",
+    "tags": [
+      "Study Design & Analysis"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "HauserGroup/curvebook",
+    "website": "GitHub",
+    "packages": "CurveBook",
+    "workflowFit": [
+      "Study Design & Analysis"
+    ],
+    "capabilities": [
+      "Provides statistical analysis for study data, including curve fitting, ANOVA and survival methods."
+    ],
+    "limitation": "Check method assumptions and compare calculations with an appropriate reference implementation.",
+    "url": "https://github.com/HauserGroup/curvebook",
+    "primarySourceURLs": [
+      "https://github.com/HauserGroup/curvebook/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Apache-2.0",
+    "relevance": {
+      "id": "RWE-7075",
+      "decision": "Core",
+      "rationale": "Provides statistical analysis for study data, including curve fitting, ANOVA and survival methods.",
+      "relevanceBasis": "Provides statistical analysis for study data, including curve fitting, ANOVA and survival methods. Scope: Check method assumptions and compare calculations with an appropriate reference implementation.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/HauserGroup/curvebook/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "c2cd6faf8dbc6813cf68a729b6122b0885b31488",
+    "primaryTextSHA256": "de0cb65111f181795d6376e8885b946384637c3f9c5b0859e537b015c4702fac"
+  },
+  {
+    "id": "RWE-7076",
+    "name": "SurvAgent",
+    "kind": "MCP server",
+    "category": "Study Design & Analysis",
+    "summary": "Exposes survival analysis operations including Kaplan–Meier estimation, log-rank testing and regression.",
+    "tags": [
+      "Study Design & Analysis"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "mjlee1231/survival-agent",
+    "website": "GitHub",
+    "packages": "SurvAgent",
+    "workflowFit": [
+      "Study Design & Analysis"
+    ],
+    "capabilities": [
+      "Exposes survival analysis operations including Kaplan–Meier estimation, log-rank testing and regression."
+    ],
+    "limitation": "Check method assumptions and compare calculations with an appropriate reference implementation.",
+    "url": "https://github.com/mjlee1231/survival-agent",
+    "primarySourceURLs": [
+      "https://github.com/mjlee1231/survival-agent/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Not verified",
+    "relevance": {
+      "id": "RWE-7076",
+      "decision": "Core",
+      "rationale": "Exposes survival analysis operations including Kaplan–Meier estimation, log-rank testing and regression.",
+      "relevanceBasis": "Exposes survival analysis operations including Kaplan–Meier estimation, log-rank testing and regression. Scope: Check method assumptions and compare calculations with an appropriate reference implementation.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/mjlee1231/survival-agent/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "825eaf64313caa48260e8d835262ff0d05c84a2b",
+    "primaryTextSHA256": "a6527c04fde1c8261ece830ca0dcc0b88955ca6219df5fd41cfc72e7f38fb542"
+  },
+  {
+    "id": "RWE-7077",
+    "name": "SourceSweep",
+    "kind": "Research workflow",
+    "category": "Regulatory & Product Information",
+    "summary": "Searches public trial, regulatory and literature data for cited biotech landscape scans.",
+    "tags": [
+      "Regulatory & Product Information"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "anderes-lab-solutions/sourcesweep",
+    "website": "GitHub",
+    "packages": "SourceSweep",
+    "workflowFit": [
+      "Regulatory & Product Information"
+    ],
+    "capabilities": [
+      "Searches public trial, regulatory and literature data for cited biotech landscape scans."
+    ],
+    "limitation": "Confirm scope, currency and regulatory status against the issuing agency or source record.",
+    "url": "https://github.com/anderes-lab-solutions/sourcesweep",
+    "primarySourceURLs": [
+      "https://github.com/anderes-lab-solutions/sourcesweep/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "AGPL-3.0",
+    "relevance": {
+      "id": "RWE-7077",
+      "decision": "Core",
+      "rationale": "Searches public trial, regulatory and literature data for cited biotech landscape scans.",
+      "relevanceBasis": "Searches public trial, regulatory and literature data for cited biotech landscape scans. Scope: Confirm scope, currency and regulatory status against the issuing agency or source record.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/anderes-lab-solutions/sourcesweep/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "97018ea658247733997ef4c458a9a99baec27375",
+    "primaryTextSHA256": "f565c47ab5601a0e43c6690a93595a5949cddfc727e13c58af8fe757709836f8"
+  },
+  {
+    "id": "RWE-7078",
+    "name": "EvidenceDesk",
+    "kind": "Research tool + MCP server",
+    "category": "Evidence Review & Synthesis",
+    "summary": "Runs multi-database systematic-review searches and preserves records, screening decisions and PRISMA counts in a project ledger.",
+    "tags": [
+      "Systematic reviews",
+      "Deduplication",
+      "PRISMA-S"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "sparklesviii23/evidencedesk",
+    "website": "GitHub",
+    "packages": "evidencedesk",
+    "workflowFit": [
+      "Evidence Review & Synthesis"
+    ],
+    "capabilities": [
+      "Documents search translation, deduplication and human-confirmed screening.",
+      "Produces PRISMA and PRISMA-S outputs from the review ledger."
+    ],
+    "limitation": "Database access varies by provider. Check translated searches, deduplication and screening decisions against the review protocol.",
+    "url": "https://github.com/sparklesviii23/evidencedesk",
+    "primarySourceURLs": [
+      "https://github.com/sparklesviii23/evidencedesk/blob/main/README.md"
+    ],
+    "primaryBlobSHA": "6bbcb92b3d3f4fe09ef56d994510dd595b59bf73",
+    "primaryTextSHA256": "f4b888fb6c4ef373909024efdee864ef441b0537cd936976295f71e7914979d5",
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7078",
+      "decision": "Core",
+      "rationale": "Runs multi-database systematic-review searches and preserves records, screening decisions and PRISMA counts in a project ledger.",
+      "relevanceBasis": "Runs multi-database systematic-review searches and preserves records, screening decisions and PRISMA counts in a project ledger. Scope: Database access varies by provider. Check translated searches, deduplication and screening decisions against the review protocol.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/sparklesviii23/evidencedesk/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-shortlist",
+      "reviewedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "RWE-7079",
+    "name": "GrantPulse",
+    "kind": "MCP server",
+    "category": "Regulatory & Product Information",
+    "summary": "Monitors NIH grants and clinical trials by organization, sponsor and topic.",
+    "tags": [
+      "Regulatory & Product Information"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "CloudCorpRecords/grantpulse",
+    "website": "GitHub",
+    "packages": "GrantPulse",
+    "workflowFit": [
+      "Regulatory & Product Information"
+    ],
+    "capabilities": [
+      "Monitors NIH grants and clinical trials by organization, sponsor and topic."
+    ],
+    "limitation": "Confirm scope, currency and regulatory status against the issuing agency or source record.",
+    "url": "https://github.com/CloudCorpRecords/grantpulse",
+    "primarySourceURLs": [
+      "https://github.com/CloudCorpRecords/grantpulse/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7079",
+      "decision": "Core",
+      "rationale": "Monitors NIH grants and clinical trials by organization, sponsor and topic.",
+      "relevanceBasis": "Monitors NIH grants and clinical trials by organization, sponsor and topic. Scope: Confirm scope, currency and regulatory status against the issuing agency or source record.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/CloudCorpRecords/grantpulse/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "908a94ebd08ce10b8dd637c597e3316956d01ae9",
+    "primaryTextSHA256": "ce6bdeea6318b68bf18453d2150a3b63104357d03ae4de0493aacb50fb03fde2"
+  },
+  {
+    "id": "RWE-7080",
+    "name": "TrialLedger",
+    "kind": "MCP server",
+    "category": "Clinical Trial Registries & Results",
+    "summary": "Uses public registry records to track potentially overdue clinical trial results reporting.",
+    "tags": [
+      "Clinical Trial Registries & Results"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "CloudCorpRecords/trialledger",
+    "website": "GitHub",
+    "packages": "TrialLedger",
+    "workflowFit": [
+      "Clinical Trial Registries & Results"
+    ],
+    "capabilities": [
+      "Uses public registry records to track potentially overdue clinical trial results reporting."
+    ],
+    "limitation": "Verify reporting obligations, exemptions and dates against authoritative records.",
+    "url": "https://github.com/CloudCorpRecords/trialledger",
+    "primarySourceURLs": [
+      "https://github.com/CloudCorpRecords/trialledger/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7080",
+      "decision": "Core",
+      "rationale": "Uses public registry records to track potentially overdue clinical trial results reporting.",
+      "relevanceBasis": "Uses public registry records to track potentially overdue clinical trial results reporting. Scope: Verify reporting obligations, exemptions and dates against authoritative records.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/CloudCorpRecords/trialledger/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "441909a3bfe17e9208df2b4e8e7ab425842b2e41",
+    "primaryTextSHA256": "b5851abde9cd4e43eaf886eb3c0dce28ff1f8c14ec447a6c08ac118bcabadb66"
+  },
+  {
+    "id": "RWE-7081",
+    "name": "Donniertf Health Canada Trials MCP",
+    "kind": "MCP server component",
+    "category": "Clinical Trial Registries & Results",
+    "summary": "Searches clinical trials authorized by Health Canada through the Canadian public-data component.",
+    "tags": [
+      "Clinical Trial Registries & Results"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "donniertf-hub/uk-mcp-fleet",
+    "website": "GitHub",
+    "packages": "Donniertf Health Canada Trials MCP",
+    "workflowFit": [
+      "Clinical Trial Registries & Results"
+    ],
+    "capabilities": [
+      "Searches clinical trials authorized by Health Canada through the Canadian public-data component."
+    ],
+    "limitation": "Verify recruitment, results and eligibility in the source registry. Test matching criteria and data coverage for the intended use.",
+    "url": "https://github.com/donniertf-hub/uk-mcp-fleet",
+    "primarySourceURLs": [
+      "https://github.com/donniertf-hub/uk-mcp-fleet/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Not verified",
+    "relevance": {
+      "id": "RWE-7081",
+      "decision": "Core",
+      "rationale": "Searches clinical trials authorized by Health Canada through the Canadian public-data component.",
+      "relevanceBasis": "Searches clinical trials authorized by Health Canada through the Canadian public-data component. Scope: Verify recruitment, results and eligibility in the source registry. Test matching criteria and data coverage for the intended use.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/donniertf-hub/uk-mcp-fleet/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "d64a9e232c737bd94abf6d49c06c7ee5902daa2e",
+    "primaryTextSHA256": "7fefc26c94ee84ab0326984b2ba542bd456639053ffcd0531fb71ffa8658be88"
+  },
+  {
+    "id": "RWE-7082",
+    "name": "OpenBioNews",
+    "kind": "MCP server + research workflow",
+    "category": "Regulatory & Product Information",
+    "summary": "Retrieves source-linked trial, FDA, Federal Register, SEC and PubMed records for biopharma monitoring.",
+    "tags": [
+      "Regulatory & Product Information"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "fedor-i/OpenBioNews",
+    "website": "GitHub",
+    "packages": "OpenBioNews",
+    "workflowFit": [
+      "Regulatory & Product Information"
+    ],
+    "capabilities": [
+      "Retrieves source-linked trial, FDA, Federal Register, SEC and PubMed records for biopharma monitoring."
+    ],
+    "limitation": "Confirm scope, currency and regulatory status against the issuing agency or source record.",
+    "url": "https://github.com/fedor-i/OpenBioNews",
+    "primarySourceURLs": [
+      "https://github.com/fedor-i/OpenBioNews/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7082",
+      "decision": "Core",
+      "rationale": "Retrieves source-linked trial, FDA, Federal Register, SEC and PubMed records for biopharma monitoring.",
+      "relevanceBasis": "Retrieves source-linked trial, FDA, Federal Register, SEC and PubMed records for biopharma monitoring. Scope: Confirm scope, currency and regulatory status against the issuing agency or source record.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/fedor-i/OpenBioNews/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "0ac18f6dcb768fe403f7d9404d4d539f0b98f9e3",
+    "primaryTextSHA256": "13f167ea2cb8a014418c12ecdd00870a3d46ac6ae97b47f0a2c08726460f1e87"
+  },
+  {
+    "id": "RWE-7083",
+    "name": "Meta Workbench MCP",
+    "kind": "MCP server + app",
+    "category": "Evidence Review & Synthesis",
+    "summary": "Builds meta-analysis plots and evidence-synthesis displays from reviewer-supplied study data and judgments.",
+    "tags": [
+      "Meta-analysis",
+      "RoB 2",
+      "GRADE",
+      "PRISMA"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "007-cloud-star/metaworkbench-mcp",
+    "website": "GitHub",
+    "packages": "metaworkbench-mcp",
+    "workflowFit": [
+      "Evidence Review & Synthesis"
+    ],
+    "capabilities": [
+      "Documents fixed-effect and DerSimonian–Laird pooling and forest plots.",
+      "Renders supplied RoB 2 judgments, PRISMA flow diagrams and GRADE summary-of-findings tables."
+    ],
+    "limitation": "Users supply study effects and judgments. Confirm estimator choice, calculations and display against the protocol and reference software.",
+    "url": "https://github.com/007-cloud-star/metaworkbench-mcp",
+    "primarySourceURLs": [
+      "https://github.com/007-cloud-star/metaworkbench-mcp/blob/main/README.md"
+    ],
+    "primaryBlobSHA": "21d891c46c9cd2b79c8f4c3a123570516dd8782b",
+    "primaryTextSHA256": "9849ce1a39472129602501a29d03f1ae77a6c43d0ae8b722afa8da88c05e687e",
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7083",
+      "decision": "Core",
+      "rationale": "Builds meta-analysis plots and evidence-synthesis displays from reviewer-supplied study data and judgments.",
+      "relevanceBasis": "Builds meta-analysis plots and evidence-synthesis displays from reviewer-supplied study data and judgments. Scope: Users supply study effects and judgments. Confirm estimator choice, calculations and display against the protocol and reference software.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/007-cloud-star/metaworkbench-mcp/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-shortlist",
+      "reviewedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "RWE-7084",
+    "name": "Synthesizer",
+    "kind": "Skill collection + workflow",
+    "category": "Evidence Review & Synthesis",
+    "summary": "Coordinates neuroimaging systematic reviews and coordinate-based meta-analysis through coding-agent skills and validation scripts.",
+    "tags": [
+      "Neuroimaging",
+      "Coordinate-based meta-analysis",
+      "Screening"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "neurostuff/synthesizer",
+    "website": "GitHub",
+    "packages": "synthesizer",
+    "workflowFit": [
+      "Evidence Review & Synthesis"
+    ],
+    "capabilities": [
+      "Uses NeuroStore or PubMed routes and records eligibility decisions.",
+      "Supports peak-coordinate workflows with a retained decision trail."
+    ],
+    "limitation": "Scoped to neuroimaging coordinates. Check study selection, coordinate provenance and method assumptions before interpreting results.",
+    "url": "https://github.com/neurostuff/synthesizer",
+    "primarySourceURLs": [
+      "https://github.com/neurostuff/synthesizer/blob/main/README.md"
+    ],
+    "primaryBlobSHA": "abb64effcb6d9bc66ce1fece7f5e802b439cff47",
+    "primaryTextSHA256": "d55fabf1faece689b6d7fe97bf190d99e3d5b5109b07afe0c61a311684f2fc43",
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7084",
+      "decision": "Core",
+      "rationale": "Coordinates neuroimaging systematic reviews and coordinate-based meta-analysis through coding-agent skills and validation scripts.",
+      "relevanceBasis": "Coordinates neuroimaging systematic reviews and coordinate-based meta-analysis through coding-agent skills and validation scripts. Scope: Scoped to neuroimaging coordinates. Check study selection, coordinate provenance and method assumptions before interpreting results.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/neurostuff/synthesizer/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-shortlist",
+      "reviewedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "RWE-7085",
+    "name": "Systematic Review Skills",
+    "kind": "Skill collection",
+    "category": "Evidence Review & Synthesis",
+    "summary": "Guides health-intervention reviews through protocol development, search, screening, appraisal, synthesis and reporting.",
+    "tags": [
+      "Review protocol",
+      "Screening",
+      "Human review"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "pinjun99/systematic-review-skills",
+    "website": "GitHub",
+    "packages": "systematic-review-skills",
+    "workflowFit": [
+      "Evidence Review & Synthesis"
+    ],
+    "capabilities": [
+      "Uses milestone approvals for search, selection, synthesis and release.",
+      "Retains review configuration and artifacts for validation and resumption."
+    ],
+    "limitation": "Early-stage workflow guidance. Reviewers must approve methods and verify evidence and synthesis.",
+    "url": "https://github.com/pinjun99/systematic-review-skills",
+    "primarySourceURLs": [
+      "https://github.com/pinjun99/systematic-review-skills/blob/main/README.md"
+    ],
+    "primaryBlobSHA": "1718f7c45f50914679993ea0045eeddf5bdacc86",
+    "primaryTextSHA256": "2c787511a65ca9f4865772df106f6e5afe2664244cf9a214fad62bf6eb61f513",
+    "publicSourceVerified": true,
+    "license": "Apache-2.0",
+    "relevance": {
+      "id": "RWE-7085",
+      "decision": "Core",
+      "rationale": "Guides health-intervention reviews through protocol development, search, screening, appraisal, synthesis and reporting.",
+      "relevanceBasis": "Guides health-intervention reviews through protocol development, search, screening, appraisal, synthesis and reporting. Scope: Early-stage workflow guidance. Reviewers must approve methods and verify evidence and synthesis.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/pinjun99/systematic-review-skills/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-shortlist",
+      "reviewedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "RWE-7086",
+    "name": "AVA Synthetic Patients",
+    "kind": "Research tool",
+    "category": "Data Preparation, Standards & Terminology",
+    "summary": "Generates longitudinal synthetic patient records in FHIR, HL7, X12 claims and other exchange formats.",
+    "tags": [
+      "Synthetic data",
+      "FHIR",
+      "Claims",
+      "HL7"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "Harlock123/AVASyntheticPatients",
+    "website": "GitHub",
+    "packages": "avasyntheticpatients",
+    "workflowFit": [
+      "Data Preparation, Standards & Terminology"
+    ],
+    "capabilities": [
+      "Creates simulated clinical events and healthcare transactions.",
+      "Exports FHIR R4, HL7 v2.5.1, X12, C-CDA and CSV."
+    ],
+    "limitation": "Synthetic records are intended for testing. Clinical representativeness and standards conformance were not independently verified.",
+    "url": "https://github.com/Harlock123/AVASyntheticPatients",
+    "primarySourceURLs": [
+      "https://github.com/Harlock123/AVASyntheticPatients/blob/main/README.md"
+    ],
+    "primaryBlobSHA": "edf90ae7a8bfa87e783226d950e19a1d5ae5282d",
+    "primaryTextSHA256": "488852e2fa22c48d7ce8708b6fe4c68a6f9eaea2ae65d5bd1524d974819d86ce",
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7086",
+      "decision": "Core",
+      "rationale": "Generates longitudinal synthetic patient records in FHIR, HL7, X12 claims and other exchange formats.",
+      "relevanceBasis": "Generates longitudinal synthetic patient records in FHIR, HL7, X12 claims and other exchange formats. Scope: Synthetic records are intended for testing. Clinical representativeness and standards conformance were not independently verified.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/Harlock123/AVASyntheticPatients/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-shortlist",
+      "reviewedAt": "2026-12-08"
+    }
+  },
+  {
+    "id": "RWE-7087",
+    "name": "TrialWatch",
+    "kind": "MCP server",
+    "category": "Clinical Trial Registries & Results",
+    "summary": "Tracks clinical trial statuses, published results and related label updates for a defined drug watchlist.",
+    "tags": [
+      "Clinical Trial Registries & Results"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "trialwatch-api/trialwatch",
+    "website": "GitHub",
+    "packages": "TrialWatch",
+    "workflowFit": [
+      "Clinical Trial Registries & Results"
+    ],
+    "capabilities": [
+      "Tracks clinical trial statuses, published results and related label updates for a defined drug watchlist."
+    ],
+    "limitation": "Coverage is limited to the documented watchlist. Verify changes in the source registry and label.",
+    "url": "https://github.com/trialwatch-api/trialwatch",
+    "primarySourceURLs": [
+      "https://github.com/trialwatch-api/trialwatch/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7087",
+      "decision": "Core",
+      "rationale": "Tracks clinical trial statuses, published results and related label updates for a defined drug watchlist.",
+      "relevanceBasis": "Tracks clinical trial statuses, published results and related label updates for a defined drug watchlist. Scope: Coverage is limited to the documented watchlist. Verify changes in the source registry and label.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/trialwatch-api/trialwatch/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "38bcafc39689896c95a565344c447e4db2e53541",
+    "primaryTextSHA256": "ea059637ae6a731dbc511498b2c2a2e3ba869f87d9a93a9b27e14383cf4e0640"
+  },
+  {
+    "id": "RWE-7088",
+    "name": "Clinical Trial Matcher",
+    "kind": "MCP server",
+    "category": "Clinical Trial Registries & Results",
+    "summary": "Retrieves candidate ClinicalTrials.gov studies using FHIR data and exposes eligibility criteria for review.",
+    "tags": [
+      "Clinical Trial Registries & Results"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "methuliH/clinical-trial-matcher",
+    "website": "GitHub",
+    "packages": "Clinical Trial Matcher",
+    "workflowFit": [
+      "Clinical Trial Registries & Results"
+    ],
+    "capabilities": [
+      "Retrieves candidate ClinicalTrials.gov studies using FHIR data and exposes eligibility criteria for review."
+    ],
+    "limitation": "Verify recruitment, results and eligibility in the source registry. Test matching criteria and data coverage for the intended use.",
+    "url": "https://github.com/methuliH/clinical-trial-matcher",
+    "primarySourceURLs": [
+      "https://github.com/methuliH/clinical-trial-matcher/blob/master/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Not verified",
+    "relevance": {
+      "id": "RWE-7088",
+      "decision": "Core",
+      "rationale": "Retrieves candidate ClinicalTrials.gov studies using FHIR data and exposes eligibility criteria for review.",
+      "relevanceBasis": "Retrieves candidate ClinicalTrials.gov studies using FHIR data and exposes eligibility criteria for review. Scope: Verify recruitment, results and eligibility in the source registry. Test matching criteria and data coverage for the intended use.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/methuliH/clinical-trial-matcher/blob/master/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "a053368d9ec420a029248fc230d70dec88892181",
+    "primaryTextSHA256": "155ccea8dc9b7af7dc11d0dedba31f19f1679921d8bb01ce7670f8bb4d6721b3"
+  },
+  {
+    "id": "RWE-7089",
+    "name": "Sairajiv Clinical Trials MCP",
+    "kind": "MCP server",
+    "category": "Clinical Trial Registries & Results",
+    "summary": "Searches ClinicalTrials.gov, retrieves trial information and identifies recruiting sites.",
+    "tags": [
+      "Clinical Trial Registries & Results"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "Sairajiv-13/clinical-trials-mcp-server",
+    "website": "GitHub",
+    "packages": "Sairajiv Clinical Trials MCP",
+    "workflowFit": [
+      "Clinical Trial Registries & Results"
+    ],
+    "capabilities": [
+      "Searches ClinicalTrials.gov, retrieves trial information and identifies recruiting sites."
+    ],
+    "limitation": "Verify recruitment, results and eligibility in the source registry. Test matching criteria and data coverage for the intended use.",
+    "url": "https://github.com/Sairajiv-13/clinical-trials-mcp-server",
+    "primarySourceURLs": [
+      "https://github.com/Sairajiv-13/clinical-trials-mcp-server/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7089",
+      "decision": "Core",
+      "rationale": "Searches ClinicalTrials.gov, retrieves trial information and identifies recruiting sites.",
+      "relevanceBasis": "Searches ClinicalTrials.gov, retrieves trial information and identifies recruiting sites. Scope: Verify recruitment, results and eligibility in the source registry. Test matching criteria and data coverage for the intended use.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/Sairajiv-13/clinical-trials-mcp-server/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "e795d1afc48897b224aff87203e89de67e0becc4",
+    "primaryTextSHA256": "46b339b660cc44b9f9c0cfd75d3d57d1e050eff6d210a4911d234ecb5b6b6347"
+  },
+  {
+    "id": "RWE-7090",
+    "name": "SpecStream Phase 2 and 3 Trial Sponsors MCP",
+    "kind": "MCP server + CLI",
+    "category": "Clinical Trial Registries & Results",
+    "summary": "Provides access to a scoped public trial sponsor dataset and a documented MCP starter.",
+    "tags": [
+      "Clinical Trial Registries & Results"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "Specstreamai/specstream-w198-045-clinical-trials-mcp",
+    "website": "GitHub",
+    "packages": "SpecStream Phase 2 and 3 Trial Sponsors MCP",
+    "workflowFit": [
+      "Clinical Trial Registries & Results"
+    ],
+    "capabilities": [
+      "Provides access to a scoped public trial sponsor dataset and a documented MCP starter."
+    ],
+    "limitation": "Verify recruitment, results and eligibility in the source registry. Test matching criteria and data coverage for the intended use.",
+    "url": "https://github.com/Specstreamai/specstream-w198-045-clinical-trials-mcp",
+    "primarySourceURLs": [
+      "https://github.com/Specstreamai/specstream-w198-045-clinical-trials-mcp/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7090",
+      "decision": "Core",
+      "rationale": "Provides access to a scoped public trial sponsor dataset and a documented MCP starter.",
+      "relevanceBasis": "Provides access to a scoped public trial sponsor dataset and a documented MCP starter. Scope: Verify recruitment, results and eligibility in the source registry. Test matching criteria and data coverage for the intended use.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/Specstreamai/specstream-w198-045-clinical-trials-mcp/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "7b4f25e1ee67a2db7f7fe0098bde9b4d2252158b",
+    "primaryTextSHA256": "47517430706300222140593173f3b99bba6ea52c736c7084c9c15678a8a20dc2"
+  },
+  {
+    "id": "RWE-7091",
+    "name": "HIV Clinical Trials Analytics",
+    "kind": "MCP server + research tool",
+    "category": "Clinical Trial Registries & Results",
+    "summary": "Supports retrieval and descriptive analysis of HIV trials from ClinicalTrials.gov.",
+    "tags": [
+      "Clinical Trial Registries & Results"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "Starfranklyn/hiv-clinical-trials-mcp-analytics",
+    "website": "GitHub",
+    "packages": "HIV Clinical Trials Analytics",
+    "workflowFit": [
+      "Clinical Trial Registries & Results"
+    ],
+    "capabilities": [
+      "Supports retrieval and descriptive analysis of HIV trials from ClinicalTrials.gov."
+    ],
+    "limitation": "Verify recruitment, results and eligibility in the source registry. Test matching criteria and data coverage for the intended use.",
+    "url": "https://github.com/Starfranklyn/hiv-clinical-trials-mcp-analytics",
+    "primarySourceURLs": [
+      "https://github.com/Starfranklyn/hiv-clinical-trials-mcp-analytics/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Not verified",
+    "relevance": {
+      "id": "RWE-7091",
+      "decision": "Core",
+      "rationale": "Supports retrieval and descriptive analysis of HIV trials from ClinicalTrials.gov.",
+      "relevanceBasis": "Supports retrieval and descriptive analysis of HIV trials from ClinicalTrials.gov. Scope: Verify recruitment, results and eligibility in the source registry. Test matching criteria and data coverage for the intended use.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/Starfranklyn/hiv-clinical-trials-mcp-analytics/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "39d99ba3271303b00e30d5ba7762e7eca0fc23fe",
+    "primaryTextSHA256": "26f9f424874e0876a8c0f69258c6372d725701fe9bce31d3f2d656cdd01075df"
+  },
+  {
+    "id": "RWE-7092",
+    "name": "Clinical Trials Workbench Skill",
+    "kind": "Agent skill",
+    "category": "Clinical Trial Registries & Results",
+    "summary": "Uses a documented workbook workflow to review trial portfolios, eligibility, sites and monitoring data.",
+    "tags": [
+      "Clinical Trial Registries & Results"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "terravic/clinical-trials-workbench-skill",
+    "website": "GitHub",
+    "packages": "Clinical Trials Workbench Skill",
+    "workflowFit": [
+      "Clinical Trial Registries & Results"
+    ],
+    "capabilities": [
+      "Uses a documented workbook workflow to review trial portfolios, eligibility, sites and monitoring data."
+    ],
+    "limitation": "Verify recruitment, results and eligibility in the source registry. Test matching criteria and data coverage for the intended use.",
+    "url": "https://github.com/terravic/clinical-trials-workbench-skill",
+    "primarySourceURLs": [
+      "https://github.com/terravic/clinical-trials-workbench-skill/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "Apache-2.0",
+    "relevance": {
+      "id": "RWE-7092",
+      "decision": "Core",
+      "rationale": "Uses a documented workbook workflow to review trial portfolios, eligibility, sites and monitoring data.",
+      "relevanceBasis": "Uses a documented workbook workflow to review trial portfolios, eligibility, sites and monitoring data. Scope: Verify recruitment, results and eligibility in the source registry. Test matching criteria and data coverage for the intended use.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/terravic/clinical-trials-workbench-skill/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "b21b8c581641085e469f0a3a0f3faade30cb9a3b",
+    "primaryTextSHA256": "1db764e6a373229385383d2cfe0eeb14d22b71bd64ea1097cc76970483ffdf70"
+  },
+  {
+    "id": "RWE-7093",
+    "name": "DocketTrail",
+    "kind": "MCP server",
+    "category": "Regulatory & Product Information",
+    "summary": "Tracks state healthcare transactions, certificate-of-need proceedings and nonprofit facility notices with agency provenance.",
+    "tags": [
+      "Regulatory & Product Information"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "",
+    "website": "Publisher documentation",
+    "packages": "DocketTrail",
+    "workflowFit": [
+      "Regulatory & Product Information"
+    ],
+    "capabilities": [
+      "Tracks state healthcare transactions, certificate-of-need proceedings and nonprofit facility notices with agency provenance."
+    ],
+    "limitation": "Coverage varies by state, agency and date. Verify the originating notice and check coverage before counting proceedings.",
+    "url": "https://dockettrail.com/mcp",
+    "primarySourceURLs": [
+      "https://dockettrail.com/developers",
+      "https://dockettrail.com/coverage"
+    ],
+    "publicSourceVerified": true,
+    "license": "Not verified",
+    "relevance": {
+      "id": "RWE-7093",
+      "decision": "Core",
+      "rationale": "Tracks state healthcare transactions, certificate-of-need proceedings and nonprofit facility notices with agency provenance.",
+      "relevanceBasis": "Tracks state healthcare transactions, certificate-of-need proceedings and nonprofit facility notices with agency provenance. Scope: Coverage varies by state, agency and date. Verify the originating notice and check coverage before counting proceedings.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://dockettrail.com/developers",
+        "https://dockettrail.com/coverage"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryTextSHA256": "bb0d1839de8a64ae4ebb92c53640de09addda7f142b337d8fcc64f5049a65025"
+  },
+  {
+    "id": "RWE-7094",
+    "name": "Crosstabs MCP",
+    "kind": "MCP server",
+    "category": "Study Design & Analysis",
+    "summary": "Exposes descriptive contingency tables and association statistics, including chi-square and Fisher exact tests.",
+    "tags": [
+      "Study Design & Analysis"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "",
+    "website": "Publisher documentation",
+    "packages": "Crosstabs MCP",
+    "workflowFit": [
+      "Study Design & Analysis"
+    ],
+    "capabilities": [
+      "Exposes descriptive contingency tables and association statistics, including chi-square and Fisher exact tests."
+    ],
+    "limitation": "The hosted tools accept aggregated tables. Check independence, sparse-cell assumptions, and any survey-weight requirements.",
+    "url": "https://www.crosstabs.com/developers",
+    "primarySourceURLs": [
+      "https://www.crosstabs.com/developers",
+      "https://www.crosstabs.com/methods"
+    ],
+    "publicSourceVerified": true,
+    "license": "Not verified",
+    "relevance": {
+      "id": "RWE-7094",
+      "decision": "Core",
+      "rationale": "Exposes descriptive contingency tables and association statistics, including chi-square and Fisher exact tests.",
+      "relevanceBasis": "Exposes descriptive contingency tables and association statistics, including chi-square and Fisher exact tests. Scope: The hosted tools accept aggregated tables. Check independence, sparse-cell assumptions, and any survey-weight requirements.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://www.crosstabs.com/developers",
+        "https://www.crosstabs.com/methods"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryTextSHA256": "d7bc394b4f5c5d175c2e506cfb05b6da6b25ba797571357ce633ad58b84b22fb"
+  },
+  {
+    "id": "RWE-7095",
+    "name": "Pipeworx UK MHRA Products",
+    "kind": "MCP server",
+    "category": "Regulatory & Product Information",
+    "summary": "Queries the UK MHRA public products register and identifies documented coverage and update boundaries.",
+    "tags": [
+      "Regulatory & Product Information"
+    ],
+    "added": "Dec 8, 2026",
+    "checked": "Dec 8, 2026",
+    "status": "Static documentation reviewed · scoped capability",
+    "runtime": "Not independently runtime tested",
+    "repository": "pipeworx-io/mcp-mhra-uk",
+    "website": "GitHub",
+    "packages": "Pipeworx UK MHRA Products",
+    "workflowFit": [
+      "Regulatory & Product Information"
+    ],
+    "capabilities": [
+      "Queries the UK MHRA public products register and identifies documented coverage and update boundaries."
+    ],
+    "limitation": "Confirm scope, currency and regulatory status against the issuing agency or source record.",
+    "url": "https://github.com/pipeworx-io/mcp-mhra-uk",
+    "primarySourceURLs": [
+      "https://github.com/pipeworx-io/mcp-mhra-uk/blob/main/README.md"
+    ],
+    "publicSourceVerified": true,
+    "license": "MIT",
+    "relevance": {
+      "id": "RWE-7095",
+      "decision": "Core",
+      "rationale": "Queries the UK MHRA public products register and identifies documented coverage and update boundaries.",
+      "relevanceBasis": "Queries the UK MHRA public products register and identifies documented coverage and update boundaries. Scope: Confirm scope, currency and regulatory status against the issuing agency or source record.",
+      "evidenceLevel": "fresh-primary",
+      "evidenceRefs": [
+        "https://github.com/pipeworx-io/mcp-mhra-uk/blob/main/README.md"
+      ],
+      "reviewGroup": "december-discovery-editorial",
+      "reviewedAt": "2026-12-08"
+    },
+    "primaryBlobSHA": "7575f59a04f0fc8b268d3e726ab2dae58916ac3e",
+    "primaryTextSHA256": "8010cafdd4477f11ec0cdf5f3c4f627e75e960e0aef7652d4b72536a1e20aa13"
+  }
+]

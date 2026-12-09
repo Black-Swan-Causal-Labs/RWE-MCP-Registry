@@ -9,6 +9,7 @@ const refreshed=read('data/reviewed-refresh-2026-10-12.json');
 const additions=read('data/reviewed-additions-2026-10-27.json');
 const november=read('data/reviewed-additions-2026-11-14.json');
 const december=read('data/reviewed-additions-2026-12-08.json');
+const followup=read('data/reviewed-editorial-2026-12-08.json');
 const decemberAudit=read('public-data/search-refresh-2026-12-08.json');
 const audit=read('public-data/relevance-audit-2026-09-08.json');
 test('every published capability has exactly one auditable relevance decision',()=>{
@@ -33,7 +34,7 @@ test('adjacent disaster discoveries remain available outside core',()=>{
 });
 test('website data contains only core records while the audit and workbook retain the full history',()=>{
  const browser=read('public/data/core-catalogue.json');
- assert.deepEqual(browser,[...expanded.filter(c=>c.relevance.decision==='Core'),...refreshed,...additions,...november,...december]);
+ assert.deepEqual(browser,[...expanded.filter(c=>c.relevance.decision==='Core'),...refreshed,...additions,...november,...december,...followup]);
  assert.equal(browser.length+Object.values(historical).filter(r=>r.decision==='Core').length,summary.counts.Core);
  assert.equal(fs.existsSync(new URL('../public/data/reviewed-search-completion-2026-09-07.json',import.meta.url)),false);
  assert.equal(fs.existsSync(new URL('../public/public-data/relevance-audit-2026-09-08.json',import.meta.url)),false);
@@ -51,8 +52,8 @@ test('refresh cards have unique stable identities and dated primary evidence wit
   assert.equal(c.runtime,'Not independently runtime tested');
   assert.equal(c.publicSourceVerified,true);
  }
- assert.equal(summary.counts.Core,audit.counts.Core+refreshed.length+additions.length+november.length+december.length);
- assert.equal(summary.totalReviewed,audit.totalReviewed+refreshed.length+additions.length+november.length+december.length);
+ assert.equal(summary.counts.Core,audit.counts.Core+refreshed.length+additions.length+november.length+december.length+followup.length);
+ assert.equal(summary.totalReviewed,audit.totalReviewed+refreshed.length+additions.length+november.length+december.length+followup.length);
  assert.equal(summary.historicalRelevanceAsOf,audit.asOf);
 });
 test('requested regulatory additions preserve ownership and hybrid resource types',()=>{
@@ -89,7 +90,7 @@ test('December cards retain unique identities and the published TRIPOD runtime e
  const ids=[...previous,...december.map(c=>c.id)];
  assert.equal(new Set(ids).size,ids.length);
  assert.equal(decemberAudit.counts.newCoreCards,december.length);
- assert.equal(decemberAudit.counts.coreTotal,summary.counts.Core);
+ assert.equal(decemberAudit.counts.coreTotal+followup.length,summary.counts.Core);
  const tripod=december.filter(c=>c.favorite);
  assert.deepEqual(tripod.map(c=>c.name),['TRIPOD+AI MCP','TRIPOD-LLM MCP','TRIPOD-SRMA MCP']);
  for(const card of tripod){
@@ -98,4 +99,20 @@ test('December cards retain unique identities and the published TRIPOD runtime e
   assert.equal(runtime.tools.length,11);
   assert.ok(runtime.skillsList&&runtime.skillGet&&runtime.skillRead);
  }
+});
+
+
+test('December editorial follow-up preserves published IDs and records net additions',()=>{
+ const audit=read('public-data/review-follow-up-2026-12-08.json');
+ assert.deepEqual(audit,read('public/public-data/review-follow-up-2026-12-08.json'));
+ assert.deepEqual(audit.editorialFollowUp.dispositions,{Held:115,Excluded:216,Included:87,Reconciled:20});
+ assert.equal(audit.editorialFollowUp.netNewCoreCards,95);
+ assert.equal(audit.publicCoreAfterFollowUp,4400);
+ const core=read('public/data/core-catalogue.json');
+ assert.equal(new Set(core.map(c=>c.id)).size,core.length);
+ assert.deepEqual(audit.candidates.filter(c=>c.disposition==='Included').map(c=>c.registryId).sort(),followup.map(c=>c.id));
+ for(const card of december.filter(c=>c.id==='RWE-6990'||c.id==='RWE-6991'||c.id==='RWE-6992')){
+  assert.equal(core.find(c=>c.id===card.id).favorite,true);
+ }
+ assert.equal(core.filter(c=>c.favorite && /tripod-/i.test(c.url)).length,3);
 });
